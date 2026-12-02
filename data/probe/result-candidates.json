@@ -1,0 +1,958 @@
+{
+ "capito-wv": {
+  "shelleymoorecapito.com": {
+   "counts": {
+    "2021:301": 3,
+    "2022:-": 1,
+    "2023:-": 1,
+    "2023:301": 1,
+    "2024:301": 2,
+    "2025:200": 9,
+    "2025:301": 3,
+    "2026:-": 7,
+    "2026:200": 39,
+    "2026:301": 8
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20261119084001",
+    "200",
+    "https://shelleymoorecapito.com/"
+   ]
+  },
+  "capitoforwv.com": {
+   "counts": {
+    "2021:301": 1,
+    "2025:301": 1,
+    "2026:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20261012002501",
+    "301",
+    "https://www.capitoforwv.com/"
+   ]
+  },
+  "capitoforsenate.com": {
+   "counts": {
+    "2019:-": 4,
+    "2019:200": 1,
+    "2019:301": 2,
+    "2019:302": 2,
+    "2020:-": 2,
+    "2020:301": 8,
+    "2020:302": 1,
+    "2021:-": 2,
+    "2021:301": 3,
+    "2022:301": 2,
+    "2024:301": 6,
+    "2025:301": 3,
+    "2026:301": 3
+   },
+   "latest_200_before_election": "20190127143849",
+   "sample": [
+    "20261022230047",
+    "301",
+    "http://www.capitoforsenate.com/"
+   ]
+  },
+  "shelleycapito.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:200": 5,
+    "2020:200": 4,
+    "2021:200": 5,
+    "2024:200": 9,
+    "2025:200": 7,
+    "2026:200": 2
+   },
+   "latest_200_before_election": "20241008213212",
+   "sample": [
+    "20260606200149",
+    "200",
+    "http://shelleycapito.com/"
+   ]
+  },
+  "capito.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:200": 11,
+    "2020:200": 5,
+    "2021:200": 1,
+    "2022:200": 2,
+    "2023:200": 1
+   },
+   "latest_200_before_election": "20230203002545",
+   "sample": [
+    "20230203002545",
+    "200",
+    "http://capito.com/"
+   ]
+  },
+  "capitoforsenate.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "shelleymoorecapito.org": {
+   "counts": {
+    "2021:301": 1,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250719201518",
+    "301",
+    "http://shelleymoorecapito.org/"
+   ]
+  }
+ },
+ "carson-in": {
+  "andrecarsonforcongress.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:301": 1,
+    "2020:-": 1,
+    "2020:301": 1,
+    "2021:301": 3,
+    "2022:-": 1,
+    "2024:301": 8,
+    "2025:301": 2,
+    "2026:301": 4
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20261107193556",
+    "301",
+    "http://www.andrecarsonforcongress.com/"
+   ]
+  },
+  "andrecarson.com": {
+   "counts": {
+    "2019:200": 31,
+    "2019:301": 8,
+    "2019:403": 3,
+    "2020:200": 34,
+    "2020:301": 7,
+    "2020:403": 3,
+    "2021:200": 32,
+    "2021:301": 1,
+    "2022:-": 7,
+    "2022:200": 36,
+    "2022:301": 8,
+    "2023:-": 3,
+    "2023:200": 8,
+    "2023:301": 8,
+    "2024:200": 37,
+    "2024:301": 17,
+    "2025:200": 48,
+    "2025:301": 14,
+    "2026:200": 33,
+    "2026:301": 10
+   },
+   "latest_200_before_election": "20241105202230",
+   "sample": [
+    "20261127163959",
+    "200",
+    "https://andrecarson.com/"
+   ]
+  },
+  "andrecarson.org": {
+   "counts": {
+    "2021:301": 1,
+    "2024:301": 1,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250719073128",
+    "301",
+    "http://andrecarson.org/"
+   ]
+  },
+  "carsonforcongress.com": {
+   "counts": {
+    "2021:301": 1,
+    "2024:301": 2,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250711002456",
+    "301",
+    "http://carsonforcongress.com/"
+   ]
+  },
+  "carsonforcongress.org": {
+   "counts": {
+    "2021:301": 1,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250717014723",
+    "301",
+    "http://carsonforcongress.org/"
+   ]
+  },
+  "andrecarsonforcongress.org": {
+   "counts": {
+    "2021:301": 1,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250717030106",
+    "301",
+    "http://andrecarsonforcongress.org/"
+   ]
+  },
+  "voteandrecarson.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "andrecarsonforindiana.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  }
+ },
+ "carter-tx": {
+  "johncarterforcongress.com": {
+   "counts": {
+    "2019:-": 3,
+    "2019:200": 18,
+    "2019:301": 5,
+    "2020:-": 3,
+    "2020:200": 42,
+    "2020:301": 21,
+    "2021:-": 1,
+    "2021:200": 12,
+    "2021:301": 3,
+    "2022:-": 4,
+    "2022:200": 25,
+    "2022:301": 7,
+    "2023:-": 3,
+    "2023:200": 8,
+    "2023:301": 4,
+    "2024:-": 1,
+    "2024:200": 23,
+    "2024:301": 7,
+    "2025:-": 2,
+    "2025:200": 11,
+    "2025:301": 4,
+    "2025:404": 3,
+    "2026:-": 1,
+    "2026:200": 31,
+    "2026:301": 2
+   },
+   "latest_200_before_election": "20241105112520",
+   "sample": [
+    "20261117075615",
+    "200",
+    "https://www.johncarterforcongress.com/"
+   ]
+  },
+  "judgecarter.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:200": 3,
+    "2020:200": 9,
+    "2020:301": 3,
+    "2021:200": 11,
+    "2021:301": 1,
+    "2022:-": 2,
+    "2022:200": 10,
+    "2022:301": 1,
+    "2023:200": 8,
+    "2023:301": 2,
+    "2024:-": 1,
+    "2024:200": 15,
+    "2024:301": 9,
+    "2025:200": 18,
+    "2025:301": 7,
+    "2026:200": 10,
+    "2026:301": 3
+   },
+   "latest_200_before_election": "20241015010331",
+   "sample": [
+    "20261024023750",
+    "200",
+    "https://judgecarter.com/"
+   ]
+  },
+  "judgejohncarter.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "carterforcongress.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:301": 1,
+    "2021:301": 5,
+    "2022:301": 1,
+    "2023:-": 3,
+    "2023:301": 3,
+    "2024:301": 1,
+    "2025:200": 3
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250710234801",
+    "200",
+    "http://carterforcongress.com/"
+   ]
+  },
+  "johncarter.org": {
+   "counts": {
+    "2019:200": 1,
+    "2021:200": 1,
+    "2024:200": 1,
+    "2025:200": 1
+   },
+   "latest_200_before_election": "20211207122745",
+   "sample": [
+    "20250710022132",
+    "200",
+    "http://johncarter.org/"
+   ]
+  },
+  "johncarterfortexas.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  }
+ },
+ "waters-ca": {
+  "maxinewaters.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:200": 5,
+    "2020:200": 2,
+    "2021:200": 1
+   },
+   "latest_200_before_election": "20211217112435",
+   "sample": [
+    "20211217112435",
+    "200",
+    "http://maxinewaters.com/"
+   ]
+  },
+  "maxinewatersforcongress.com": {
+   "counts": {
+    "2019:-": 4,
+    "2019:200": 8,
+    "2019:301": 11,
+    "2020:-": 2,
+    "2020:200": 50,
+    "2020:301": 21,
+    "2021:200": 26,
+    "2021:301": 6,
+    "2022:-": 3,
+    "2022:200": 12,
+    "2022:301": 10,
+    "2023:-": 1,
+    "2023:200": 5,
+    "2023:301": 2,
+    "2024:200": 10,
+    "2025:-": 4,
+    "2025:301": 19,
+    "2026:301": 16
+   },
+   "latest_200_before_election": "20240430042812",
+   "sample": [
+    "20261127174140",
+    "301",
+    "https://maxinewatersforcongress.com/"
+   ]
+  },
+  "maxinewaters.org": {
+   "counts": {
+    "2021:-": 5,
+    "2021:301": 6,
+    "2022:200": 2,
+    "2023:-": 1,
+    "2023:301": 5,
+    "2024:-": 1,
+    "2024:301": 10,
+    "2025:-": 3,
+    "2025:301": 8
+   },
+   "latest_200_before_election": "20221006020523",
+   "sample": [
+    "20250925224103",
+    "301",
+    "https://maxinewaters.org/"
+   ]
+  },
+  "citizensforwaters.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "citizensforwaters.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "teammaxine.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "maxinewatersforcongress.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  }
+ },
+ "velazquez-ny": {
+  "nydiavelazquez.com": {
+   "counts": {
+    "2020:200": 1,
+    "2020:302": 1,
+    "2025:302": 1
+   },
+   "latest_200_before_election": "20200615201319",
+   "sample": [
+    "20250713163859",
+    "302",
+    "http://nydiavelazquez.com/"
+   ]
+  },
+  "nydiavelazquez.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "reelectnydiavelazquez.com": {
+   "counts": {
+    "2019:200": 7,
+    "2019:301": 6,
+    "2019:302": 2,
+    "2020:-": 3,
+    "2020:200": 36,
+    "2020:301": 20,
+    "2021:-": 3,
+    "2021:200": 19,
+    "2021:301": 1,
+    "2021:429": 1,
+    "2022:-": 3,
+    "2022:200": 16,
+    "2022:301": 5,
+    "2023:-": 3,
+    "2023:200": 4,
+    "2023:301": 2,
+    "2023:403": 2,
+    "2024:-": 1,
+    "2024:200": 18,
+    "2024:301": 5,
+    "2024:403": 5,
+    "2025:-": 1,
+    "2025:200": 24,
+    "2025:301": 7,
+    "2026:-": 1,
+    "2026:200": 18,
+    "2026:301": 2
+   },
+   "latest_200_before_election": "20241105190727",
+   "sample": [
+    "20261114002938",
+    "200",
+    "http://www.reelectnydiavelazquez.com/"
+   ]
+  },
+  "velazquezforcongress.com": {
+   "counts": {
+    "2019:301": 1,
+    "2021:-": 1,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250714132751",
+    "301",
+    "http://velazquezforcongress.com/"
+   ]
+  },
+  "nydiaforcongress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "nydiavelazquezforcongress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  }
+ },
+ "loudermilk-ga": {
+  "loudermilkforcongress.com": {
+   "counts": {
+    "2019:200": 27,
+    "2019:301": 6,
+    "2020:-": 1,
+    "2020:200": 38,
+    "2020:301": 20,
+    "2021:-": 1,
+    "2021:200": 15,
+    "2021:301": 6,
+    "2022:301": 1,
+    "2023:-": 2,
+    "2023:301": 2,
+    "2024:301": 4,
+    "2025:301": 1,
+    "2026:301": 1
+   },
+   "latest_200_before_election": "20211018034045",
+   "sample": [
+    "20260205014247",
+    "301",
+    "https://loudermilkforcongress.com/"
+   ]
+  },
+  "barryloudermilk.com": {
+   "counts": {
+    "2020:200": 1,
+    "2021:-": 1,
+    "2021:200": 2,
+    "2022:200": 2,
+    "2025:200": 3,
+    "2025:301": 1,
+    "2026:200": 6
+   },
+   "latest_200_before_election": "20220818202211",
+   "sample": [
+    "20261104075254",
+    "200",
+    "https://www.barryloudermilk.com/"
+   ]
+  },
+  "barryloudermilk.org": {
+   "counts": {
+    "2025:200": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250716211014",
+    "200",
+    "http://barryloudermilk.org/"
+   ]
+  },
+  "loudermilkforcongress.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "barryforcongress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "loudermilk.com": {
+   "counts": {
+    "2019:-": 1,
+    "2021:200": 2,
+    "2022:-": 1,
+    "2022:200": 1,
+    "2023:-": 4,
+    "2023:200": 2,
+    "2024:-": 5,
+    "2024:200": 5,
+    "2025:-": 1,
+    "2025:200": 3
+   },
+   "latest_200_before_election": "20240928075659",
+   "sample": [
+    "20250331225740",
+    "-",
+    "https://loudermilk.com/"
+   ]
+  },
+  "voteloudermilk.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  }
+ },
+ "carter-la": {
+  "troycarter4congress.com": {
+   "counts": {
+    "2020:200": 3,
+    "2020:301": 1,
+    "2021:200": 95,
+    "2021:301": 6,
+    "2022:-": 241,
+    "2022:200": 204,
+    "2022:301": 4,
+    "2022:403": 3,
+    "2023:-": 148,
+    "2023:200": 31,
+    "2023:301": 1,
+    "2023:403": 4,
+    "2024:-": 149,
+    "2024:200": 37,
+    "2024:301": 3,
+    "2024:403": 7,
+    "2025:-": 1,
+    "2025:200": 16,
+    "2025:301": 3,
+    "2025:403": 5,
+    "2026:-": 3,
+    "2026:200": 16,
+    "2026:403": 2
+   },
+   "latest_200_before_election": "20241105042321",
+   "sample": [
+    "20261129151246",
+    "-",
+    "https://troycarter4congress.com/"
+   ]
+  },
+  "troycarterforcongress.com": {
+   "counts": {
+    "2019:403": 2,
+    "2021:200": 1,
+    "2022:200": 1,
+    "2024:200": 3,
+    "2024:302": 2,
+    "2024:521": 1
+   },
+   "latest_200_before_election": "20241009225423",
+   "sample": [
+    "20241204154307",
+    "302",
+    "http://www.troycarterforcongress.com/"
+   ]
+  },
+  "troycarter.com": {
+   "counts": {
+    "2019:-": 1,
+    "2021:301": 2,
+    "2025:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250216105929",
+    "301",
+    "http://troycarter.com/"
+   ]
+  },
+  "troycarter.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "troycarterforcongress.org": {
+   "counts": {
+    "2021:302": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20211225034906",
+    "302",
+    "http://troycarterforcongress.org/"
+   ]
+  },
+  "votetroycarter.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "troyacarter.com": {
+   "counts": {
+    "2021:200": 1,
+    "2024:200": 1,
+    "2025:200": 1
+   },
+   "latest_200_before_election": "20211228001812",
+   "sample": [
+    "20250714163906",
+    "200",
+    "http://troyacarter.com/"
+   ]
+  },
+  "troycarterforla.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  }
+ },
+ "stutzman-in": {
+  "stutzmanforcongress.com": {
+   "counts": {
+    "2022:200": 2,
+    "2023:200": 9,
+    "2023:302": 1,
+    "2024:302": 13,
+    "2024:403": 4,
+    "2025:302": 5,
+    "2025:403": 3
+   },
+   "latest_200_before_election": "20230607161138",
+   "sample": [
+    "20250710072404",
+    "302",
+    "http://stutzmanforcongress.com/"
+   ]
+  },
+  "marlinstutzman.com": {
+   "counts": {
+    "2019:-": 1,
+    "2019:302": 1,
+    "2020:302": 1,
+    "2021:-": 1,
+    "2021:302": 2,
+    "2022:302": 1,
+    "2023:-": 1,
+    "2023:302": 3,
+    "2024:-": 1,
+    "2024:302": 1,
+    "2025:200": 5
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250418194222",
+    "200",
+    "http://marlinstutzman.com/"
+   ]
+  },
+  "stutzmanforcongress.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "marlinforcongress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "marlin4congress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "votestutzman.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "stutzman.com": {
+   "counts": {
+    "2019:200": 1,
+    "2021:-": 1,
+    "2021:200": 1,
+    "2024:200": 1,
+    "2025:200": 1
+   },
+   "latest_200_before_election": "20240519194107",
+   "sample": [
+    "20250713173654",
+    "200",
+    "http://stutzman.com/"
+   ]
+  },
+  "marlinstutzman.org": {
+   "counts": {
+    "2023:-": 1,
+    "2023:200": 9,
+    "2023:301": 4,
+    "2024:301": 4,
+    "2025:301": 4,
+    "2026:301": 1
+   },
+   "latest_200_before_election": "20230927042912",
+   "sample": [
+    "20260617031619",
+    "301",
+    "https://marlinstutzman.org/"
+   ]
+  }
+ },
+ "cisneros-ca": {
+  "cisnerosforcongress.com": {
+   "counts": {
+    "2019:-": 10,
+    "2019:200": 23,
+    "2019:301": 13,
+    "2020:-": 44,
+    "2020:200": 85,
+    "2020:301": 41,
+    "2021:-": 14,
+    "2021:200": 26,
+    "2021:301": 13,
+    "2022:-": 7,
+    "2022:200": 15,
+    "2022:301": 9,
+    "2023:-": 1,
+    "2023:200": 3,
+    "2023:301": 5,
+    "2024:-": 4,
+    "2024:301": 16,
+    "2025:301": 10,
+    "2026:301": 8
+   },
+   "latest_200_before_election": "20230529045217",
+   "sample": [
+    "20261027233040",
+    "301",
+    "https://cisnerosforcongress.com/"
+   ]
+  },
+  "gilcisneros.com": {
+   "counts": {
+    "2019:200": 1,
+    "2020:301": 1,
+    "2021:301": 1,
+    "2022:301": 1,
+    "2024:200": 5,
+    "2025:200": 2,
+    "2025:410": 2
+   },
+   "latest_200_before_election": "20240718165648",
+   "sample": [
+    "20250219225217",
+    "410",
+    "https://www.gilcisneros.com/"
+   ]
+  },
+  "gilcisneros.org": {
+   "counts": {
+    "2021:301": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20211204192054",
+    "301",
+    "http://gilcisneros.org/"
+   ]
+  },
+  "gilcisnerosforcongress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "cisneros4congress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "gilforcongress.com": {
+   "counts": {
+    "2022:-": 2,
+    "2022:200": 8,
+    "2022:301": 3,
+    "2022:404": 5,
+    "2023:-": 2,
+    "2023:404": 1,
+    "2024:-": 1,
+    "2024:301": 4,
+    "2024:404": 9,
+    "2025:301": 3,
+    "2025:404": 5,
+    "2026:200": 6
+   },
+   "latest_200_before_election": "20220706105109",
+   "sample": [
+    "20260719095902",
+    "200",
+    "https://www.gilforcongress.com/"
+   ]
+  },
+  "cisnerosforcongress.org": {
+   "counts": {
+    "2021:200": 1
+   },
+   "latest_200_before_election": "20211128092627",
+   "sample": [
+    "20211128092627",
+    "200",
+    "http://cisnerosforcongress.org/"
+   ]
+  }
+ },
+ "wied-wi": {
+  "tonywied.com": {
+   "counts": {
+    "2025:-": 1
+   },
+   "latest_200_before_election": null,
+   "sample": [
+    "20250714002332",
+    "-",
+    "http://tonywied.com/"
+   ]
+  },
+  "wiedforcongress.com": {
+   "counts": {
+    "2024:200": 2,
+    "2025:200": 3
+   },
+   "latest_200_before_election": "20240328091544",
+   "sample": [
+    "20250714173753",
+    "200",
+    "http://wiedforcongress.com/"
+   ]
+  },
+  "tonywiedforcongress.com": {
+   "counts": {
+    "2024:-": 21,
+    "2024:200": 90,
+    "2024:301": 19,
+    "2025:200": 63,
+    "2025:301": 10,
+    "2025:403": 1,
+    "2026:200": 20,
+    "2026:301": 2
+   },
+   "latest_200_before_election": "20241105212726",
+   "sample": [
+    "20261117082726",
+    "200",
+    "https://tonywiedforcongress.com/"
+   ]
+  },
+  "wied4congress.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "tonywied.org": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "votewied.com": {
+   "counts": {},
+   "latest_200_before_election": null,
+   "sample": null
+  },
+  "tonywiedforwisconsin.com": {
+   "counts": {
+    "2024:200": 2,
+    "2025:200": 4
+   },
+   "latest_200_before_election": "20240328204030",
+   "sample": [
+    "20250714162710",
+    "200",
+    "http://tonywiedforwisconsin.com/"
+   ]
+  },
+  "wiedforwisconsin.com": {
+   "counts": {
+    "2024:200": 2,
+    "2025:200": 1
+   },
+   "latest_200_before_election": "20240515033439",
+   "sample": [
+    "20250716093452",
+    "200",
+    "http://wiedforwisconsin.com/"
+   ]
+  }
+ }
+}
