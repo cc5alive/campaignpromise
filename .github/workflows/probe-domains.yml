@@ -20,7 +20,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests==2.32.3
-      - run: python pipeline/probe_domains.py data/probe/${{ github.event.inputs.candidates }} data/probe/result-${{ github.event.inputs.candidates }}
+      - run: |
+          if [ "${{ github.event.inputs.candidates }}" = "redirects.json" ]; then
+            python pipeline/probe_redirects.py data/probe/redirects.json data/probe/result-redirects.json
+          else
+            python pipeline/probe_domains.py data/probe/${{ github.event.inputs.candidates }} data/probe/result-${{ github.event.inputs.candidates }}
+          fi
       - name: Commit result
         run: |
           git config user.name "campaignpromise-bot"
