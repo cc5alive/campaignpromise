@@ -1,0 +1,36 @@
+{
+ "_note": "Round 8f: Troy Carter and Marlin Stutzman. stutzmanforcongress.com redirected to marlinstutzman.org in May 2024 (data/probe/result-redirects.json), whose last plain captures are from 2023, so the window starts June 2023, still within the 2024 campaign. The archiver keeps the latest capture in the window.",
+ "window": {
+  "from": "20230601",
+  "to": "20241105"
+ },
+ "members": [
+  {
+   "key": "carter-la",
+   "bioguide": "C001125",
+   "name": "Troy A. Carter",
+   "last": "Carter",
+   "party": "D",
+   "chamber": "House",
+   "state": "LA",
+   "campaign_committee": "C00763649",
+   "domains": [
+    "troycarter4congress.com"
+   ]
+  },
+  {
+   "key": "stutzman-in",
+   "bioguide": "S001188",
+   "name": "Marlin A. Stutzman",
+   "last": "Stutzman",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "campaign_committee": "C00838110",
+   "domains": [
+    "marlinstutzman.org",
+    "stutzmanforcongress.com"
+   ]
+  }
+ ]
+}
