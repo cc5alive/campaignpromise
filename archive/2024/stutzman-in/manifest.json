@@ -5,19 +5,7 @@
     "stutzmanforcongress.com",
     "stutzman.com"
   ],
-  "pages": [
-    {
-      "original": "http://stutzman.com/",
-      "timestamp": "20240519194107",
-      "wayback": "https://web.archive.org/web/20240519194107/http://stutzman.com/",
-      "wayback_raw": "https://web.archive.org/web/20240519194107id_/http://stutzman.com/",
-      "file": "archive/2024/stutzman-in/home.html",
-      "text_file": "archive/2024/stutzman-in/home.txt",
-      "bytes": 1653,
-      "sha256_html": "a129e6544057bb4907c56534e6086729764dd2274081121e9689ce6b1361097c",
-      "sha256_text": "6871439bac334dd8fdbb8a90f6d11a9fb3a25dabce451906c468e99b457af435"
-    }
-  ],
+  "pages": [],
   "snapshots_found": {
     "marlinstutzman.org": 0,
     "stutzmanforcongress.com": 0,
@@ -27,5 +15,6 @@
   "window": {
     "from": "20240101",
     "to": "20241105"
-  }
+  },
+  "review_note": "stutzman.com belongs to an unrelated Stutzman consulting business, not Marlin Stutzman; removed by review."
 }

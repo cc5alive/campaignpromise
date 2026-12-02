@@ -3,30 +3,7 @@
   "domains_tried": [
     "maxinewatersforcongress.com"
   ],
-  "pages": [
-    {
-      "original": "https://www.maxinewatersforcongress.com/",
-      "timestamp": "20240430042812",
-      "wayback": "https://web.archive.org/web/20240430042812/https://www.maxinewatersforcongress.com/",
-      "wayback_raw": "https://web.archive.org/web/20240430042812id_/https://www.maxinewatersforcongress.com/",
-      "file": "archive/2024/waters-ca/home.html",
-      "text_file": "archive/2024/waters-ca/home.txt",
-      "bytes": 1090,
-      "sha256_html": "d6e7615534b90bc19d20f13949a45373c855cc5e2a1bfe50753d2e43c9bdfde6",
-      "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "original": "https://www.maxinewatersforcongress.com/.well-known/dnt-policy.txt",
-      "timestamp": "20240430042801",
-      "wayback": "https://web.archive.org/web/20240430042801/https://www.maxinewatersforcongress.com/.well-known/dnt-policy.txt",
-      "wayback_raw": "https://web.archive.org/web/20240430042801id_/https://www.maxinewatersforcongress.com/.well-known/dnt-policy.txt",
-      "file": "archive/2024/waters-ca/well-known-dnt-policy-txt.html",
-      "text_file": "archive/2024/waters-ca/well-known-dnt-policy-txt.txt",
-      "bytes": 1126,
-      "sha256_html": "00c3976e083a87060aafc913e04aaaa5b043567e937881308155b3ccdce5135d",
-      "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    }
-  ],
+  "pages": [],
   "snapshots_found": {
     "maxinewatersforcongress.com": 12
   },
@@ -34,5 +11,6 @@
   "window": {
     "from": "20240101",
     "to": "20241105"
-  }
+  },
+  "review_note": "The only 2024 capture of maxinewatersforcongress.com is a parked-domain page with no campaign content; removed by review."
 }

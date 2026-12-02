@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent.parent
 import os
 CFG = json.loads((ROOT / "pipeline" / os.environ.get("MEMBERS_FILE", "pilot_members.json")).read_text())
-GENERIC_PATHS = ["/issues", "/issues/", "/priorities/", "/platform/", "/on-the-issues/", "/where-i-stand/", "/about/", "/meet-{last}/"]
+GENERIC_PATHS = ["/", "/issues", "/issues/", "/priorities/", "/platform/", "/on-the-issues/", "/where-i-stand/", "/about/", "/meet-{last}/"]
 OUT = ROOT / "archive" / "2024"
 UA = {"User-Agent": "campaignpromise.org archiver (contact via github.com/cc5alive/campaignpromise)"}
 ISSUE_RE = re.compile(r"issue|priorit|plan|polic|platform|agenda|vision|stand|record|accomplish|values|fight|position", re.I)
@@ -59,12 +59,21 @@ def cdx(query, start, end, limit):
            f"&from={start}&to={end}&output=json&filter=statuscode:200"
            f"&filter=mimetype:text/html&fl=timestamp,original&limit={limit}")
     r = get(url, tries=3, timeout=90)
-    if not r or r.status_code != 200:
-        return []
-    try:
-        return r.json()[1:]
-    except ValueError:
-        return []
+    rows = []
+    if r and r.status_code == 200:
+        try:
+            rows = r.json()[1:]
+        except ValueError:
+            rows = []
+    if not rows:
+        # Some captures carry no mimetype in the index; retry without that filter.
+        r = get(url.replace("&filter=mimetype:text/html", ""), tries=3, timeout=90)
+        if r and r.status_code == 200:
+            try:
+                rows = r.json()[1:]
+            except ValueError:
+                rows = []
+    return rows
 
 
 def snapshots(domain, start, end):
