@@ -1,13 +1,26 @@
 {
   "name": "Al Green",
   "domains_tried": [
-    "algreen.org"
+    "congressmanalgreen.com",
+    "algreenforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "http://congressmanalgreen.com/",
+      "timestamp": "20240910163016",
+      "wayback": "https://web.archive.org/web/20240910163016/http://congressmanalgreen.com/",
+      "wayback_raw": "https://web.archive.org/web/20240910163016id_/http://congressmanalgreen.com/",
+      "file": "archive/2024/green-tx/home.html",
+      "text_file": "archive/2024/green-tx/home.txt",
+      "bytes": 4749,
+      "sha256_html": "2467e19598d73de56626fd45e1704c6bc477ae8e57c4f94158117fedc2b662ba",
+      "sha256_text": "222b13766fe246b35fa788e6452ae06e64d16bf10d5ddf202166a8b29d95a5c7"
+    }
+  ],
   "snapshots_found": {
-    "algreen.org": 0
+    "congressmanalgreen.com": 1
   },
-  "generated_utc": "2026-11-26T07:48:02Z",
+  "generated_utc": "2026-12-02T06:03:25Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
