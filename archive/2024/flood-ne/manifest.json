@@ -1,15 +1,25 @@
 {
   "name": "Mike Flood",
   "domains_tried": [
-    "floodforcongress.com",
-    "mikeflood.com"
+    "mikefloodforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://mikefloodforcongress.com/",
+      "timestamp": "20240917152225",
+      "wayback": "https://web.archive.org/web/20240917152225/https://mikefloodforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20240917152225id_/https://mikefloodforcongress.com/",
+      "file": "archive/2024/flood-ne/home.html",
+      "text_file": "archive/2024/flood-ne/home.txt",
+      "bytes": 114,
+      "sha256_html": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
   "snapshots_found": {
-    "floodforcongress.com": 0,
-    "mikeflood.com": 0
+    "mikefloodforcongress.com": 1
   },
-  "generated_utc": "2026-11-26T09:06:46Z",
+  "generated_utc": "2026-12-02T06:36:03Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
