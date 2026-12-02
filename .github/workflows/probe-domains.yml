@@ -1,0 +1,30 @@
+name: Probe campaign domains in Wayback
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidates:
+        description: "Candidates file in data/probe/"
+        default: "candidates.json"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - run: python pipeline/probe_domains.py data/probe/${{ github.event.inputs.candidates }} data/probe/result-${{ github.event.inputs.candidates }}
+      - name: Commit result
+        run: |
+          git config user.name "campaignpromise-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/probe
+          git commit -m "Wayback domain probe results" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
