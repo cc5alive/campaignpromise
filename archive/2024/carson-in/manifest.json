@@ -1,8 +1,7 @@
 {
   "name": "Andr\u00e9 Carson",
   "domains_tried": [
-    "andrecarson.com",
-    "carsonforcongress.com"
+    "andrecarson.com"
   ],
   "pages": [
     {
@@ -20,9 +19,9 @@
   "snapshots_found": {
     "andrecarson.com": 22
   },
-  "generated_utc": "2026-12-02T05:58:56Z",
+  "generated_utc": "2026-12-02T07:38:56Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
