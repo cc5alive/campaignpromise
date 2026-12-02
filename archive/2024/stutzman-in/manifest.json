@@ -2,19 +2,49 @@
   "name": "Marlin A. Stutzman",
   "domains_tried": [
     "marlinstutzman.org",
-    "stutzmanforcongress.com",
-    "stutzman.com"
+    "stutzmanforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://marlinstutzman.org/",
+      "timestamp": "20230927042912",
+      "wayback": "https://web.archive.org/web/20230927042912/https://marlinstutzman.org/",
+      "wayback_raw": "https://web.archive.org/web/20230927042912id_/https://marlinstutzman.org/",
+      "file": "archive/2024/stutzman-in/home.html",
+      "text_file": "archive/2024/stutzman-in/home.txt",
+      "bytes": 110767,
+      "sha256_html": "9b8191111b27a6b16ecb400aede76aa83e23c401e8d40163177f04ce7f6617c0",
+      "sha256_text": "6e05a648ba21cbb24c8f10f706f7481d1aeafbc5e92646e82346b5364f987439"
+    },
+    {
+      "original": "https://marlinstutzman.org/where-i-stand",
+      "timestamp": "20230927052016",
+      "wayback": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+      "wayback_raw": "https://web.archive.org/web/20230927052016id_/https://marlinstutzman.org/where-i-stand",
+      "file": "archive/2024/stutzman-in/where-i-stand.html",
+      "text_file": "archive/2024/stutzman-in/where-i-stand.txt",
+      "bytes": 72232,
+      "sha256_html": "30b3c6843c20da38bc1d0237001071894aed4009e6b9d3a15a612e0612a91193",
+      "sha256_text": "95bdae5e47d16f515178933f1f2f1f65019841cfafa9c0475ddce1692c148e9e"
+    },
+    {
+      "original": "https://www.stutzmanforcongress.com/",
+      "timestamp": "20230607161138",
+      "wayback": "https://web.archive.org/web/20230607161138/https://www.stutzmanforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20230607161138id_/https://www.stutzmanforcongress.com/",
+      "file": "archive/2024/stutzman-in/home.html",
+      "text_file": "archive/2024/stutzman-in/home.txt",
+      "bytes": 293242,
+      "sha256_html": "27b3814d4077c9b89bf62a23a4b1f2cb3d73dd740befc2e2391c6474b10ac5b0",
+      "sha256_text": "f84c65c5566d895417396375f996f362fe479b777ab59bc6fa812fc51fd2e3ba"
+    }
+  ],
   "snapshots_found": {
-    "marlinstutzman.org": 0,
-    "stutzmanforcongress.com": 0,
-    "stutzman.com": 13
+    "marlinstutzman.org": 3
   },
-  "generated_utc": "2026-12-02T07:55:03Z",
+  "generated_utc": "2026-12-02T08:02:54Z",
   "window": {
-    "from": "20240101",
+    "from": "20230601",
     "to": "20241105"
-  },
-  "review_note": "stutzman.com belongs to an unrelated Stutzman consulting business, not Marlin Stutzman; removed by review."
+  }
 }
