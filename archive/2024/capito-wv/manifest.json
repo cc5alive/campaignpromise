@@ -1,19 +1,39 @@
 {
   "name": "Shelley Moore Capito",
   "domains_tried": [
-    "shelleymoorecapito.com",
-    "capitoforwv.com",
-    "capitoforsenate.com"
+    "capito2020.com",
+    "shelleycapito.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://capito2020.com/",
+      "timestamp": "20241010224253",
+      "wayback": "https://web.archive.org/web/20241010224253/https://capito2020.com/",
+      "wayback_raw": "https://web.archive.org/web/20241010224253id_/https://capito2020.com/",
+      "file": "archive/2024/capito-wv/home.html",
+      "text_file": "archive/2024/capito-wv/home.txt",
+      "bytes": 60927,
+      "sha256_html": "d070b66b8b6c82637b35dc6f461d9a36af3ad68f79593abc40b233aa460d145d",
+      "sha256_text": "25512dffad76e57ec74270b59cb4ecc4e9940f7c9ff0104983b78f48f1353c63"
+    },
+    {
+      "original": "https://capito2020.com/2019/06/wv-rnc-members-stand-with-capito/",
+      "timestamp": "20241010224923",
+      "wayback": "https://web.archive.org/web/20241010224923/https://capito2020.com/2019/06/wv-rnc-members-stand-with-capito/",
+      "wayback_raw": "https://web.archive.org/web/20241010224923id_/https://capito2020.com/2019/06/wv-rnc-members-stand-with-capito/",
+      "file": "archive/2024/capito-wv/2019-06-wv-rnc-members-stand-with-capito.html",
+      "text_file": "archive/2024/capito-wv/2019-06-wv-rnc-members-stand-with-capito.txt",
+      "bytes": 57298,
+      "sha256_html": "5866280203618c33786e2c39cb4e9cc9dfd81195ebfbbd22931c6e0cd121c440",
+      "sha256_text": "ccfdaf83f26cf4e1096f0720cf6647619030b9841eeba99c12fa7eaafdbbabbb"
+    }
+  ],
   "snapshots_found": {
-    "shelleymoorecapito.com": 0,
-    "capitoforwv.com": 0,
-    "capitoforsenate.com": 0
+    "capito2020.com": 44
   },
-  "generated_utc": "2026-12-02T06:03:33Z",
+  "generated_utc": "2026-12-02T07:40:44Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
