@@ -1,13 +1,15 @@
 {
   "name": "Maxine Waters",
   "domains_tried": [
-    "maxinewatersforcongress.com"
+    "maxinewaters.com",
+    "maxinewatersforcongress.org"
   ],
   "pages": [],
   "snapshots_found": {
-    "maxinewatersforcongress.com": 0
+    "maxinewaters.com": 0,
+    "maxinewatersforcongress.org": 0
   },
-  "generated_utc": "2026-11-26T08:33:52Z",
+  "generated_utc": "2026-12-02T06:09:45Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
