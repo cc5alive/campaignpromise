@@ -1,15 +1,25 @@
 {
   "name": "Lloyd Smucker",
   "domains_tried": [
-    "smuckerforcongress.com",
-    "lloydsmucker.com"
+    "smuckerforcongress.org"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.smuckerforcongress.org/",
+      "timestamp": "20240810113118",
+      "wayback": "https://web.archive.org/web/20240810113118/https://www.smuckerforcongress.org/",
+      "wayback_raw": "https://web.archive.org/web/20240810113118id_/https://www.smuckerforcongress.org/",
+      "file": "archive/2024/smucker-pa/home.html",
+      "text_file": "archive/2024/smucker-pa/home.txt",
+      "bytes": 114,
+      "sha256_html": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
   "snapshots_found": {
-    "smuckerforcongress.com": 0,
-    "lloydsmucker.com": 0
+    "smuckerforcongress.org": 1
   },
-  "generated_utc": "2026-11-26T09:03:30Z",
+  "generated_utc": "2026-12-02T06:33:02Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
