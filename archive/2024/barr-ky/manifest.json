@@ -1,13 +1,26 @@
 {
   "name": "Andy Barr",
   "domains_tried": [
-    "barrforsenate.com"
+    "andybarr.com",
+    "barrforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.andybarr.com/",
+      "timestamp": "20240916214451",
+      "wayback": "https://web.archive.org/web/20240916214451/https://www.andybarr.com/",
+      "wayback_raw": "https://web.archive.org/web/20240916214451id_/https://www.andybarr.com/",
+      "file": "archive/2024/barr-ky/home.html",
+      "text_file": "archive/2024/barr-ky/home.txt",
+      "bytes": 58756,
+      "sha256_html": "1450a851454c8163c1eb9a20a454c9700de7ea3d325c0406a32a6406172890b3",
+      "sha256_text": "a3c44069bdeb819484fe97c5e24617e97633dce7e0312a31be5fdd37f50e472b"
+    }
+  ],
   "snapshots_found": {
-    "barrforsenate.com": 0
+    "andybarr.com": 1475
   },
-  "generated_utc": "2026-11-26T08:42:17Z",
+  "generated_utc": "2026-12-02T06:10:18Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
