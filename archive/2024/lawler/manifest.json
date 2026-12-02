@@ -9,13 +9,7 @@
     {
       "original": "https://www.lawlerforcongress.com/",
       "timestamp": "20241105160000",
-      "wayback": "https://web.archive.org/web/20241105160000/https://www.lawlerforcongress.com/",
-      "wayback_raw": "https://web.archive.org/web/20241105160000id_/https://www.lawlerforcongress.com/",
-      "file": "archive/2024/lawler/home.html",
-      "text_file": "archive/2024/lawler/home.txt",
-      "bytes": 65714,
-      "sha256_html": "ed8bcc13e717b71726fe52e86bedb9001a920333ac10fc3cded0da67de876050",
-      "sha256_text": "6197f671e2ee5fe7f77b3575c8021fb56280f8a56cf8953013d03fab63ebf1f1"
+      "error": "no response"
     },
     {
       "original": "https://www.lawlerforcongress.com/issues/",
@@ -143,7 +137,7 @@
     "mikelawler.com": 0,
     "lawlerforcongress.com": 237
   },
-  "generated_utc": "2026-11-14T08:27:34Z",
+  "generated_utc": "2026-12-02T08:21:53Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
