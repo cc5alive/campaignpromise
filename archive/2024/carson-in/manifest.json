@@ -1,13 +1,26 @@
 {
   "name": "Andr\u00e9 Carson",
   "domains_tried": [
-    "andrecarsonforcongress.com"
+    "andrecarson.com",
+    "carsonforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://andrecarson.com/",
+      "timestamp": "20241105202230",
+      "wayback": "https://web.archive.org/web/20241105202230/https://andrecarson.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105202230id_/https://andrecarson.com/",
+      "file": "archive/2024/carson-in/home.html",
+      "text_file": "archive/2024/carson-in/home.txt",
+      "bytes": 83133,
+      "sha256_html": "63606228b8d1fe89078eaafc59709652b537e302565245fa124aa5a43d0de7ff",
+      "sha256_text": "29d213f81a45fd10ddad8544c5092c6e7d525efcd28f2a10bbb717990ca278e9"
+    }
+  ],
   "snapshots_found": {
-    "andrecarsonforcongress.com": 0
+    "andrecarson.com": 22
   },
-  "generated_utc": "2026-11-26T07:26:34Z",
+  "generated_utc": "2026-12-02T05:58:56Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
