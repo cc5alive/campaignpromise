@@ -1,13 +1,136 @@
 {
   "name": "Tina Smith",
   "domains_tried": [
-    "tinasmithmn.com"
+    "tinaforminnesota.com",
+    "tinasmith.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://tinaforminnesota.com/",
+      "timestamp": "20241101044854",
+      "wayback": "https://web.archive.org/web/20241101044854/https://tinaforminnesota.com/",
+      "wayback_raw": "https://web.archive.org/web/20241101044854id_/https://tinaforminnesota.com/",
+      "file": "archive/2024/smith-mn/home.html",
+      "text_file": "archive/2024/smith-mn/home.txt",
+      "bytes": 62240,
+      "sha256_html": "165dc56b28818a9ec945f28ddd66a69a3e9b9b891c4c09bc0dd18f8b9ee678ba",
+      "sha256_text": "4b841f7dd0b9c4b9dda392bfb8e99615ed389f964151b6a8bd03cee6b912c467"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/",
+      "timestamp": "20241027232617",
+      "wayback": "https://web.archive.org/web/20241027232617/https://tinaforminnesota.com/vision/",
+      "wayback_raw": "https://web.archive.org/web/20241027232617id_/https://tinaforminnesota.com/vision/",
+      "file": "archive/2024/smith-mn/vision.html",
+      "text_file": "archive/2024/smith-mn/vision.txt",
+      "bytes": 61805,
+      "sha256_html": "5a0df40a2f07e35afd23c51c04f4cef19a2afc2cf8dd41294df511a56678b1d3",
+      "sha256_text": "5965e0d34c28edab5983fba500cf87ef995ab493d7cd9ebb38dd99bab7b323c6"
+    },
+    {
+      "original": "https://tinaforminnesota.com/press/mpr-debate-sen-tina-smith-stands-up-for-minnesotans-with-pre-existing-conditions-while-jason-lewis-voted-to-gut-health-care-protections/",
+      "timestamp": "20240804050140",
+      "wayback": "https://web.archive.org/web/20240804050140/https://tinaforminnesota.com/press/mpr-debate-sen-tina-smith-stands-up-for-minnesotans-with-pre-existing-conditions-while-jason-lewis-voted-to-gut-health-care-protections/",
+      "wayback_raw": "https://web.archive.org/web/20240804050140id_/https://tinaforminnesota.com/press/mpr-debate-sen-tina-smith-stands-up-for-minnesotans-with-pre-existing-conditions-while-jason-lewis-voted-to-gut-health-care-protections/",
+      "file": "archive/2024/smith-mn/press-mpr-debate-sen-tina-smith-stands-up-for-minnesotans-with-pre-existing-conditions-while-jason-lewis-voted-to-gut-health-care-protections.html",
+      "text_file": "archive/2024/smith-mn/press-mpr-debate-sen-tina-smith-stands-up-for-minnesotans-with-pre-existing-conditions-while-jason-lewis-voted-to-gut-health-care-protections.txt",
+      "bytes": 63262,
+      "sha256_html": "71cb769e8c9d45179c9af5609741be1b3634aac311175007569a4551c71e778d",
+      "sha256_text": "e0bb5b86e2266f2f366a780c415ef91e11c3da2f5ae6f4802465c9e9b7cc3b58"
+    },
+    {
+      "original": "https://tinaforminnesota.com/press/mpr-debate-u-s-senator-tina-smith-believes-we-need-systemic-reforms-to-policing-so-that-every-minnesotan-feels-safe-in-their-communities/",
+      "timestamp": "20240804060917",
+      "wayback": "https://web.archive.org/web/20240804060917/https://tinaforminnesota.com/press/mpr-debate-u-s-senator-tina-smith-believes-we-need-systemic-reforms-to-policing-so-that-every-minnesotan-feels-safe-in-their-communities/",
+      "wayback_raw": "https://web.archive.org/web/20240804060917id_/https://tinaforminnesota.com/press/mpr-debate-u-s-senator-tina-smith-believes-we-need-systemic-reforms-to-policing-so-that-every-minnesotan-feels-safe-in-their-communities/",
+      "file": "archive/2024/smith-mn/press-mpr-debate-u-s-senator-tina-smith-believes-we-need-systemic-reforms-to-policing-so-that-every-minnesotan-feels-safe-in-their-communities.html",
+      "text_file": "archive/2024/smith-mn/press-mpr-debate-u-s-senator-tina-smith-believes-we-need-systemic-reforms-to-policing-so-that-every-minnesotan-feels-safe-in-their-communities.txt",
+      "bytes": 58737,
+      "sha256_html": "93d326bf65d75bd8a72109971b152e56484d41d5fd7986c9864cab7ae4ce145f",
+      "sha256_text": "d62a48fe4eb46351d2669c06eade55a5f4d126b9aac6be3994390f342038af10"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/affordable-high-quality-health-care/",
+      "timestamp": "20241004184220",
+      "wayback": "https://web.archive.org/web/20241004184220/https://tinaforminnesota.com/vision/affordable-high-quality-health-care/",
+      "wayback_raw": "https://web.archive.org/web/20241004184220id_/https://tinaforminnesota.com/vision/affordable-high-quality-health-care/",
+      "file": "archive/2024/smith-mn/vision-affordable-high-quality-health-care.html",
+      "text_file": "archive/2024/smith-mn/vision-affordable-high-quality-health-care.txt",
+      "bytes": 47990,
+      "sha256_html": "4745fbbfbf35d03567394dacffb84463f3dfe9421e7d0706aabc8a5415ddde28",
+      "sha256_text": "6b5e2d858a0376c04a9a7cde5e7015f7c4cd02e051d71c07b70e0c91551d199c"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/dreamers-and-immigrants/",
+      "timestamp": "20241027232624",
+      "wayback": "https://web.archive.org/web/20241027232624/https://tinaforminnesota.com/vision/dreamers-and-immigrants/",
+      "wayback_raw": "https://web.archive.org/web/20241027232624id_/https://tinaforminnesota.com/vision/dreamers-and-immigrants/",
+      "file": "archive/2024/smith-mn/vision-dreamers-and-immigrants.html",
+      "text_file": "archive/2024/smith-mn/vision-dreamers-and-immigrants.txt",
+      "bytes": 45654,
+      "sha256_html": "3eea9bf56cb6a8e7a5f0b99cc31802c857eb3c82b9b55836dc01b42772746bd2",
+      "sha256_text": "3ae4f7fce3a9f1087a13db13cbc0f81f74f8cd6a440cfff5ebb99dd29019ad75"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/protecting-and-preserving-social-security/",
+      "timestamp": "20241004174441",
+      "wayback": "https://web.archive.org/web/20241004174441/https://tinaforminnesota.com/vision/protecting-and-preserving-social-security/",
+      "wayback_raw": "https://web.archive.org/web/20241004174441id_/https://tinaforminnesota.com/vision/protecting-and-preserving-social-security/",
+      "file": "archive/2024/smith-mn/vision-protecting-and-preserving-social-security.html",
+      "text_file": "archive/2024/smith-mn/vision-protecting-and-preserving-social-security.txt",
+      "bytes": 45099,
+      "sha256_html": "d2e38e614223321b0ff1c8318bc21cb29c1d710ec4b362f0a346d66934c8ea52",
+      "sha256_text": "5218f0a32ae1279fda2dada810f44a1b7a4f60d25ece68b7ccb4175ea8272d85"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/quality-education-for-all-minnesotans/",
+      "timestamp": "20240919194418",
+      "wayback": "https://web.archive.org/web/20240919194418/https://tinaforminnesota.com/vision/quality-education-for-all-minnesotans/",
+      "wayback_raw": "https://web.archive.org/web/20240919194418id_/https://tinaforminnesota.com/vision/quality-education-for-all-minnesotans/",
+      "file": "archive/2024/smith-mn/vision-quality-education-for-all-minnesotans.html",
+      "text_file": "archive/2024/smith-mn/vision-quality-education-for-all-minnesotans.txt",
+      "bytes": 45132,
+      "sha256_html": "56c9600f1495d8b2cbdaafe8c0838b041cecd4897705e23bb5086ff5a4ecd118",
+      "sha256_text": "41853c07c201f9ebbb58d48cf9929f49da8bda44ddc82e95781977c054a22bbf"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/strengthening/",
+      "timestamp": "20241004184648",
+      "wayback": "https://web.archive.org/web/20241004184648/https://tinaforminnesota.com/vision/strengthening/",
+      "wayback_raw": "https://web.archive.org/web/20241004184648id_/https://tinaforminnesota.com/vision/strengthening/",
+      "file": "archive/2024/smith-mn/vision-strengthening.html",
+      "text_file": "archive/2024/smith-mn/vision-strengthening.txt",
+      "bytes": 44650,
+      "sha256_html": "7798066078b7cdf618fb55fd5ceb217eabf8b5e4fda5247e08b9f7aede3aa6fd",
+      "sha256_text": "ec31795383942a298b6ac5e1cb85e3a4d6d02bad46c02db94fd722f91620cae4"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/supporting-minnesotas-farmers-and-rural-communities/",
+      "timestamp": "20240919210352",
+      "wayback": "https://web.archive.org/web/20240919210352/https://tinaforminnesota.com/vision/supporting-minnesotas-farmers-and-rural-communities/",
+      "wayback_raw": "https://web.archive.org/web/20240919210352id_/https://tinaforminnesota.com/vision/supporting-minnesotas-farmers-and-rural-communities/",
+      "file": "archive/2024/smith-mn/vision-supporting-minnesotas-farmers-and-rural-communities.html",
+      "text_file": "archive/2024/smith-mn/vision-supporting-minnesotas-farmers-and-rural-communities.txt",
+      "bytes": 45413,
+      "sha256_html": "85e4b572bd416c4c44476a065ce7d1ac730601dabff3f28c7bba68ac05595d7a",
+      "sha256_text": "0e4c1cc977e3b51c3343f7bc0d045609303c96d7b94c7fad32d5a15028e3608d"
+    },
+    {
+      "original": "https://tinaforminnesota.com/vision/taking-on-special-interests-and-campaign-finance-reform/",
+      "timestamp": "20240919220916",
+      "wayback": "https://web.archive.org/web/20240919220916/https://tinaforminnesota.com/vision/taking-on-special-interests-and-campaign-finance-reform/",
+      "wayback_raw": "https://web.archive.org/web/20240919220916id_/https://tinaforminnesota.com/vision/taking-on-special-interests-and-campaign-finance-reform/",
+      "file": "archive/2024/smith-mn/vision-taking-on-special-interests-and-campaign-finance-reform.html",
+      "text_file": "archive/2024/smith-mn/vision-taking-on-special-interests-and-campaign-finance-reform.txt",
+      "bytes": 45010,
+      "sha256_html": "439fa521882be548e25bd81047b12579bdfdbcff244d85a383ad145789ab4561",
+      "sha256_text": "3a5c2626f9ec8d61d024392cd4242f473ecd1d9b4359bd957d1761b53460e18e"
+    }
+  ],
   "snapshots_found": {
-    "tinasmithmn.com": 0
+    "tinaforminnesota.com": 22
   },
-  "generated_utc": "2026-11-26T07:58:52Z",
+  "generated_utc": "2026-12-02T06:29:09Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
