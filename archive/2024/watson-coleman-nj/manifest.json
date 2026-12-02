@@ -1,15 +1,36 @@
 {
   "name": "Bonnie Watson Coleman",
   "domains_tried": [
-    "bonniewatsoncoleman.org",
-    "bonniewatsoncoleman.com"
+    "bonnieforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.bonnieforcongress.com/",
+      "timestamp": "20241105211328",
+      "wayback": "https://web.archive.org/web/20241105211328/https://www.bonnieforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105211328id_/https://www.bonnieforcongress.com/",
+      "file": "archive/2024/watson-coleman-nj/home.html",
+      "text_file": "archive/2024/watson-coleman-nj/home.txt",
+      "bytes": 59279,
+      "sha256_html": "ff117e38a62d34496e2f7023529b042e4120cf72f3161a8a336916ae6255c90d",
+      "sha256_text": "e8e739820628b9f9287073efcf96d17a23f4b2b00c3521212f2969413cf9220c"
+    },
+    {
+      "original": "https://www.bonnieforcongress.com/about",
+      "timestamp": "20241105210608",
+      "wayback": "https://web.archive.org/web/20241105210608/https://www.bonnieforcongress.com/about",
+      "wayback_raw": "https://web.archive.org/web/20241105210608id_/https://www.bonnieforcongress.com/about",
+      "file": "archive/2024/watson-coleman-nj/about.html",
+      "text_file": "archive/2024/watson-coleman-nj/about.txt",
+      "bytes": 35556,
+      "sha256_html": "ffdc862cd0aa2fa242f7fb007159d19bd7a71b1634e5bcf8c816cfde67ee0c66",
+      "sha256_text": "95b2c7233f8388faa910a02b11cf5ecbd90a45ed8485ce5c7e3a8db9fad2e81b"
+    }
+  ],
   "snapshots_found": {
-    "bonniewatsoncoleman.org": 0,
-    "bonniewatsoncoleman.com": 0
+    "bonnieforcongress.com": 37
   },
-  "generated_utc": "2026-11-26T09:06:12Z",
+  "generated_utc": "2026-12-02T06:33:09Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
