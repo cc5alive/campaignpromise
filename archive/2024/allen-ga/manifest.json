@@ -1,13 +1,81 @@
 {
   "name": "Rick W. Allen",
   "domains_tried": [
-    "rickwallenforcongress.com"
+    "rickallen.com",
+    "rickallenforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://rickallen.com/",
+      "timestamp": "20241017143322",
+      "wayback": "https://web.archive.org/web/20241017143322/https://rickallen.com/",
+      "wayback_raw": "https://web.archive.org/web/20241017143322id_/https://rickallen.com/",
+      "file": "archive/2024/allen-ga/home.html",
+      "text_file": "archive/2024/allen-ga/home.txt",
+      "bytes": 42779,
+      "sha256_html": "31e699cf71d9a4c4b6939e40af5338dbb2933fb31c9e3456c20d25360c86299f",
+      "sha256_text": "7de7f715386e52c35b2d06ec18a72c9234e67e25e027ad97571e507a450c2367"
+    },
+    {
+      "original": "https://rickallen.com/a-little-backstage-into-my-art-show-with-the-virginia-state-police-dont-forget-to-join-my-vip-club-for-more-exclusive-content-like-this/",
+      "timestamp": "20240811115546",
+      "wayback": "https://web.archive.org/web/20240811115546/https://rickallen.com/a-little-backstage-into-my-art-show-with-the-virginia-state-police-dont-forget-to-join-my-vip-club-for-more-exclusive-content-like-this/",
+      "wayback_raw": "https://web.archive.org/web/20240811115546id_/https://rickallen.com/a-little-backstage-into-my-art-show-with-the-virginia-state-police-dont-forget-to-join-my-vip-club-for-more-exclusive-content-like-this/",
+      "file": "archive/2024/allen-ga/a-little-backstage-into-my-art-show-with-the-virginia-state-police-dont-forget-to-join-my-vip-club-for-more-exclusive-content-like-this.html",
+      "text_file": "archive/2024/allen-ga/a-little-backstage-into-my-art-show-with-the-virginia-state-police-dont-forget-to-join-my-vip-club-for-more-exclusive-content-like-this.txt",
+      "bytes": 43316,
+      "sha256_html": "34f0a5fd371aa5ec465060cbd6cbc3a11612b711f07ea7920e9fbf26dca770d7",
+      "sha256_text": "4186c015e69d4a0d1b7c4e66e536257d585964711338a398eab53c1ab8c7c406"
+    },
+    {
+      "original": "https://rickallen.com/a-video-made-for-stand-up-for-heroes-that-shows-the-struggle-with-ptsd/",
+      "timestamp": "20240920065745",
+      "wayback": "https://web.archive.org/web/20240920065745/https://rickallen.com/a-video-made-for-stand-up-for-heroes-that-shows-the-struggle-with-ptsd/",
+      "wayback_raw": "https://web.archive.org/web/20240920065745id_/https://rickallen.com/a-video-made-for-stand-up-for-heroes-that-shows-the-struggle-with-ptsd/",
+      "file": "archive/2024/allen-ga/a-video-made-for-stand-up-for-heroes-that-shows-the-struggle-with-ptsd.html",
+      "text_file": "archive/2024/allen-ga/a-video-made-for-stand-up-for-heroes-that-shows-the-struggle-with-ptsd.txt",
+      "bytes": 42720,
+      "sha256_html": "ead26f918c4268e7d913fe513788c65f3b06897cc43ffee8f6942e31800ecc23",
+      "sha256_text": "76a7a0e9fd7c714b57d086055788511c77c6a0eba282e30485a57edef3ada811"
+    },
+    {
+      "original": "https://rickallen.com/afya-this-hip-hop-revolutionary-embraces-plant-based-living-leading-hip-hop-into-a-healthier-future-big-respect/",
+      "timestamp": "20241013165250",
+      "wayback": "https://web.archive.org/web/20241013165250/https://rickallen.com/afya-this-hip-hop-revolutionary-embraces-plant-based-living-leading-hip-hop-into-a-healthier-future-big-respect/",
+      "wayback_raw": "https://web.archive.org/web/20241013165250id_/https://rickallen.com/afya-this-hip-hop-revolutionary-embraces-plant-based-living-leading-hip-hop-into-a-healthier-future-big-respect/",
+      "file": "archive/2024/allen-ga/afya-this-hip-hop-revolutionary-embraces-plant-based-living-leading-hip-hop-into-a-healthier-future-big-respect.html",
+      "text_file": "archive/2024/allen-ga/afya-this-hip-hop-revolutionary-embraces-plant-based-living-leading-hip-hop-into-a-healthier-future-big-respect.txt",
+      "bytes": 43146,
+      "sha256_html": "16b4a82fd727e9016b10cdd85591f421f9c119675e8388979338a3bd39731923",
+      "sha256_text": "a3ae6e945bcb24dc5da7342ce37e1de1cbf3c9b22678811c7ea757d697a52b31"
+    },
+    {
+      "original": "https://rickallen.com/from-rick-allens-art-collection-women-in-fight/",
+      "timestamp": "20240811114628",
+      "wayback": "https://web.archive.org/web/20240811114628/https://rickallen.com/from-rick-allens-art-collection-women-in-fight/",
+      "wayback_raw": "https://web.archive.org/web/20240811114628id_/https://rickallen.com/from-rick-allens-art-collection-women-in-fight/",
+      "file": "archive/2024/allen-ga/from-rick-allens-art-collection-women-in-fight.html",
+      "text_file": "archive/2024/allen-ga/from-rick-allens-art-collection-women-in-fight.txt",
+      "bytes": 42937,
+      "sha256_html": "c337554cf613b1e234441f8de25a295c67b97c86731255977430977e4ae03b93",
+      "sha256_text": "7b0dfa9966fd131fc73b3ddcbde963e75fac8d4aecd327977766f81648c2add6"
+    },
+    {
+      "original": "https://rickallen.com/stand-up-vegas/",
+      "timestamp": "20240920065935",
+      "wayback": "https://web.archive.org/web/20240920065935/https://rickallen.com/stand-up-vegas/",
+      "wayback_raw": "https://web.archive.org/web/20240920065935id_/https://rickallen.com/stand-up-vegas/",
+      "file": "archive/2024/allen-ga/stand-up-vegas.html",
+      "text_file": "archive/2024/allen-ga/stand-up-vegas.txt",
+      "bytes": 42330,
+      "sha256_html": "f15b266b662cf8037fcd7fd45c754932cb8f366542982f1fc7b65d4eab5a5df0",
+      "sha256_text": "0ac966942304ee36041e4287b4d12e2a572c06141585e7aa88cbb1ca7b18cec5"
+    }
+  ],
   "snapshots_found": {
-    "rickwallenforcongress.com": 0
+    "rickallen.com": 559
   },
-  "generated_utc": "2026-11-26T08:51:22Z",
+  "generated_utc": "2026-12-02T06:13:16Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
