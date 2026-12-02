@@ -1,174 +1,43 @@
 {
- "loudermilkforcongress.com": [
-  [
-   "20240719154030",
-   "301",
-   301,
-   "https://web.archive.org/web/20240719154030id_/https://standwithbarry.com/"
-  ],
-  [
-   "20240719192108",
-   "301",
-   301,
-   "https://web.archive.org/web/20240719192108id_/https://standwithbarry.com/"
-  ],
-  [
-   "20240925041645",
-   "301",
-   301,
-   "https://web.archive.org/web/20240925041645id_/https://standwithbarry.com/"
-  ]
- ],
- "stutzmanforcongress.com": [
-  [
-   "20240521174052",
-   "302",
-   302,
-   "https://web.archive.org/web/20240521174052id_/https://marlinstutzman.org/"
-  ],
-  [
-   "20240529055312",
-   "302",
-   302,
-   "https://web.archive.org/web/20240529055312id_/https://marlinstutzman.org/"
-  ],
-  [
-   "20240529060719",
-   "302",
-   302,
-   "https://web.archive.org/web/20240529060719id_/https://marlinstutzman.org/"
-  ]
- ],
- "marlinstutzman.com": [],
  "marlinstutzman.org": [],
- "cisnerosforcongress.com": [
+ "troycarter4congress.com": [
   [
-   "20241014204115",
-   "301",
-   301,
-   "https://web.archive.org/web/20241014204115id_/https://gilonthehill.com/"
-  ],
-  [
-   "20241028005922",
-   "301",
-   301,
-   "https://web.archive.org/web/20241028005922id_/https://gilonthehill.com/"
-  ],
-  [
-   "20241030071946",
-   "301",
-   301,
-   "https://web.archive.org/web/20241030071946id_/https://gilonthehill.com/"
-  ]
- ],
- "gilforcongress.com": [
-  [
-   "20240905211320",
-   "301",
-   404,
-   null
-  ],
-  [
-   "20240905211320",
-   "301",
-   404,
-   null
-  ],
-  [
-   "20240905211321",
+   "20240102011124",
    "301",
    302,
-   "https://web.archive.org/web/20240905211320id_/https://www.gilforcongress.com/"
+   "https://web.archive.org/web/20240102001915id_/https://troycarter4congress.com/"
+  ],
+  [
+   "20240216101557",
+   "301",
+   200,
+   null
+  ],
+  [
+   "20240909123801",
+   "301",
+   403,
+   null
   ]
  ],
- "capitoforsenate.com": [
+ "www.troycarter4congress.com": [
   [
-   "20240518221936",
+   "20240102011124",
    "301",
-   301,
-   "https://web.archive.org/web/20240518221936id_/http://capito2020.com/"
+   302,
+   "https://web.archive.org/web/20240102001915id_/https://troycarter4congress.com/"
   ],
   [
-   "20240518223659",
+   "20240216101557",
    "301",
-   301,
-   "https://web.archive.org/web/20240518223659id_/http://capito2020.com/"
+   200,
+   null
   ],
   [
-   "20241009222150",
+   "20240909123801",
    "301",
-   301,
-   "https://web.archive.org/web/20241009222150id_/http://capito2020.com/"
-  ]
- ],
- "shelleymoorecapito.com": [
-  [
-   "20240118011804",
-   "301",
-   301,
-   "https://web.archive.org/web/20240118011804id_/http://capito2020.com/"
-  ]
- ],
- "maxinewaters.org": [
-  [
-   "20240916004615",
-   "301",
-   301,
-   "https://web.archive.org/web/20240916004615id_/https://rdmemorialpublicschool.com/"
-  ],
-  [
-   "20240916004616",
-   "301",
-   301,
-   "https://web.archive.org/web/20240916004616id_/https://rdmemorialpublicschool.com/"
-  ],
-  [
-   "20240916004616",
-   "301",
-   301,
-   "https://web.archive.org/web/20240916004616id_/https://rdmemorialpublicschool.com/"
-  ]
- ],
- "andrecarsonforcongress.com": [
-  [
-   "20240701193802",
-   "301",
-   301,
-   "https://web.archive.org/web/20240701193802id_/http://www.andrecarson.com/"
-  ],
-  [
-   "20240704133004",
-   "301",
-   301,
-   "https://web.archive.org/web/20240704133004id_/http://www.andrecarson.com/"
-  ],
-  [
-   "20240726024744",
-   "301",
-   301,
-   "https://web.archive.org/web/20240726024744id_/http://www.andrecarson.com/"
-  ]
- ],
- "carsonforcongress.com": [
-  [
-   "20240714040559",
-   "301",
-   301,
-   "https://web.archive.org/web/20240714040559id_/http://www.andrecarson.com/"
-  ],
-  [
-   "20240714040603",
-   "301",
-   301,
-   "https://web.archive.org/web/20240714040603id_/http://www.andrecarson.com/"
-  ]
- ],
- "carterforcongress.com": [
-  [
-   "20240118011906",
-   "301",
-   301,
-   "https://web.archive.org/web/20240118011906id_/http://www.carterforct.com/"
+   403,
+   null
   ]
  ]
 }
