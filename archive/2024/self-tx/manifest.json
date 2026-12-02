@@ -1,13 +1,26 @@
 {
   "name": "Keith Self",
   "domains_tried": [
-    "selfforcongress.com"
+    "keithself.com",
+    "keithselfforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://keithself.com/",
+      "timestamp": "20241105110552",
+      "wayback": "https://web.archive.org/web/20241105110552/https://keithself.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105110552id_/https://keithself.com/",
+      "file": "archive/2024/self-tx/home.html",
+      "text_file": "archive/2024/self-tx/home.txt",
+      "bytes": 222576,
+      "sha256_html": "c76ab41ee5178ad1597b877a27b922e8120afc041412bd6afec3a4ae1d419cdb",
+      "sha256_text": "93616ebc9edcc8d8be357f18ac05c80db5c508ca0245aec9088f3cc5128ece8a"
+    }
+  ],
   "snapshots_found": {
-    "selfforcongress.com": 0
+    "keithself.com": 11
   },
-  "generated_utc": "2026-11-26T09:13:16Z",
+  "generated_utc": "2026-12-02T06:24:26Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
