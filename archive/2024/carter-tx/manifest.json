@@ -1,17 +1,29 @@
 {
   "name": "John R. Carter",
   "domains_tried": [
-    "judgecarter.com",
-    "johncarter.com"
+    "johncarterforcongress.com",
+    "judgecarter.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.johncarterforcongress.com/issues/",
+      "timestamp": "20241105100011",
+      "wayback": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+      "wayback_raw": "https://web.archive.org/web/20241105100011id_/https://www.johncarterforcongress.com/issues/",
+      "file": "archive/2024/carter-tx/issues.html",
+      "text_file": "archive/2024/carter-tx/issues.txt",
+      "bytes": 52370,
+      "sha256_html": "495e00535223b0aad98786af1547285a89a21d3dd387f4a82ffcf9af51b86c9f",
+      "sha256_text": "7ca3dd57e8f3396df5e00d8b37dc3411aff844d2a22f3f3e76e8640853ac2941"
+    }
+  ],
   "snapshots_found": {
-    "judgecarter.com": 0,
-    "johncarter.com": 0
+    "johncarterforcongress.com": 0,
+    "judgecarter.com": 0
   },
-  "generated_utc": "2026-12-02T06:00:21Z",
+  "generated_utc": "2026-12-02T07:43:38Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
