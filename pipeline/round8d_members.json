@@ -1,0 +1,462 @@
+{
+ "_note": "Round 8d: retry for members whose round 8 archive came back empty, with alternate campaign domains; the archiver keeps only domains with Wayback snapshots from fall 2024.",
+ "window": {
+  "from": "20240801",
+  "to": "20241105"
+ },
+ "members": [
+  {
+   "key": "durbin-il",
+   "bioguide": "D000563",
+   "name": "Richard J. Durbin",
+   "last": "Durbin",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "IL",
+   "campaign_committee": "C00148999",
+   "domains": [
+    "durbinforsenate.com",
+    "dickdurbin.org"
+   ]
+  },
+  {
+   "key": "capito-wv",
+   "bioguide": "C001047",
+   "name": "Shelley Moore Capito",
+   "last": "Capito",
+   "party": "R",
+   "chamber": "Senate",
+   "state": "WV",
+   "campaign_committee": "C00539825",
+   "domains": [
+    "shelleymoorecapito.com",
+    "capitoforwv.com",
+    "capitoforsenate.com"
+   ]
+  },
+  {
+   "key": "carson-in",
+   "bioguide": "C001072",
+   "name": "Andr\u00e9 Carson",
+   "last": "Carson",
+   "party": "D",
+   "chamber": "House",
+   "state": "IN",
+   "campaign_committee": "C00442921",
+   "domains": [
+    "andrecarson.com",
+    "carsonforcongress.com"
+   ]
+  },
+  {
+   "key": "carter-tx",
+   "bioguide": "C001051",
+   "name": "John R. Carter",
+   "last": "Carter",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "campaign_committee": "C00371203",
+   "domains": [
+    "judgecarter.com",
+    "johncarter.com"
+   ]
+  },
+  {
+   "key": "cleaver-mo",
+   "bioguide": "C001061",
+   "name": "Emanuel Cleaver",
+   "last": "Cleaver",
+   "party": "D",
+   "chamber": "House",
+   "state": "MO",
+   "campaign_committee": "C00395848",
+   "domains": [
+    "emanuelcleaver.com",
+    "cleaverforcongress.com"
+   ]
+  },
+  {
+   "key": "green-tx",
+   "bioguide": "G000553",
+   "name": "Al Green",
+   "last": "Green",
+   "party": "D",
+   "chamber": "House",
+   "state": "TX",
+   "campaign_committee": "C00578567",
+   "domains": [
+    "congressmanalgreen.com",
+    "algreenforcongress.com"
+   ]
+  },
+  {
+   "key": "keating-ma",
+   "bioguide": "K000375",
+   "name": "William R. Keating",
+   "last": "Keating",
+   "party": "D",
+   "chamber": "House",
+   "state": "MA",
+   "campaign_committee": "C00479063",
+   "domains": [
+    "keatingforcongress.com",
+    "billkeating.com"
+   ]
+  },
+  {
+   "key": "lujan-nm",
+   "bioguide": "L000570",
+   "name": "Ben Ray Luj\u00e1n",
+   "last": "Luj\u00e1n",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "NM",
+   "campaign_committee": "C00443689",
+   "domains": [
+    "benraylujan.com",
+    "lujanforsenate.com"
+   ]
+  },
+  {
+   "key": "mccaul-tx",
+   "bioguide": "M001157",
+   "name": "Michael T. McCaul",
+   "last": "McCaul",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "campaign_committee": "C00392688",
+   "domains": [
+    "michaelmccaul.com"
+   ]
+  },
+  {
+   "key": "thompson-ms",
+   "bioguide": "T000193",
+   "name": "Bennie G. Thompson",
+   "last": "Thompson",
+   "party": "D",
+   "chamber": "House",
+   "state": "MS",
+   "campaign_committee": "C00279851",
+   "domains": [
+    "benniethompson.com",
+    "benniethompsonforcongress.com"
+   ]
+  },
+  {
+   "key": "velazquez-ny",
+   "bioguide": "V000081",
+   "name": "Nydia M. Vel\u00e1zquez",
+   "last": "Vel\u00e1zquez",
+   "party": "D",
+   "chamber": "House",
+   "state": "NY",
+   "campaign_committee": "C00271312",
+   "domains": [
+    "nydiavelazquez.com"
+   ]
+  },
+  {
+   "key": "waters-ca",
+   "bioguide": "W000187",
+   "name": "Maxine Waters",
+   "last": "Waters",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "campaign_committee": "C00167585",
+   "domains": [
+    "maxinewaters.com",
+    "maxinewatersforcongress.org"
+   ]
+  },
+  {
+   "key": "barr-ky",
+   "bioguide": "B001282",
+   "name": "Andy Barr",
+   "last": "Barr",
+   "party": "R",
+   "chamber": "House",
+   "state": "KY",
+   "campaign_committee": "C00467571",
+   "domains": [
+    "andybarr.com",
+    "barrforcongress.com"
+   ]
+  },
+  {
+   "key": "hudson-nc",
+   "bioguide": "H001067",
+   "name": "Richard Hudson",
+   "last": "Hudson",
+   "party": "R",
+   "chamber": "House",
+   "state": "NC",
+   "campaign_committee": "C00504522",
+   "domains": [
+    "richardhudson.org",
+    "hudsonforcongress.com"
+   ]
+  },
+  {
+   "key": "loudermilk-ga",
+   "bioguide": "L000583",
+   "name": "Barry Loudermilk",
+   "last": "Loudermilk",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "campaign_committee": "C00543892",
+   "domains": [
+    "barryloudermilk.com"
+   ]
+  },
+  {
+   "key": "allen-ga",
+   "bioguide": "A000372",
+   "name": "Rick W. Allen",
+   "last": "Allen",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "campaign_committee": "C00504019",
+   "domains": [
+    "rickallen.com",
+    "rickallenforcongress.com"
+   ]
+  },
+  {
+   "key": "panetta-ca",
+   "bioguide": "P000613",
+   "name": "Jimmy Panetta",
+   "last": "Panetta",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "campaign_committee": "C00592154",
+   "domains": [
+    "jimmypanetta.com"
+   ]
+  },
+  {
+   "key": "rutherford-fl",
+   "bioguide": "R000609",
+   "name": "John H. Rutherford",
+   "last": "Rutherford",
+   "party": "R",
+   "chamber": "House",
+   "state": "FL",
+   "campaign_committee": "C00615294",
+   "domains": [
+    "johnrutherford.com",
+    "rutherfordforcongress.com"
+   ]
+  },
+  {
+   "key": "smith-mn",
+   "bioguide": "S001203",
+   "name": "Tina Smith",
+   "last": "Smith",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "MN",
+   "campaign_committee": "C00663781",
+   "domains": [
+    "tinaforminnesota.com",
+    "tinasmith.com"
+   ]
+  },
+  {
+   "key": "garcia-il",
+   "bioguide": "G000586",
+   "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+   "last": "Garc\u00eda",
+   "party": "D",
+   "chamber": "House",
+   "state": "IL",
+   "campaign_committee": "C00661777",
+   "domains": [
+    "chuygarcia.com",
+    "chuyforcongress.com"
+   ]
+  },
+  {
+   "key": "moore-al",
+   "bioguide": "M001212",
+   "name": "Barry Moore",
+   "last": "Moore",
+   "party": "R",
+   "chamber": "House",
+   "state": "AL",
+   "campaign_committee": "C00954974",
+   "domains": [
+    "barrymoore.com",
+    "barrymooreforcongress.com"
+   ]
+  },
+  {
+   "key": "carter-la",
+   "bioguide": "C001125",
+   "name": "Troy A. Carter",
+   "last": "Carter",
+   "party": "D",
+   "chamber": "House",
+   "state": "LA",
+   "campaign_committee": "C00763649",
+   "domains": [
+    "troycarterforcongress.com",
+    "troycarter.com"
+   ]
+  },
+  {
+   "key": "ivey-md",
+   "bioguide": "I000058",
+   "name": "Glenn Ivey",
+   "last": "Ivey",
+   "party": "D",
+   "chamber": "House",
+   "state": "MD",
+   "campaign_committee": "C00792283",
+   "domains": [
+    "glennivey.com",
+    "iveyforcongress.org"
+   ]
+  },
+  {
+   "key": "thanedar-mi",
+   "bioguide": "T000488",
+   "name": "Shri Thanedar",
+   "last": "Thanedar",
+   "party": "D",
+   "chamber": "House",
+   "state": "MI",
+   "campaign_committee": "C00798132",
+   "domains": [
+    "shrithanedar.com",
+    "shriforcongress.org"
+   ]
+  },
+  {
+   "key": "self-tx",
+   "bioguide": "S001224",
+   "name": "Keith Self",
+   "last": "Self",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "campaign_committee": "C00791293",
+   "domains": [
+    "keithself.com",
+    "keithselfforcongress.com"
+   ]
+  },
+  {
+   "key": "stutzman-in",
+   "bioguide": "S001188",
+   "name": "Marlin A. Stutzman",
+   "last": "Stutzman",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "campaign_committee": "C00838110",
+   "domains": [
+    "marlinstutzman.com"
+   ]
+  },
+  {
+   "key": "cisneros-ca",
+   "bioguide": "C001123",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "last": "Cisneros",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "campaign_committee": "C00850420",
+   "domains": [
+    "gilcisneros.com",
+    "gilcisnerosforcongress.com"
+   ]
+  },
+  {
+   "key": "taylor-oh",
+   "bioguide": "T000490",
+   "name": "David J. Taylor",
+   "last": "Taylor",
+   "party": "R",
+   "chamber": "House",
+   "state": "OH",
+   "campaign_committee": "C00860213",
+   "domains": [
+    "davetaylorforcongress.com"
+   ]
+  },
+  {
+   "key": "watson-coleman-nj",
+   "bioguide": "W000822",
+   "name": "Bonnie Watson Coleman",
+   "last": "Watson Coleman",
+   "party": "D",
+   "chamber": "House",
+   "state": "NJ",
+   "campaign_committee": null,
+   "domains": [
+    "bonnieforcongress.com"
+   ]
+  },
+  {
+   "key": "smucker-pa",
+   "bioguide": "S001199",
+   "name": "Lloyd Smucker",
+   "last": "Smucker",
+   "party": "R",
+   "chamber": "House",
+   "state": "PA",
+   "campaign_committee": "C00599464",
+   "domains": [
+    "smuckerforcongress.org"
+   ]
+  },
+  {
+   "key": "miller-wv",
+   "bioguide": "M001205",
+   "name": "Carol D. Miller",
+   "last": "Miller",
+   "party": "R",
+   "chamber": "House",
+   "state": "WV",
+   "campaign_committee": "C00653220",
+   "domains": [
+    "carolmillerwv.com"
+   ]
+  },
+  {
+   "key": "flood-ne",
+   "bioguide": "F000474",
+   "name": "Mike Flood",
+   "last": "Flood",
+   "party": "R",
+   "chamber": "House",
+   "state": "NE",
+   "campaign_committee": "C00801241",
+   "domains": [
+    "mikefloodforcongress.com"
+   ]
+  },
+  {
+   "key": "wied-wi",
+   "bioguide": "W000829",
+   "name": "Tony Wied",
+   "last": "Wied",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "campaign_committee": "C00875518",
+   "domains": [
+    "wied4congress.com",
+    "tonywiedforcongress.com"
+   ]
+  }
+ ]
+}
