@@ -1,19 +1,26 @@
 {
   "name": "Richard J. Durbin",
   "domains_tried": [
-    "dickdurbin.com"
+    "durbinforsenate.com",
+    "dickdurbin.org"
   ],
   "pages": [
     {
-      "original": "https://dickdurbin.com/",
-      "timestamp": "20241031072518",
-      "error": "no response"
+      "original": "https://www.durbinforsenate.com/",
+      "timestamp": "20241030072229",
+      "wayback": "https://web.archive.org/web/20241030072229/https://www.durbinforsenate.com/",
+      "wayback_raw": "https://web.archive.org/web/20241030072229id_/https://www.durbinforsenate.com/",
+      "file": "archive/2024/durbin-il/home.html",
+      "text_file": "archive/2024/durbin-il/home.txt",
+      "bytes": 71697,
+      "sha256_html": "3fe436f19bd02f754b38db98403ed6b2082fee7ec622e4e5c3f822b6e01faf15",
+      "sha256_text": "f561bbf426ef4d00a3504d93b08d12c1e0c52e680a3cb6e79510b452a4e1b347"
     }
   ],
   "snapshots_found": {
-    "dickdurbin.com": 1
+    "durbinforsenate.com": 1
   },
-  "generated_utc": "2026-11-26T07:24:40Z",
+  "generated_utc": "2026-12-02T05:59:38Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
