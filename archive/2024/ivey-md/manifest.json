@@ -1,13 +1,26 @@
 {
   "name": "Glenn Ivey",
   "domains_tried": [
-    "iveyforcongress.com"
+    "glennivey.com",
+    "iveyforcongress.org"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://glennivey.com/",
+      "timestamp": "20241105110019",
+      "wayback": "https://web.archive.org/web/20241105110019/https://glennivey.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105110019id_/https://glennivey.com/",
+      "file": "archive/2024/ivey-md/home.html",
+      "text_file": "archive/2024/ivey-md/home.txt",
+      "bytes": 1234066,
+      "sha256_html": "f7aeb481d649fedec8ed69418b52daca1a39de2d7dbec861a6aa8dab4e851302",
+      "sha256_text": "ba600387ace958152899047b726572fce8df5b76db7679b0abcc361520be75fe"
+    }
+  ],
   "snapshots_found": {
-    "iveyforcongress.com": 0
+    "glennivey.com": 14
   },
-  "generated_utc": "2026-11-26T09:04:21Z",
+  "generated_utc": "2026-12-02T06:22:11Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
