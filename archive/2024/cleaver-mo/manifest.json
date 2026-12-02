@@ -1,13 +1,49 @@
 {
   "name": "Emanuel Cleaver",
   "domains_tried": [
-    "cleaver4congress.com"
+    "emanuelcleaver.com",
+    "cleaverforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "http://cleaverforcongress.com/",
+      "timestamp": "20241008203827",
+      "wayback": "https://web.archive.org/web/20241008203827/http://cleaverforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241008203827id_/http://cleaverforcongress.com/",
+      "file": "archive/2024/cleaver-mo/home.html",
+      "text_file": "archive/2024/cleaver-mo/home.txt",
+      "bytes": 988,
+      "sha256_html": "8d0dedd485f86e66df848bd1268e4318ae86156e6dbc2dde971ca7bf77e2adcc",
+      "sha256_text": "4fedc3ff4d613bfb8ee9dde8c990d1b799dd7134be69654b45027f293a747199"
+    },
+    {
+      "original": "https://cleaverforcongress.com/accomplishments/",
+      "timestamp": "20241105085136",
+      "wayback": "https://web.archive.org/web/20241105085136/https://cleaverforcongress.com/accomplishments/",
+      "wayback_raw": "https://web.archive.org/web/20241105085136id_/https://cleaverforcongress.com/accomplishments/",
+      "file": "archive/2024/cleaver-mo/accomplishments.html",
+      "text_file": "archive/2024/cleaver-mo/accomplishments.txt",
+      "bytes": 7941,
+      "sha256_html": "e44dbfe5667e4d00efc8e84f90c0e87bf16200e52ad3205a636f6248e62d8213",
+      "sha256_text": "111a7fbe91b9d3d3a85ba54b982bc377c50a1643c05a257000224216e03f48a7"
+    },
+    {
+      "original": "https://www.cleaverforcongress.com/about/issues.php",
+      "timestamp": "20241105085051",
+      "wayback": "https://web.archive.org/web/20241105085051/https://www.cleaverforcongress.com/about/issues.php",
+      "wayback_raw": "https://web.archive.org/web/20241105085051id_/https://www.cleaverforcongress.com/about/issues.php",
+      "file": "archive/2024/cleaver-mo/about-issues-php.html",
+      "text_file": "archive/2024/cleaver-mo/about-issues-php.txt",
+      "bytes": 7251,
+      "sha256_html": "158d6c94af7270febea47a11092ebf0d274a6a7a31e9418074c0081c5ee4da07",
+      "sha256_text": "ccd2039fa9d465aab9973fbab9a96dbe43b61a3b6ba9ec8344b2790aa6abd0a6"
+    }
+  ],
   "snapshots_found": {
-    "cleaver4congress.com": 0
+    "emanuelcleaver.com": 0,
+    "cleaverforcongress.com": 524
   },
-  "generated_utc": "2026-11-26T07:30:44Z",
+  "generated_utc": "2026-12-02T06:06:16Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
