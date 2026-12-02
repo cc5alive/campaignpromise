@@ -1,0 +1,133 @@
+{
+ "_note": "Round 8e: second retry for members with empty archives. Domains found by probing the Wayback CDX index and following 2024 redirects (data/probe/). Window widened to all of 2024 before Election Day; the archiver still takes the latest capture in the window.",
+ "window": {
+  "from": "20240101",
+  "to": "20241105"
+ },
+ "members": [
+  {
+   "key": "capito-wv",
+   "bioguide": "C001047",
+   "name": "Shelley Moore Capito",
+   "last": "Capito",
+   "party": "R",
+   "chamber": "Senate",
+   "state": "WV",
+   "campaign_committee": "C00539825",
+   "domains": [
+    "capito2020.com",
+    "shelleycapito.com"
+   ]
+  },
+  {
+   "key": "carson-in",
+   "bioguide": "C001072",
+   "name": "André Carson",
+   "last": "Carson",
+   "party": "D",
+   "chamber": "House",
+   "state": "IN",
+   "campaign_committee": "C00442921",
+   "domains": [
+    "andrecarson.com"
+   ]
+  },
+  {
+   "key": "carter-tx",
+   "bioguide": "C001051",
+   "name": "John R. Carter",
+   "last": "Carter",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "campaign_committee": "C00371203",
+   "domains": [
+    "johncarterforcongress.com",
+    "judgecarter.com"
+   ]
+  },
+  {
+   "key": "waters-ca",
+   "bioguide": "W000187",
+   "name": "Maxine Waters",
+   "last": "Waters",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "campaign_committee": "C00167585",
+   "domains": [
+    "maxinewatersforcongress.com"
+   ]
+  },
+  {
+   "key": "velazquez-ny",
+   "bioguide": "V000081",
+   "name": "Nydia M. Velázquez",
+   "last": "Velázquez",
+   "party": "D",
+   "chamber": "House",
+   "state": "NY",
+   "campaign_committee": "C00271312",
+   "domains": [
+    "reelectnydiavelazquez.com"
+   ]
+  },
+  {
+   "key": "loudermilk-ga",
+   "bioguide": "L000583",
+   "name": "Barry Loudermilk",
+   "last": "Loudermilk",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "campaign_committee": "C00543892",
+   "domains": [
+    "standwithbarry.com",
+    "loudermilk.com"
+   ]
+  },
+  {
+   "key": "carter-la",
+   "bioguide": "C001125",
+   "name": "Troy A. Carter",
+   "last": "Carter",
+   "party": "D",
+   "chamber": "House",
+   "state": "LA",
+   "campaign_committee": "C00763649",
+   "domains": [
+    "troycarter4congress.com",
+    "troycarterforcongress.com"
+   ]
+  },
+  {
+   "key": "stutzman-in",
+   "bioguide": "S001188",
+   "name": "Marlin A. Stutzman",
+   "last": "Stutzman",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "campaign_committee": "C00838110",
+   "domains": [
+    "marlinstutzman.org",
+    "stutzmanforcongress.com",
+    "stutzman.com"
+   ]
+  },
+  {
+   "key": "cisneros-ca",
+   "bioguide": "C001123",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "last": "Cisneros",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "campaign_committee": "C00850420",
+   "domains": [
+    "gilonthehill.com",
+    "gilcisneros.com"
+   ]
+  }
+ ]
+}
