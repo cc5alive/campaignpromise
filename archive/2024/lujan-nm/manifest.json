@@ -1,13 +1,37 @@
 {
   "name": "Ben Ray Luj\u00e1n",
   "domains_tried": [
-    "benrlujan.com"
+    "benraylujan.com",
+    "lujanforsenate.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://benraylujan.com/",
+      "timestamp": "20241004030748",
+      "wayback": "https://web.archive.org/web/20241004030748/https://benraylujan.com/",
+      "wayback_raw": "https://web.archive.org/web/20241004030748id_/https://benraylujan.com/",
+      "file": "archive/2024/lujan-nm/home.html",
+      "text_file": "archive/2024/lujan-nm/home.txt",
+      "bytes": 223580,
+      "sha256_html": "19b1da4dca1a294b3973dcd2db1ea7b203698bdd5bff73121565797ce360e488",
+      "sha256_text": "2f85321dcd9e526d7ce0a223cf46619c017cd995bd7858750797c001283aa7ae"
+    },
+    {
+      "original": "https://benraylujan.com/priorities/",
+      "timestamp": "20241004015558",
+      "wayback": "https://web.archive.org/web/20241004015558/https://benraylujan.com/priorities/",
+      "wayback_raw": "https://web.archive.org/web/20241004015558id_/https://benraylujan.com/priorities/",
+      "file": "archive/2024/lujan-nm/priorities.html",
+      "text_file": "archive/2024/lujan-nm/priorities.txt",
+      "bytes": 289339,
+      "sha256_html": "e53a7dbbbce97bfee01d168e9c11fc4954ccbb54647b23941f11a13482597413",
+      "sha256_text": "caaf6084c470ce6d25325bce91795b3d4d85258a01c51147ffcc3aa4645c409c"
+    }
+  ],
   "snapshots_found": {
-    "benrlujan.com": 0
+    "benraylujan.com": 7
   },
-  "generated_utc": "2026-11-26T08:07:18Z",
+  "generated_utc": "2026-12-02T06:06:21Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
