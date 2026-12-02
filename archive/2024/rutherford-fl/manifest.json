@@ -1,13 +1,27 @@
 {
   "name": "John H. Rutherford",
   "domains_tried": [
-    "votejohnrutherford.com"
+    "johnrutherford.com",
+    "rutherfordforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.rutherfordforcongress.com/",
+      "timestamp": "20240808215757",
+      "wayback": "https://web.archive.org/web/20240808215757/https://www.rutherfordforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20240808215757id_/https://www.rutherfordforcongress.com/",
+      "file": "archive/2024/rutherford-fl/home.html",
+      "text_file": "archive/2024/rutherford-fl/home.txt",
+      "bytes": 114,
+      "sha256_html": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
   "snapshots_found": {
-    "votejohnrutherford.com": 0
+    "johnrutherford.com": 0,
+    "rutherfordforcongress.com": 1
   },
-  "generated_utc": "2026-11-26T07:48:19Z",
+  "generated_utc": "2026-12-02T06:19:24Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
