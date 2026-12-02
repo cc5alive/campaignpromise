@@ -1,13 +1,59 @@
 {
   "name": "William R. Keating",
   "domains_tried": [
-    "billkeating.org"
+    "keatingforcongress.com",
+    "billkeating.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "http://keatingforcongress.com/",
+      "timestamp": "20241105040018",
+      "wayback": "https://web.archive.org/web/20241105040018/http://keatingforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105040018id_/http://keatingforcongress.com/",
+      "file": "archive/2024/keating-ma/home.html",
+      "text_file": "archive/2024/keating-ma/home.txt",
+      "bytes": 93535,
+      "sha256_html": "404f303aba070a39544b62f725f0a68e775c2e43b558eb0bb4eada3e64309b51",
+      "sha256_text": "31afdd397defb8f95cb621fd770e91c659eba715b7b883dc9be75ac1f88fcfa1"
+    },
+    {
+      "original": "https://keatingforcongress.com/accomplishments",
+      "timestamp": "20241105041105",
+      "wayback": "https://web.archive.org/web/20241105041105/https://keatingforcongress.com/accomplishments",
+      "wayback_raw": "https://web.archive.org/web/20241105041105id_/https://keatingforcongress.com/accomplishments",
+      "file": "archive/2024/keating-ma/accomplishments.html",
+      "text_file": "archive/2024/keating-ma/accomplishments.txt",
+      "bytes": 79249,
+      "sha256_html": "753cfa1424f99987c9427def305a65eac7b476ef49fd5332264aab12ff418dbe",
+      "sha256_text": "bfc8323452985f3593ddbfff13653711b0082bff7b01bc66a07c3588ca108975"
+    },
+    {
+      "original": "http://keatingforcongress.com/accomplishments/embed",
+      "timestamp": "20241104023010",
+      "wayback": "https://web.archive.org/web/20241104023010/http://keatingforcongress.com/accomplishments/embed",
+      "wayback_raw": "https://web.archive.org/web/20241104023010id_/http://keatingforcongress.com/accomplishments/embed",
+      "file": "archive/2024/keating-ma/accomplishments-embed.html",
+      "text_file": "archive/2024/keating-ma/accomplishments-embed.txt",
+      "bytes": 79130,
+      "sha256_html": "203a8ab97462c9188d12a8194ed99c56b7afb5b2c3c94743c9a704d1d2683325",
+      "sha256_text": "bfc8323452985f3593ddbfff13653711b0082bff7b01bc66a07c3588ca108975"
+    },
+    {
+      "original": "http://keatingforcongress.com/2023/04/affordable-housing-is-an-issue-in-the-southcoast-this-group-wants-to-help",
+      "timestamp": "20241105041320",
+      "wayback": "https://web.archive.org/web/20241105041320/http://keatingforcongress.com/2023/04/affordable-housing-is-an-issue-in-the-southcoast-this-group-wants-to-help",
+      "wayback_raw": "https://web.archive.org/web/20241105041320id_/http://keatingforcongress.com/2023/04/affordable-housing-is-an-issue-in-the-southcoast-this-group-wants-to-help",
+      "file": "archive/2024/keating-ma/2023-04-affordable-housing-is-an-issue-in-the-southcoast-this-group-wants-to-help.html",
+      "text_file": "archive/2024/keating-ma/2023-04-affordable-housing-is-an-issue-in-the-southcoast-this-group-wants-to-help.txt",
+      "bytes": 43125,
+      "sha256_html": "15cf1dab8f90e0955efbecc9b97baafd2720f003fbfdd49fe1abc6361f65c4b0",
+      "sha256_text": "584dac3985addb2c4c7abab0972a84a296c4c7088b9ae5641ebca8c9311a0da8"
+    }
+  ],
   "snapshots_found": {
-    "billkeating.org": 0
+    "keatingforcongress.com": 59
   },
-  "generated_utc": "2026-11-26T07:56:38Z",
+  "generated_utc": "2026-12-02T06:03:37Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
