@@ -1,13 +1,102 @@
 {
   "name": "Michael T. McCaul",
   "domains_tried": [
-    "mccaulforcongress.com"
+    "michaelmccaul.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://michaelmccaul.com/",
+      "timestamp": "20241105152455",
+      "wayback": "https://web.archive.org/web/20241105152455/https://michaelmccaul.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105152455id_/https://michaelmccaul.com/",
+      "file": "archive/2024/mccaul-tx/home.html",
+      "text_file": "archive/2024/mccaul-tx/home.txt",
+      "bytes": 57307,
+      "sha256_html": "9ff522758dff4095705cd8dd48b91d007a8b59b8aa8e3edbff435a908e63052b",
+      "sha256_text": "c2de31b93d497d8cd407b1c19af87fd373b6ddc5fa084282e82047b8c4b76c9f"
+    },
+    {
+      "original": "https://michaelmccaul.com/blog-stand-up-to-china/",
+      "timestamp": "20241105152844",
+      "wayback": "https://web.archive.org/web/20241105152844/https://michaelmccaul.com/blog-stand-up-to-china/",
+      "wayback_raw": "https://web.archive.org/web/20241105152844id_/https://michaelmccaul.com/blog-stand-up-to-china/",
+      "file": "archive/2024/mccaul-tx/blog-stand-up-to-china.html",
+      "text_file": "archive/2024/mccaul-tx/blog-stand-up-to-china.txt",
+      "bytes": 31585,
+      "sha256_html": "acf2dfbe8b3ecbfdb9dff6639dfc7c4dd512c41a1f509bce726ac33d5a6414d5",
+      "sha256_text": "c30fb8f9347935bbdc812f4e69cc9f87aab472d1059ae3d8f28462f2970967bd"
+    },
+    {
+      "original": "https://michaelmccaul.com/blog-standing-up-for-rural-texans/",
+      "timestamp": "20241105152819",
+      "wayback": "https://web.archive.org/web/20241105152819/https://michaelmccaul.com/blog-standing-up-for-rural-texans/",
+      "wayback_raw": "https://web.archive.org/web/20241105152819id_/https://michaelmccaul.com/blog-standing-up-for-rural-texans/",
+      "file": "archive/2024/mccaul-tx/blog-standing-up-for-rural-texans.html",
+      "text_file": "archive/2024/mccaul-tx/blog-standing-up-for-rural-texans.txt",
+      "bytes": 30680,
+      "sha256_html": "e24b5ddaaeba314673fcebde873b78a5ba80055e0e1a4c6d123c483ea7081c0d",
+      "sha256_text": "766ba8b186d6a684630d0ec298c7d5c05903b98e14a8c213831247c1f0d0289d"
+    },
+    {
+      "original": "https://michaelmccaul.com/concerns-mount-on-energy-provisions-within-democrat-spending-bill/",
+      "timestamp": "20241105152658",
+      "wayback": "https://web.archive.org/web/20241105152658/https://michaelmccaul.com/concerns-mount-on-energy-provisions-within-democrat-spending-bill/",
+      "wayback_raw": "https://web.archive.org/web/20241105152658id_/https://michaelmccaul.com/concerns-mount-on-energy-provisions-within-democrat-spending-bill/",
+      "file": "archive/2024/mccaul-tx/concerns-mount-on-energy-provisions-within-democrat-spending-bill.html",
+      "text_file": "archive/2024/mccaul-tx/concerns-mount-on-energy-provisions-within-democrat-spending-bill.txt",
+      "bytes": 29755,
+      "sha256_html": "626ebf4f7d27cec009df960563b9d1c970bd25183e751deaa319d0c1c62a9346",
+      "sha256_text": "bfa4c3fc4dcf52df23f9c73bc71bbdb8b684c556a853570bf38b042421e084a7"
+    },
+    {
+      "original": "https://michaelmccaul.com/issues/",
+      "timestamp": "20241105152609",
+      "wayback": "https://web.archive.org/web/20241105152609/https://michaelmccaul.com/issues/",
+      "wayback_raw": "https://web.archive.org/web/20241105152609id_/https://michaelmccaul.com/issues/",
+      "file": "archive/2024/mccaul-tx/issues.html",
+      "text_file": "archive/2024/mccaul-tx/issues.txt",
+      "bytes": 44983,
+      "sha256_html": "929adf1d99e71681d0e98008f4bfd333aa22fb1bc9d621e2885202fa625492d4",
+      "sha256_text": "71cddd262dc1fe6bc6b4fbbec37d1be9df4e224b82924b4ba0720c3914018837"
+    },
+    {
+      "original": "https://michaelmccaul.com/mccaul-heads-into-general-election-in-strong-position/",
+      "timestamp": "20241105152857",
+      "wayback": "https://web.archive.org/web/20241105152857/https://michaelmccaul.com/mccaul-heads-into-general-election-in-strong-position/",
+      "wayback_raw": "https://web.archive.org/web/20241105152857id_/https://michaelmccaul.com/mccaul-heads-into-general-election-in-strong-position/",
+      "file": "archive/2024/mccaul-tx/mccaul-heads-into-general-election-in-strong-position.html",
+      "text_file": "archive/2024/mccaul-tx/mccaul-heads-into-general-election-in-strong-position.txt",
+      "bytes": 27161,
+      "sha256_html": "5bf77f760751a956ff829d6dbd63cf88cb27b0c57dceec0ce3abcb59b45b015b",
+      "sha256_text": "15ca936a336e3144d12cdd1109b1adea45627b16220d660c980c38b72afe22e4"
+    },
+    {
+      "original": "https://michaelmccaul.com/mccauls-bill-would-improve-information-sharing-to-help-fight-human-trafficking/",
+      "timestamp": "20241105152932",
+      "wayback": "https://web.archive.org/web/20241105152932/https://michaelmccaul.com/mccauls-bill-would-improve-information-sharing-to-help-fight-human-trafficking/",
+      "wayback_raw": "https://web.archive.org/web/20241105152932id_/https://michaelmccaul.com/mccauls-bill-would-improve-information-sharing-to-help-fight-human-trafficking/",
+      "file": "archive/2024/mccaul-tx/mccauls-bill-would-improve-information-sharing-to-help-fight-human-trafficking.html",
+      "text_file": "archive/2024/mccaul-tx/mccauls-bill-would-improve-information-sharing-to-help-fight-human-trafficking.txt",
+      "bytes": 30490,
+      "sha256_html": "2a1c65a2d8eef909042e653fbfc0b44ccf062ee314b6bf9fa954827a751737dc",
+      "sha256_text": "2d467bdead9dac3dc22de9444faf8cea425a6e864e190683eb1a4f7c80496ceb"
+    },
+    {
+      "original": "https://michaelmccaul.com/texas-rep-michael-mccaul-biden-rescinded-remain-in-mexico-policy-because-it-had-trumps-name-on-it/",
+      "timestamp": "20241105152717",
+      "wayback": "https://web.archive.org/web/20241105152717/https://michaelmccaul.com/texas-rep-michael-mccaul-biden-rescinded-remain-in-mexico-policy-because-it-had-trumps-name-on-it/",
+      "wayback_raw": "https://web.archive.org/web/20241105152717id_/https://michaelmccaul.com/texas-rep-michael-mccaul-biden-rescinded-remain-in-mexico-policy-because-it-had-trumps-name-on-it/",
+      "file": "archive/2024/mccaul-tx/texas-rep-michael-mccaul-biden-rescinded-remain-in-mexico-policy-because-it-had-trumps-name-on-it.html",
+      "text_file": "archive/2024/mccaul-tx/texas-rep-michael-mccaul-biden-rescinded-remain-in-mexico-policy-because-it-had-trumps-name-on-it.txt",
+      "bytes": 30711,
+      "sha256_html": "8f5787ead97dd04952ea8e1b66085613a8d5a9904ad366bc14cd7e639d68b6d8",
+      "sha256_text": "ec5bbb56b1410610c8565689e4ce174ce34389981c0ceea90e9285a221035cec"
+    }
+  ],
   "snapshots_found": {
-    "mccaulforcongress.com": 1
+    "michaelmccaul.com": 823
   },
-  "generated_utc": "2026-11-26T08:03:50Z",
+  "generated_utc": "2026-12-02T06:10:19Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
