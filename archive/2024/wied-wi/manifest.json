@@ -1,15 +1,71 @@
 {
   "name": "Tony Wied",
   "domains_tried": [
-    "tonywied.com",
-    "wiedforcongress.com"
+    "wied4congress.com",
+    "tonywiedforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://tonywiedforcongress.com/",
+      "timestamp": "20241105212726",
+      "wayback": "https://web.archive.org/web/20241105212726/https://tonywiedforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105212726id_/https://tonywiedforcongress.com/",
+      "file": "archive/2024/wied-wi/home.html",
+      "text_file": "archive/2024/wied-wi/home.txt",
+      "bytes": 101653,
+      "sha256_html": "5e69db880d6b35903ff282c12655a3a2fafcf57bcbaa1aa948b105708d600271",
+      "sha256_text": "6103ff19f8055fb57a40597b4ab469443a48114cf1d90a69623946b882fd2113"
+    },
+    {
+      "original": "https://tonywiedforcongress.com/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay/",
+      "timestamp": "20241105161553",
+      "wayback": "https://web.archive.org/web/20241105161553/https://tonywiedforcongress.com/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay/",
+      "wayback_raw": "https://web.archive.org/web/20241105161553id_/https://tonywiedforcongress.com/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay/",
+      "file": "archive/2024/wied-wi/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay.html",
+      "text_file": "archive/2024/wied-wi/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay.txt",
+      "bytes": 86698,
+      "sha256_html": "2afc1f8f262d22f27d1f6cc491fea55211e5a61c05516658f50cb76a9079430d",
+      "sha256_text": "bfac8fd966ed1b4133868dae795957f048c3c1ec8e7ddeb276bb3d225196c79e"
+    },
+    {
+      "original": "https://tonywiedforcongress.com/issues/",
+      "timestamp": "20241105212718",
+      "wayback": "https://web.archive.org/web/20241105212718/https://tonywiedforcongress.com/issues/",
+      "wayback_raw": "https://web.archive.org/web/20241105212718id_/https://tonywiedforcongress.com/issues/",
+      "file": "archive/2024/wied-wi/issues.html",
+      "text_file": "archive/2024/wied-wi/issues.txt",
+      "bytes": 93171,
+      "sha256_html": "b0ff2f50ce15fedc379351276073a01ed4fc71ff7e6e0eac5ecd152faefe1705",
+      "sha256_text": "ad615781dca1c4bc819ef38916db2813464839c603013b7d8b9cbe98322e19fe"
+    },
+    {
+      "original": "https://tonywiedforcongress.com/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay/embed/",
+      "timestamp": "20241102112932",
+      "wayback": "https://web.archive.org/web/20241102112932/https://tonywiedforcongress.com/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241102112932id_/https://tonywiedforcongress.com/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay/embed/",
+      "file": "archive/2024/wied-wi/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay-embed.html",
+      "text_file": "archive/2024/wied-wi/extreme-democrat-kristin-lyerly-bringing-madison-values-to-green-bay-embed.txt",
+      "bytes": 21261,
+      "sha256_html": "bed1aea6bfd35171fd6dceee39cd298615b0087e25eb0ce63d3a8a74f5d9af6c",
+      "sha256_text": "57c020728a63d154eb81398c839d13df4e9238e013d259bdaf1f15ae6c91e956"
+    },
+    {
+      "original": "https://tonywiedforcongress.com/issues/embed/",
+      "timestamp": "20241101131007",
+      "wayback": "https://web.archive.org/web/20241101131007/https://tonywiedforcongress.com/issues/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241101131007id_/https://tonywiedforcongress.com/issues/embed/",
+      "file": "archive/2024/wied-wi/issues-embed.html",
+      "text_file": "archive/2024/wied-wi/issues-embed.txt",
+      "bytes": 93132,
+      "sha256_html": "4776435dccf18f518399b49a926738e4dda270b5b6bf4b4322ce4ef6105fe65e",
+      "sha256_text": "ad615781dca1c4bc819ef38916db2813464839c603013b7d8b9cbe98322e19fe"
+    }
+  ],
   "snapshots_found": {
-    "tonywied.com": 0,
-    "wiedforcongress.com": 0
+    "wied4congress.com": 0,
+    "tonywiedforcongress.com": 107
   },
-  "generated_utc": "2026-11-26T09:10:45Z",
+  "generated_utc": "2026-12-02T06:45:58Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
