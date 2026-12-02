@@ -1,13 +1,148 @@
 {
   "name": "Barry Moore",
   "domains_tried": [
-    "barrymooreforalabama.com"
+    "barrymoore.com",
+    "barrymooreforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://barrymooreforcongress.com/",
+      "timestamp": "20241105045306",
+      "wayback": "https://web.archive.org/web/20241105045306/https://barrymooreforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105045306id_/https://barrymooreforcongress.com/",
+      "file": "archive/2024/moore-al/home.html",
+      "text_file": "archive/2024/moore-al/home.txt",
+      "bytes": 329295,
+      "sha256_html": "6a69644f7b5aa6b2f9e8fe16781ecacc9f0a1b07a2725b9b4aa1d06b85fa0208",
+      "sha256_text": "235d61dc5bd910c14121015e8becbbeb3047493df9b120bde8f06e88e39b4b9a"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2019/12/23/impeachment-scam-barry-moore-stands-with-president-trump/",
+      "timestamp": "20241105045512",
+      "wayback": "https://web.archive.org/web/20241105045512/https://barrymooreforcongress.com/index.php/2019/12/23/impeachment-scam-barry-moore-stands-with-president-trump/",
+      "wayback_raw": "https://web.archive.org/web/20241105045512id_/https://barrymooreforcongress.com/index.php/2019/12/23/impeachment-scam-barry-moore-stands-with-president-trump/",
+      "file": "archive/2024/moore-al/index-php-2019-12-23-impeachment-scam-barry-moore-stands-with-president-trump.html",
+      "text_file": "archive/2024/moore-al/index-php-2019-12-23-impeachment-scam-barry-moore-stands-with-president-trump.txt",
+      "bytes": 141069,
+      "sha256_html": "d11bc742a499f8bd69d443a7b5f61742e5d34c0666911af3b432f62aa0164fd4",
+      "sha256_text": "74a6a68b170a85e36a2160857bb6c40cbe0ff04f2d615a174170cf55679dbf6d"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/04/23/moore-excited-about-f-35a-deployment-with-187th-fighter-wing/",
+      "timestamp": "20241105045632",
+      "wayback": "https://web.archive.org/web/20241105045632/https://barrymooreforcongress.com/index.php/2020/04/23/moore-excited-about-f-35a-deployment-with-187th-fighter-wing/",
+      "wayback_raw": "https://web.archive.org/web/20241105045632id_/https://barrymooreforcongress.com/index.php/2020/04/23/moore-excited-about-f-35a-deployment-with-187th-fighter-wing/",
+      "file": "archive/2024/moore-al/index-php-2020-04-23-moore-excited-about-f-35a-deployment-with-187th-fighter-wing.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-04-23-moore-excited-about-f-35a-deployment-with-187th-fighter-wing.txt",
+      "bytes": 139004,
+      "sha256_html": "af12397aa5d752f4c996a0d3cde11baf2c400f7f00bc48399e4b4e66e555cf36",
+      "sha256_text": "e27c404492b26b309c75d98261fb91a72bc2e8537757bb47c923419a23ef8224"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/05/28/position-statement-on-veteran-affairs/",
+      "timestamp": "20241105045802",
+      "wayback": "https://web.archive.org/web/20241105045802/https://barrymooreforcongress.com/index.php/2020/05/28/position-statement-on-veteran-affairs/",
+      "wayback_raw": "https://web.archive.org/web/20241105045802id_/https://barrymooreforcongress.com/index.php/2020/05/28/position-statement-on-veteran-affairs/",
+      "file": "archive/2024/moore-al/index-php-2020-05-28-position-statement-on-veteran-affairs.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-05-28-position-statement-on-veteran-affairs.txt",
+      "bytes": 141953,
+      "sha256_html": "da21230cb0b4f2488c945606413763603cb6e86306d9a3a64d782de30a18d157",
+      "sha256_text": "4de4df0f63b29edf48e8df4e176aad5389214d3f39ca00583323b80aacfc82a3"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/07/08/moore-emphasizes-long-standing-support-for-trump-farm-and-military-roots-legislative-experience-in-al-2-debate/",
+      "timestamp": "20241105050410",
+      "wayback": "https://web.archive.org/web/20241105050410/https://barrymooreforcongress.com/index.php/2020/07/08/moore-emphasizes-long-standing-support-for-trump-farm-and-military-roots-legislative-experience-in-al-2-debate/",
+      "wayback_raw": "https://web.archive.org/web/20241105050410id_/https://barrymooreforcongress.com/index.php/2020/07/08/moore-emphasizes-long-standing-support-for-trump-farm-and-military-roots-legislative-experience-in-al-2-debate/",
+      "file": "archive/2024/moore-al/index-php-2020-07-08-moore-emphasizes-long-standing-support-for-trump-farm-and-military-roots-legislative-experience-in-al-2-debate.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-07-08-moore-emphasizes-long-standing-support-for-trump-farm-and-military-roots-legislative-experience-in-al-2-debate.txt",
+      "bytes": 138916,
+      "sha256_html": "96dfbb64b7815dc188da33d4458e379a9f8a424f9607dd73c764e46deb1d31b1",
+      "sha256_text": "93e909051b4afd35339838df1da4a928e762d20db666ba465b0055ad2c7d8dcd"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/08/12/barry-moore-applauds-trump-order-prioritizing-u-s-pharmaceutical-production/",
+      "timestamp": "20241105050455",
+      "wayback": "https://web.archive.org/web/20241105050455/https://barrymooreforcongress.com/index.php/2020/08/12/barry-moore-applauds-trump-order-prioritizing-u-s-pharmaceutical-production/",
+      "wayback_raw": "https://web.archive.org/web/20241105050455id_/https://barrymooreforcongress.com/index.php/2020/08/12/barry-moore-applauds-trump-order-prioritizing-u-s-pharmaceutical-production/",
+      "file": "archive/2024/moore-al/index-php-2020-08-12-barry-moore-applauds-trump-order-prioritizing-u-s-pharmaceutical-production.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-08-12-barry-moore-applauds-trump-order-prioritizing-u-s-pharmaceutical-production.txt",
+      "bytes": 137904,
+      "sha256_html": "cd9b788f353cc009cedf011d0b3fe1bd45cf9c21ff389c7f7c989a9fed3f7d81",
+      "sha256_text": "aadaef22f735cf093eb4cb3b9bfbfb3cb8c2ba6d22cfe89bf741649ac6b136fa"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/09/01/barry-moore-signs-police-pledge-our-law-enforcement-officers-do-tremendous-work-on-our-behalf/",
+      "timestamp": "20241105050434",
+      "wayback": "https://web.archive.org/web/20241105050434/https://barrymooreforcongress.com/index.php/2020/09/01/barry-moore-signs-police-pledge-our-law-enforcement-officers-do-tremendous-work-on-our-behalf/",
+      "wayback_raw": "https://web.archive.org/web/20241105050434id_/https://barrymooreforcongress.com/index.php/2020/09/01/barry-moore-signs-police-pledge-our-law-enforcement-officers-do-tremendous-work-on-our-behalf/",
+      "file": "archive/2024/moore-al/index-php-2020-09-01-barry-moore-signs-police-pledge-our-law-enforcement-officers-do-tremendous-work-on-our-behalf.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-09-01-barry-moore-signs-police-pledge-our-law-enforcement-officers-do-tremendous-work-on-our-behalf.txt",
+      "bytes": 138689,
+      "sha256_html": "322c5d9be4656f85c4012998591fcc91d41fa215c07dd2400d7cf7d09134d73a",
+      "sha256_text": "0532941c81f0b92310a39f7c393ece6f8b92141e42d7c54b16d7e65c472fc414"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/09/15/barry-moore-given-highest-possible-rating-for-a-non-incumbent-candidate-by-nra-pvf-a-rating-based-on-record-of-support-for-2nd-amendment/",
+      "timestamp": "20241105050439",
+      "wayback": "https://web.archive.org/web/20241105050439/https://barrymooreforcongress.com/index.php/2020/09/15/barry-moore-given-highest-possible-rating-for-a-non-incumbent-candidate-by-nra-pvf-a-rating-based-on-record-of-support-for-2nd-amendment/",
+      "wayback_raw": "https://web.archive.org/web/20241105050439id_/https://barrymooreforcongress.com/index.php/2020/09/15/barry-moore-given-highest-possible-rating-for-a-non-incumbent-candidate-by-nra-pvf-a-rating-based-on-record-of-support-for-2nd-amendment/",
+      "file": "archive/2024/moore-al/index-php-2020-09-15-barry-moore-given-highest-possible-rating-for-a-non-incumbent-candidate-by-nra-pvf-a-rating-based-on-record-of-support-for-2nd-amendment.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-09-15-barry-moore-given-highest-possible-rating-for-a-non-incumbent-candidate-by-nra-pvf-a-rating-based-on-record-of-support-for-2nd-amendment.txt",
+      "bytes": 137864,
+      "sha256_html": "708c69bd1a84f077b8616a36c1eb28dfeab6aee750983eaec02b782245fcfe06",
+      "sha256_text": "1ad0707c24711cefd4e6c19266577c32e0a9b0112e013526aef890914803f276"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/09/15/pro-israel-position/",
+      "timestamp": "20241105044621",
+      "wayback": "https://web.archive.org/web/20241105044621/https://barrymooreforcongress.com/index.php/2020/09/15/pro-israel-position/",
+      "wayback_raw": "https://web.archive.org/web/20241105044621id_/https://barrymooreforcongress.com/index.php/2020/09/15/pro-israel-position/",
+      "file": "archive/2024/moore-al/index-php-2020-09-15-pro-israel-position.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-09-15-pro-israel-position.txt",
+      "bytes": 140469,
+      "sha256_html": "42902d5a659fa7142d94749662bc8be208f81e546790db531e77edfbf5a1ad0e",
+      "sha256_text": "52cc55597a57580549664b5dc1e87a038c084888ee1e46fc552db95f5c63966f"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/10/06/barry-moore-humbled-by-national-right-to-life-endorsement-will-continue-to-fight-for-rights-of-unborn-as-al-2-congressman/",
+      "timestamp": "20241105050243",
+      "wayback": "https://web.archive.org/web/20241105050243/https://barrymooreforcongress.com/index.php/2020/10/06/barry-moore-humbled-by-national-right-to-life-endorsement-will-continue-to-fight-for-rights-of-unborn-as-al-2-congressman/",
+      "wayback_raw": "https://web.archive.org/web/20241105050243id_/https://barrymooreforcongress.com/index.php/2020/10/06/barry-moore-humbled-by-national-right-to-life-endorsement-will-continue-to-fight-for-rights-of-unborn-as-al-2-congressman/",
+      "file": "archive/2024/moore-al/index-php-2020-10-06-barry-moore-humbled-by-national-right-to-life-endorsement-will-continue-to-fight-for-rights-of-unborn-as-al-2-congressman.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-10-06-barry-moore-humbled-by-national-right-to-life-endorsement-will-continue-to-fight-for-rights-of-unborn-as-al-2-congressman.txt",
+      "bytes": 137725,
+      "sha256_html": "1d4e5a0f17bda378e57dc946c714a66221c00d6a803c5ba265433ce68fac9418",
+      "sha256_text": "32d9cdf6a287eb1c64630ec381b121d8c829f15dc7553926b84277a83b639e2d"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2020/11/23/barry-moore-heartened-by-courageous-stands-of-michigan-election-officials/",
+      "timestamp": "20241105045335",
+      "wayback": "https://web.archive.org/web/20241105045335/https://barrymooreforcongress.com/index.php/2020/11/23/barry-moore-heartened-by-courageous-stands-of-michigan-election-officials/",
+      "wayback_raw": "https://web.archive.org/web/20241105045335id_/https://barrymooreforcongress.com/index.php/2020/11/23/barry-moore-heartened-by-courageous-stands-of-michigan-election-officials/",
+      "file": "archive/2024/moore-al/index-php-2020-11-23-barry-moore-heartened-by-courageous-stands-of-michigan-election-officials.html",
+      "text_file": "archive/2024/moore-al/index-php-2020-11-23-barry-moore-heartened-by-courageous-stands-of-michigan-election-officials.txt",
+      "bytes": 133683,
+      "sha256_html": "c7b723db383e719ea46ed77a6476d6f1ab7054684c08c6401fb7fd9bb8de6495",
+      "sha256_text": "8ce087f8e3a0c7957a4830455941208965168e7286e0b70f64fe6f51ab14634a"
+    },
+    {
+      "original": "https://barrymooreforcongress.com/index.php/2024/02/08/barry-moore-releases-ads-highlighting-tough-stance-on-the-biden-border-crisis-and-his-pro-trump-record/",
+      "timestamp": "20241105045307",
+      "wayback": "https://web.archive.org/web/20241105045307/https://barrymooreforcongress.com/index.php/2024/02/08/barry-moore-releases-ads-highlighting-tough-stance-on-the-biden-border-crisis-and-his-pro-trump-record/",
+      "wayback_raw": "https://web.archive.org/web/20241105045307id_/https://barrymooreforcongress.com/index.php/2024/02/08/barry-moore-releases-ads-highlighting-tough-stance-on-the-biden-border-crisis-and-his-pro-trump-record/",
+      "file": "archive/2024/moore-al/index-php-2024-02-08-barry-moore-releases-ads-highlighting-tough-stance-on-the-biden-border-crisis-and-his-pro-trump-record.html",
+      "text_file": "archive/2024/moore-al/index-php-2024-02-08-barry-moore-releases-ads-highlighting-tough-stance-on-the-biden-border-crisis-and-his-pro-trump-record.txt",
+      "bytes": 156687,
+      "sha256_html": "93ae4d5b2f83ed0695126714f0e4fe0e384dc1a45b4cc555c6836dce311fec40",
+      "sha256_text": "3d2421f251142b7fde54eeee3ea696e1679e8612c4828aa28d0bb4fb69cad7d6"
+    }
+  ],
   "snapshots_found": {
-    "barrymooreforalabama.com": 0
+    "barrymoore.com": 0,
+    "barrymooreforcongress.com": 163
   },
-  "generated_utc": "2026-11-26T08:21:38Z",
+  "generated_utc": "2026-12-02T06:20:01Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
