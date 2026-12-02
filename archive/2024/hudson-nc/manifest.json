@@ -1,13 +1,147 @@
 {
   "name": "Richard Hudson",
   "domains_tried": [
-    "richardhudsonforcongress.com"
+    "richardhudson.org",
+    "hudsonforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://richardhudson.org/",
+      "timestamp": "20241105095720",
+      "wayback": "https://web.archive.org/web/20241105095720/https://richardhudson.org/",
+      "wayback_raw": "https://web.archive.org/web/20241105095720id_/https://richardhudson.org/",
+      "file": "archive/2024/hudson-nc/home.html",
+      "text_file": "archive/2024/hudson-nc/home.txt",
+      "bytes": 69117,
+      "sha256_html": "60838ebae3bc16b0b47859384010502ddd065614f1fa9500efd1b8be4356a825",
+      "sha256_text": "d3b0827294c810b146d1e1d7870637ba18265078ba766575df675e35b3c82639"
+    },
+    {
+      "original": "https://richardhudson.org/defund-planned-parenthood/",
+      "timestamp": "20241105093712",
+      "wayback": "https://web.archive.org/web/20241105093712/https://richardhudson.org/defund-planned-parenthood/",
+      "wayback_raw": "https://web.archive.org/web/20241105093712id_/https://richardhudson.org/defund-planned-parenthood/",
+      "file": "archive/2024/hudson-nc/defund-planned-parenthood.html",
+      "text_file": "archive/2024/hudson-nc/defund-planned-parenthood.txt",
+      "bytes": 50022,
+      "sha256_html": "e0859f3d3f71b83c55bd49b11fd86bdd554e39db8cd2d9d4b1db44f2d421b7a7",
+      "sha256_text": "2c455d35159a6fdb85f5d10e996809a0ae151d9a8ccab8148feb943b5704ff1b"
+    },
+    {
+      "original": "https://richardhudson.org/hudson-has-record-breaking-second-quarter-fundraising/",
+      "timestamp": "20241105094245",
+      "wayback": "https://web.archive.org/web/20241105094245/https://richardhudson.org/hudson-has-record-breaking-second-quarter-fundraising/",
+      "wayback_raw": "https://web.archive.org/web/20241105094245id_/https://richardhudson.org/hudson-has-record-breaking-second-quarter-fundraising/",
+      "file": "archive/2024/hudson-nc/hudson-has-record-breaking-second-quarter-fundraising.html",
+      "text_file": "archive/2024/hudson-nc/hudson-has-record-breaking-second-quarter-fundraising.txt",
+      "bytes": 61597,
+      "sha256_html": "b1a09f17692eb0b51b169dcb58249d9c124fe030024936a95fcfd4bc2b8cd826",
+      "sha256_text": "f71b539fc15e70983ab4c373579598800c71a8bfb99ccc594e2b5616dd3ac3b4"
+    },
+    {
+      "original": "https://richardhudson.org/issues/",
+      "timestamp": "20241105093331",
+      "wayback": "https://web.archive.org/web/20241105093331/https://richardhudson.org/issues/",
+      "wayback_raw": "https://web.archive.org/web/20241105093331id_/https://richardhudson.org/issues/",
+      "file": "archive/2024/hudson-nc/issues.html",
+      "text_file": "archive/2024/hudson-nc/issues.txt",
+      "bytes": 70015,
+      "sha256_html": "4bb9d29be07aa469451587ff93e7fb77a3e015696fe635a2367f977bc02d8143",
+      "sha256_text": "569efb9bc9e0cbb7cdbd526a563bf3441e3c6a7d93b65626a1804e14032b8a3d"
+    },
+    {
+      "original": "https://richardhudson.org/military-dog-adoptions-army-procedures-to-give-former-handlers-priority/",
+      "timestamp": "20241105094443",
+      "wayback": "https://web.archive.org/web/20241105094443/https://richardhudson.org/military-dog-adoptions-army-procedures-to-give-former-handlers-priority/",
+      "wayback_raw": "https://web.archive.org/web/20241105094443id_/https://richardhudson.org/military-dog-adoptions-army-procedures-to-give-former-handlers-priority/",
+      "file": "archive/2024/hudson-nc/military-dog-adoptions-army-procedures-to-give-former-handlers-priority.html",
+      "text_file": "archive/2024/hudson-nc/military-dog-adoptions-army-procedures-to-give-former-handlers-priority.txt",
+      "bytes": 63419,
+      "sha256_html": "63e735a66d441f45b5cff70ce843cc159a8aa098a0d21d31cce568f2d0c7dfc0",
+      "sha256_text": "ca0e54378cdedf2c9edfc98def12d7595c9c7e22c9d437a482f823a5e121b27e"
+    },
+    {
+      "original": "https://richardhudson.org/richard-hudson-vows-to-fight-coronavirus-support-military-in-fifth-term-in-congress/",
+      "timestamp": "20241105093828",
+      "wayback": "https://web.archive.org/web/20241105093828/https://richardhudson.org/richard-hudson-vows-to-fight-coronavirus-support-military-in-fifth-term-in-congress/",
+      "wayback_raw": "https://web.archive.org/web/20241105093828id_/https://richardhudson.org/richard-hudson-vows-to-fight-coronavirus-support-military-in-fifth-term-in-congress/",
+      "file": "archive/2024/hudson-nc/richard-hudson-vows-to-fight-coronavirus-support-military-in-fifth-term-in-congress.html",
+      "text_file": "archive/2024/hudson-nc/richard-hudson-vows-to-fight-coronavirus-support-military-in-fifth-term-in-congress.txt",
+      "bytes": 66179,
+      "sha256_html": "f7b510964b8a7ee0bdf2ea04259617f1c8269dd63ed456a45af11cdf8324101d",
+      "sha256_text": "0202e960d386b670e0944f2c6f124931dff49b95c60ad21c6f59f8a66d40589f"
+    },
+    {
+      "original": "https://richardhudson.org/stand-against-corporate-welfare/",
+      "timestamp": "20241105093653",
+      "wayback": "https://web.archive.org/web/20241105093653/https://richardhudson.org/stand-against-corporate-welfare/",
+      "wayback_raw": "https://web.archive.org/web/20241105093653id_/https://richardhudson.org/stand-against-corporate-welfare/",
+      "file": "archive/2024/hudson-nc/stand-against-corporate-welfare.html",
+      "text_file": "archive/2024/hudson-nc/stand-against-corporate-welfare.txt",
+      "bytes": 35064,
+      "sha256_html": "0d1ffd8ee3de9a0c3834833276400647333fd1fae25aa7e89dbac4ca49e6e84a",
+      "sha256_text": "a8fbb36a44e9c6f7dd2798513d7f1c166a4d3282fb55bc557eec2043ea541f78"
+    },
+    {
+      "original": "https://richardhudson.org/stand-up-to-iran/",
+      "timestamp": "20241105093656",
+      "wayback": "https://web.archive.org/web/20241105093656/https://richardhudson.org/stand-up-to-iran/",
+      "wayback_raw": "https://web.archive.org/web/20241105093656id_/https://richardhudson.org/stand-up-to-iran/",
+      "file": "archive/2024/hudson-nc/stand-up-to-iran.html",
+      "text_file": "archive/2024/hudson-nc/stand-up-to-iran.txt",
+      "bytes": 49309,
+      "sha256_html": "8008ba45790f0245f6a4b50edffd8b40fe664dc18248a00116533b3dbce23bcb",
+      "sha256_text": "1562ed049365459c9901966d4d219aec669fa72562749cb18e376f40d9618a99"
+    },
+    {
+      "original": "https://richardhudson.org/issues/issues/",
+      "timestamp": "20241105093432",
+      "wayback": "https://web.archive.org/web/20241105093432/https://richardhudson.org/issues/issues/",
+      "wayback_raw": "https://web.archive.org/web/20241105093432id_/https://richardhudson.org/issues/issues/",
+      "file": "archive/2024/hudson-nc/issues-issues.html",
+      "text_file": "archive/2024/hudson-nc/issues-issues.txt",
+      "bytes": 107844,
+      "sha256_html": "1afb4d5812f1e2ae55fa77c7b8f1592f354bfdff1a465ee83fb510b59475df7b",
+      "sha256_text": "3fe3dd76613d162608c798276f7d8fea0fdc1a93d80413bf1e82656f437322a5"
+    },
+    {
+      "original": "https://richardhudson.org/issues/news/",
+      "timestamp": "20241105093325",
+      "wayback": "https://web.archive.org/web/20241105093325/https://richardhudson.org/issues/news/",
+      "wayback_raw": "https://web.archive.org/web/20241105093325id_/https://richardhudson.org/issues/news/",
+      "file": "archive/2024/hudson-nc/issues-news.html",
+      "text_file": "archive/2024/hudson-nc/issues-news.txt",
+      "bytes": 136604,
+      "sha256_html": "4eb12a99986626901bae4f116765343a19619148046e7bf13c8211d49ac24b5a",
+      "sha256_text": "6bb84ea440aaeecf42b3c4f3a81c1be80111c97d8272db8de4b13c2c6aeb20d9"
+    },
+    {
+      "original": "https://richardhudson.org/issues/press/",
+      "timestamp": "20241105093616",
+      "wayback": "https://web.archive.org/web/20241105093616/https://richardhudson.org/issues/press/",
+      "wayback_raw": "https://web.archive.org/web/20241105093616id_/https://richardhudson.org/issues/press/",
+      "file": "archive/2024/hudson-nc/issues-press.html",
+      "text_file": "archive/2024/hudson-nc/issues-press.txt",
+      "bytes": 112230,
+      "sha256_html": "d7e14a59b57a94bc73676e7dc3cc036bb633a539d01c2727d3dfd834ef91b1f6",
+      "sha256_text": "e72b2bf6d31024f8df277004aab59799429c9325477feb6ea40a16d9e2e21d8a"
+    },
+    {
+      "original": "https://richardhudson.org/landing/fight-for-national-concealed-carry-laws/",
+      "timestamp": "20241105093717",
+      "wayback": "https://web.archive.org/web/20241105093717/https://richardhudson.org/landing/fight-for-national-concealed-carry-laws/",
+      "wayback_raw": "https://web.archive.org/web/20241105093717id_/https://richardhudson.org/landing/fight-for-national-concealed-carry-laws/",
+      "file": "archive/2024/hudson-nc/landing-fight-for-national-concealed-carry-laws.html",
+      "text_file": "archive/2024/hudson-nc/landing-fight-for-national-concealed-carry-laws.txt",
+      "bytes": 51975,
+      "sha256_html": "bbb979239260f7cf7a7beb53ffcc2c6279d0f8ed009e3dcf363dae6bd935aaf7",
+      "sha256_text": "c1ce17806c7faff8801d6ec21d12323cd60103123f16f9c2e71791c616303d3f"
+    }
+  ],
   "snapshots_found": {
-    "richardhudsonforcongress.com": 0
+    "richardhudson.org": 202
   },
-  "generated_utc": "2026-11-26T08:42:46Z",
+  "generated_utc": "2026-12-02T06:11:41Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
