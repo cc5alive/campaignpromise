@@ -1,24 +1,26 @@
 {
   "name": "Shri Thanedar",
   "domains_tried": [
-    "shriforcongress.com"
+    "shrithanedar.com",
+    "shriforcongress.org"
   ],
   "pages": [
     {
-      "original": "https://shriforcongress.com/issues/",
-      "timestamp": "20241105042920",
-      "error": "no response"
-    },
-    {
-      "original": "https://shriforcongress.com/about/",
-      "timestamp": "20241105042351",
-      "error": "no response"
+      "original": "https://shrithanedar.com/",
+      "timestamp": "20241105234244",
+      "wayback": "https://web.archive.org/web/20241105234244/https://shrithanedar.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105234244id_/https://shrithanedar.com/",
+      "file": "archive/2024/thanedar-mi/home.html",
+      "text_file": "archive/2024/thanedar-mi/home.txt",
+      "bytes": 47501,
+      "sha256_html": "860df5881a5e6b95497c7035f43dc90ae0752e51b08194be7ce3e10639be507e",
+      "sha256_text": "eb8ad0945a3037112cc966a46382a5bdd712a0c1356960957f51864e0f40e587"
     }
   ],
   "snapshots_found": {
-    "shriforcongress.com": 0
+    "shrithanedar.com": 10
   },
-  "generated_utc": "2026-11-26T09:13:03Z",
+  "generated_utc": "2026-12-02T06:24:39Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
