@@ -1,13 +1,36 @@
 {
   "name": "Jimmy Panetta",
   "domains_tried": [
-    "jimmypanettaforcongress.com"
+    "jimmypanetta.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.jimmypanetta.com/",
+      "timestamp": "20241105181835",
+      "wayback": "https://web.archive.org/web/20241105181835/https://www.jimmypanetta.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105181835id_/https://www.jimmypanetta.com/",
+      "file": "archive/2024/panetta-ca/home.html",
+      "text_file": "archive/2024/panetta-ca/home.txt",
+      "bytes": 670406,
+      "sha256_html": "f961624d4bc6c1ba60acee90d0fccf4b9407a5841f244c98e5b04bea41de9276",
+      "sha256_text": "dbd9fce16b03adf428bcf73c1938fb9a227bd3a0935e92dfde448e529e171e68"
+    },
+    {
+      "original": "https://www.jimmypanetta.com/issues",
+      "timestamp": "20241105181849",
+      "wayback": "https://web.archive.org/web/20241105181849/https://www.jimmypanetta.com/issues",
+      "wayback_raw": "https://web.archive.org/web/20241105181849id_/https://www.jimmypanetta.com/issues",
+      "file": "archive/2024/panetta-ca/issues.html",
+      "text_file": "archive/2024/panetta-ca/issues.txt",
+      "bytes": 413935,
+      "sha256_html": "20bec4c987cccc23917429efb5100813da87e207a3a0a948f760696bd08abec1",
+      "sha256_text": "ddae887af4d27a7ee73612218b6b38971e5aaadcdbaf0edcaa7d2b7e84b80254"
+    }
+  ],
   "snapshots_found": {
-    "jimmypanettaforcongress.com": 0
+    "jimmypanetta.com": 10
   },
-  "generated_utc": "2026-11-26T07:40:38Z",
+  "generated_utc": "2026-12-02T06:14:01Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
