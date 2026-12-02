@@ -1,13 +1,15 @@
 {
   "name": "Gilbert Ray Cisneros, Jr.",
   "domains_tried": [
-    "cisnerosforcongress.com"
+    "gilcisneros.com",
+    "gilcisnerosforcongress.com"
   ],
   "pages": [],
   "snapshots_found": {
-    "cisnerosforcongress.com": 0
+    "gilcisneros.com": 0,
+    "gilcisnerosforcongress.com": 0
   },
-  "generated_utc": "2026-11-26T09:18:19Z",
+  "generated_utc": "2026-12-02T06:33:42Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
