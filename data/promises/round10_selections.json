@@ -1,0 +1,170 @@
+[
+ {
+  "member": "carter-tx",
+  "cand": 0,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Abortion",
+  "votes": [
+   "house-2025-027"
+  ],
+  "note": ""
+ },
+ {
+  "member": "carter-tx",
+  "cand": 3,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Federal spending",
+  "votes": [
+   "house-2025-168"
+  ],
+  "note": ""
+ },
+ {
+  "member": "carter-tx",
+  "cand": 4,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "carter-tx",
+  "cand": 6,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Health care",
+  "votes": [],
+  "note": ""
+ },
+ {
+  "member": "loudermilk-ga",
+  "cand": 3,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Immigration",
+  "votes": [
+   "house-2025-006",
+   "house-2025-023",
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "loudermilk-ga",
+  "cand": 10,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Abortion",
+  "votes": [
+   "house-2025-027"
+  ],
+  "note": ""
+ },
+ {
+  "member": "loudermilk-ga",
+  "cand": 12,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Federal spending",
+  "votes": [
+   "house-2025-168"
+  ],
+  "note": ""
+ },
+ {
+  "member": "loudermilk-ga",
+  "cand": 11,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "cisneros-ca",
+  "cand": 0,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Health care",
+  "votes": [
+   "house-2026-011"
+  ],
+  "note": ""
+ },
+ {
+  "member": "cisneros-ca",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "cisneros-ca",
+  "cand": 15,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Ukraine",
+  "votes": [
+   "house-2026-207"
+  ],
+  "note": ""
+ },
+ {
+  "member": "wied-wi",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Federal spending",
+  "votes": [
+   "house-2025-168"
+  ],
+  "note": ""
+ },
+ {
+  "member": "wied-wi",
+  "cand": 3,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Immigration",
+  "votes": [
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "wied-wi",
+  "cand": 6,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Crypto",
+  "votes": [
+   "house-2025-199",
+   "house-2025-200"
+  ],
+  "note": ""
+ },
+ {
+  "member": "wied-wi",
+  "cand": 0,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ }
+]

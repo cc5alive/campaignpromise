@@ -185,6 +185,10 @@ def main():
                 save_page(m, entry, key, ts, orig)
             if entry["pages"]:
                 break  # first domain with snapshots wins
+        # Snapshots found by hand in the CDX index (data/probe/) when the automatic search misses them.
+        for ts, orig in m.get("fixed_snapshots", []):
+            if len(entry["pages"]) < MAX_PAGES:
+                save_page(m, entry, norm(orig), ts, orig)
         have = {norm(p["original"]) for p in entry["pages"] if "error" not in p}
         seeds = list(m.get("seed_urls", []))
         for d in m["domains"]:

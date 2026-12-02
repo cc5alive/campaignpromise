@@ -1,0 +1,28 @@
+{
+ "_note": "Round 8g: Troy Carter. The CDX index lists a Nov 5, 2024 capture of troycarter4congress.com (data/probe/result-candidates.json) that the automatic search missed, so it is fetched directly.",
+ "window": {
+  "from": "20240101",
+  "to": "20241105"
+ },
+ "members": [
+  {
+   "key": "carter-la",
+   "bioguide": "C001125",
+   "name": "Troy A. Carter",
+   "last": "Carter",
+   "party": "D",
+   "chamber": "House",
+   "state": "LA",
+   "campaign_committee": "C00763649",
+   "domains": [
+    "troycarter4congress.com"
+   ],
+   "fixed_snapshots": [
+    [
+     "20241105042321",
+     "https://troycarter4congress.com/"
+    ]
+   ]
+  }
+ ]
+}
