@@ -29,6 +29,72 @@
       "sha256_text": "969314766bc938152d7bd64b9c100c7f0e638b2d1debde5222295ddb0a7bb2b2"
     },
     {
+      "original": "https://torres.nyc/fonts/GT-America-Standard-Bold.otf",
+      "timestamp": "20241105075833",
+      "wayback": "https://web.archive.org/web/20241105075833/https://torres.nyc/fonts/GT-America-Standard-Bold.otf",
+      "wayback_raw": "https://web.archive.org/web/20241105075833id_/https://torres.nyc/fonts/GT-America-Standard-Bold.otf",
+      "file": "archive/2024/torres/fonts-gt-america-standard-bold-otf.html",
+      "text_file": "archive/2024/torres/fonts-gt-america-standard-bold-otf.txt",
+      "bytes": 97344,
+      "sha256_html": "0bd84c253f6fca890f5214dcec79637a87db09f226ef1fdc16dab3ae6eec2698",
+      "sha256_text": "1b7ba85ecf004d0147b2c238aa7bce0e35d01ce36bf5e13abcec6e1f084564e7"
+    },
+    {
+      "original": "https://torres.nyc/fonts/GT-America-Standard-Bold.ttf",
+      "timestamp": "20241105075835",
+      "wayback": "https://web.archive.org/web/20241105075835/https://torres.nyc/fonts/GT-America-Standard-Bold.ttf",
+      "wayback_raw": "https://web.archive.org/web/20241105075835id_/https://torres.nyc/fonts/GT-America-Standard-Bold.ttf",
+      "file": "archive/2024/torres/fonts-gt-america-standard-bold-ttf.html",
+      "text_file": "archive/2024/torres/fonts-gt-america-standard-bold-ttf.txt",
+      "bytes": 153032,
+      "sha256_html": "e9d6d03e724d1099d85ee3dc1dcaca97141cea897edf76b19718caca216b8449",
+      "sha256_text": "9bcd5c67478d3fac4dc36cad36c6bcd63332566071c99eb8b0fee8c7a4a49e8b"
+    },
+    {
+      "original": "https://torres.nyc/fonts/GT-America-Standard-Regular-Italic.otf",
+      "timestamp": "20241105075835",
+      "wayback": "https://web.archive.org/web/20241105075835/https://torres.nyc/fonts/GT-America-Standard-Regular-Italic.otf",
+      "wayback_raw": "https://web.archive.org/web/20241105075835id_/https://torres.nyc/fonts/GT-America-Standard-Regular-Italic.otf",
+      "file": "archive/2024/torres/fonts-gt-america-standard-regular-italic-otf.html",
+      "text_file": "archive/2024/torres/fonts-gt-america-standard-regular-italic-otf.txt",
+      "bytes": 107644,
+      "sha256_html": "7e81000138621c53250aeec210f97792d6a12aacaf89ea9a34856e17f43f3593",
+      "sha256_text": "327d835d22d7bc73abf68f9242916d296434d93b097d11696caf49d66db2b51d"
+    },
+    {
+      "original": "https://torres.nyc/fonts/GT-America-Standard-Regular-Italic.ttf",
+      "timestamp": "20241105075832",
+      "wayback": "https://web.archive.org/web/20241105075832/https://torres.nyc/fonts/GT-America-Standard-Regular-Italic.ttf",
+      "wayback_raw": "https://web.archive.org/web/20241105075832id_/https://torres.nyc/fonts/GT-America-Standard-Regular-Italic.ttf",
+      "file": "archive/2024/torres/fonts-gt-america-standard-regular-italic-ttf.html",
+      "text_file": "archive/2024/torres/fonts-gt-america-standard-regular-italic-ttf.txt",
+      "bytes": 150692,
+      "sha256_html": "1484bfaa9da60d26bd81b42bf794ef452e8caad766d58ad3e6dc3df24a93679a",
+      "sha256_text": "20850839ea70a8e90638de34da4c6f5c60f05f128662aae01fce330955516238"
+    },
+    {
+      "original": "https://torres.nyc/fonts/GT-America-Standard-Regular.otf",
+      "timestamp": "20241105075834",
+      "wayback": "https://web.archive.org/web/20241105075834/https://torres.nyc/fonts/GT-America-Standard-Regular.otf",
+      "wayback_raw": "https://web.archive.org/web/20241105075834id_/https://torres.nyc/fonts/GT-America-Standard-Regular.otf",
+      "file": "archive/2024/torres/fonts-gt-america-standard-regular-otf.html",
+      "text_file": "archive/2024/torres/fonts-gt-america-standard-regular-otf.txt",
+      "bytes": 92288,
+      "sha256_html": "95fd3134859303f8e5718f9baf640c5281c06cc65a74e925b45506e1a50cdb53",
+      "sha256_text": "c7caa66b990dd63462fb83f1857c2e7bd20fc3caa14916e9389f88f8f90ced1f"
+    },
+    {
+      "original": "https://torres.nyc/fonts/GT-America-Standard-Regular.ttf",
+      "timestamp": "20241105075834",
+      "wayback": "https://web.archive.org/web/20241105075834/https://torres.nyc/fonts/GT-America-Standard-Regular.ttf",
+      "wayback_raw": "https://web.archive.org/web/20241105075834id_/https://torres.nyc/fonts/GT-America-Standard-Regular.ttf",
+      "file": "archive/2024/torres/fonts-gt-america-standard-regular-ttf.html",
+      "text_file": "archive/2024/torres/fonts-gt-america-standard-regular-ttf.txt",
+      "bytes": 147752,
+      "sha256_html": "81641b7a71a1b8996e1e4df423cd00754f61c02ba498dabdf36884824721b530",
+      "sha256_text": "ff542b58cb67a3eb8a27f79f8c6461557871953701d0e05445a52e0138060d52"
+    },
+    {
       "original": "https://torres.nyc/issues/access-to-opportunity-for-all",
       "timestamp": "20241105075822",
       "wayback": "https://web.archive.org/web/20241105075822/https://torres.nyc/issues/access-to-opportunity-for-all",
@@ -71,35 +137,13 @@
       "bytes": 33585,
       "sha256_html": "0d31a661f11d5e82871cafd3e968dd83f2f31afc2e7b41250ce1aa47b9d22913",
       "sha256_text": "fba0b4f7b4372512ac00a7d332963f54fb1c9474f0aa7322127d51f3960c3674"
-    },
-    {
-      "original": "https://torres.nyc/issues/realizing-justice",
-      "timestamp": "20241105075821",
-      "wayback": "https://web.archive.org/web/20241105075821/https://torres.nyc/issues/realizing-justice",
-      "wayback_raw": "https://web.archive.org/web/20241105075821id_/https://torres.nyc/issues/realizing-justice",
-      "file": "archive/2024/torres/issues-realizing-justice.html",
-      "text_file": "archive/2024/torres/issues-realizing-justice.txt",
-      "bytes": 33135,
-      "sha256_html": "a20bc5f9d57c5feefefa57482fcc245df1819095188c1f394225de731cd9ab08",
-      "sha256_text": "f2bf8087e401a586974997a30952cd4839f11b87a2c99a8789a8cee8a0c0b732"
-    },
-    {
-      "original": "https://torres.nyc/about",
-      "timestamp": "20241105075813",
-      "wayback": "https://web.archive.org/web/20241105075813/https://torres.nyc/about",
-      "wayback_raw": "https://web.archive.org/web/20241105075813id_/https://torres.nyc/about",
-      "file": "archive/2024/torres/about.html",
-      "text_file": "archive/2024/torres/about.txt",
-      "bytes": 28252,
-      "sha256_html": "80600cba8afbf9ef03063fbba1202f41f51054c24ba1e3956f560067155ba146",
-      "sha256_text": "49929b9b543edac869cd384704114ea1bddf9a5f4016e61beee3bb2be10aeb22"
     }
   ],
   "snapshots_found": {
     "ritchietorres.com": 0,
-    "torres.nyc": 29
+    "torres.nyc": 37
   },
-  "generated_utc": "2026-11-14T08:28:55Z",
+  "generated_utc": "2026-12-02T08:16:09Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
