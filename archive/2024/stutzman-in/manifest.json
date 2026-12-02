@@ -1,15 +1,31 @@
 {
   "name": "Marlin A. Stutzman",
   "domains_tried": [
-    "marlinstutzman.com"
+    "marlinstutzman.org",
+    "stutzmanforcongress.com",
+    "stutzman.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "http://stutzman.com/",
+      "timestamp": "20240519194107",
+      "wayback": "https://web.archive.org/web/20240519194107/http://stutzman.com/",
+      "wayback_raw": "https://web.archive.org/web/20240519194107id_/http://stutzman.com/",
+      "file": "archive/2024/stutzman-in/home.html",
+      "text_file": "archive/2024/stutzman-in/home.txt",
+      "bytes": 1653,
+      "sha256_html": "a129e6544057bb4907c56534e6086729764dd2274081121e9689ce6b1361097c",
+      "sha256_text": "6871439bac334dd8fdbb8a90f6d11a9fb3a25dabce451906c468e99b457af435"
+    }
+  ],
   "snapshots_found": {
-    "marlinstutzman.com": 0
+    "marlinstutzman.org": 0,
+    "stutzmanforcongress.com": 0,
+    "stutzman.com": 13
   },
-  "generated_utc": "2026-12-02T06:32:25Z",
+  "generated_utc": "2026-12-02T07:55:03Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
