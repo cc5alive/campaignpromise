@@ -1,15 +1,149 @@
 {
   "name": "Barry Loudermilk",
   "domains_tried": [
-    "barryloudermilk.com"
+    "standwithbarry.com",
+    "loudermilk.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.standwithbarry.com/",
+      "timestamp": "20241031022225",
+      "wayback": "https://web.archive.org/web/20241031022225/https://www.standwithbarry.com/",
+      "wayback_raw": "https://web.archive.org/web/20241031022225id_/https://www.standwithbarry.com/",
+      "file": "archive/2024/loudermilk-ga/home.html",
+      "text_file": "archive/2024/loudermilk-ga/home.txt",
+      "bytes": 31904,
+      "sha256_html": "6041721a31cc0bd53b2a93f93af62c31c14a705cd927f911d130108ee6269cc3",
+      "sha256_text": "30b0828262bde612d667cbbea3358851389b792fbd86e6e347edaefc7129907f"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/",
+      "timestamp": "20241103133616",
+      "wayback": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+      "wayback_raw": "https://web.archive.org/web/20241103133616id_/https://www.standwithbarry.com/issues/",
+      "file": "archive/2024/loudermilk-ga/issues.html",
+      "text_file": "archive/2024/loudermilk-ga/issues.txt",
+      "bytes": 46608,
+      "sha256_html": "e67c2ee306e1517faa5e364d8dc4b2fc630dfd0c3098d533a01809d8c8eeb80f",
+      "sha256_text": "fb9e078bbaf4bfc1521daa231fc6d0c4ba784b96b6d7b50c8830084815ef707c"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/2020-barry-loudermilk-23-1-768x512-1/",
+      "timestamp": "20241101080858",
+      "wayback": "https://web.archive.org/web/20241101080858/https://www.standwithbarry.com/issues/2020-barry-loudermilk-23-1-768x512-1/",
+      "wayback_raw": "https://web.archive.org/web/20241101080858id_/https://www.standwithbarry.com/issues/2020-barry-loudermilk-23-1-768x512-1/",
+      "file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-23-1-768x512-1.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-23-1-768x512-1.txt",
+      "bytes": 23284,
+      "sha256_html": "90cc477f820e93f1084b2cd42775182efee82fef56b2518b3a25410778050ee6",
+      "sha256_text": "a6b7bee0fa6b65b3e31f2144e989732a2794cada680d26811750eaaca83650fa"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/2020-barry-loudermilk-7-768x512-1/",
+      "timestamp": "20241101043848",
+      "wayback": "https://web.archive.org/web/20241101043848/https://www.standwithbarry.com/issues/2020-barry-loudermilk-7-768x512-1/",
+      "wayback_raw": "https://web.archive.org/web/20241101043848id_/https://www.standwithbarry.com/issues/2020-barry-loudermilk-7-768x512-1/",
+      "file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-7-768x512-1.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-7-768x512-1.txt",
+      "bytes": 23260,
+      "sha256_html": "e33edabfdaa0dd53a4f8093956013fe6ff113e788781a0b57f7b733ce96cc8a5",
+      "sha256_text": "d419198a5d2f8edeb474f8aef605ecaa72d14185171eff6a1b5c38aaa1e1ae41"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/airforcevet/",
+      "timestamp": "20241101081137",
+      "wayback": "https://web.archive.org/web/20241101081137/https://www.standwithbarry.com/issues/airforcevet/",
+      "wayback_raw": "https://web.archive.org/web/20241101081137id_/https://www.standwithbarry.com/issues/airforcevet/",
+      "file": "archive/2024/loudermilk-ga/issues-airforcevet.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-airforcevet.txt",
+      "bytes": 23074,
+      "sha256_html": "80cea1d4d3a91d6898ddadb34b3b0f5d5600df3ebb2240407b9bdd11decd8564",
+      "sha256_text": "a18bf3d4558c83ac11311c5204f90ea4fda410d5429bef924b46af905f6a018e"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/embed/",
+      "timestamp": "20241031153331",
+      "wayback": "https://web.archive.org/web/20241031153331/https://www.standwithbarry.com/issues/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241031153331id_/https://www.standwithbarry.com/issues/embed/",
+      "file": "archive/2024/loudermilk-ga/issues-embed.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-embed.txt",
+      "bytes": 20803,
+      "sha256_html": "29140172591b14957b847ec2723473b14c9ddcdcd4e32c320b23293d45b00741",
+      "sha256_text": "e313469c83de8bb41f4a71335814e6509971fad6f4e7bb9bd73e2512caead922"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/homeland-security/",
+      "timestamp": "20241101044057",
+      "wayback": "https://web.archive.org/web/20241101044057/https://www.standwithbarry.com/issues/homeland-security/",
+      "wayback_raw": "https://web.archive.org/web/20241101044057id_/https://www.standwithbarry.com/issues/homeland-security/",
+      "file": "archive/2024/loudermilk-ga/issues-homeland-security.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-homeland-security.txt",
+      "bytes": 23122,
+      "sha256_html": "62d7cba5e6a07b65d2d2b79a1e99a3f920d0fa518943c1304341aed230f51fbb",
+      "sha256_text": "8f8a035a12dd6bed126c349f14e75129c220c19e0d26bd699bd5a20c57c5e663"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/jobs-opportunity/",
+      "timestamp": "20241101081345",
+      "wayback": "https://web.archive.org/web/20241101081345/https://www.standwithbarry.com/issues/jobs-opportunity/",
+      "wayback_raw": "https://web.archive.org/web/20241101081345id_/https://www.standwithbarry.com/issues/jobs-opportunity/",
+      "file": "archive/2024/loudermilk-ga/issues-jobs-opportunity.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-jobs-opportunity.txt",
+      "bytes": 23114,
+      "sha256_html": "c4e03353ca70e980bf93defc96a03c35ab75a8688db2a74ed98ac34f5cf45d50",
+      "sha256_text": "378e8215a006ec2f7c208db8e26e897bd470cc4ffedba3abb5db43dec5d72792"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/2020-barry-loudermilk-23-1-768x512-1/embed/",
+      "timestamp": "20241101140028",
+      "wayback": "https://web.archive.org/web/20241101140028/https://www.standwithbarry.com/issues/2020-barry-loudermilk-23-1-768x512-1/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241101140028id_/https://www.standwithbarry.com/issues/2020-barry-loudermilk-23-1-768x512-1/embed/",
+      "file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-23-1-768x512-1-embed.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-23-1-768x512-1-embed.txt",
+      "bytes": 20977,
+      "sha256_html": "c18b184c466591c945a0396865e30f296e588205b8b59795223cedf561bd0f9a",
+      "sha256_text": "b71c963e2ff10552d3e8553914fd556f45051d34eb2ce3a95fb720a5197ecd9a"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/2020-barry-loudermilk-7-768x512-1/embed/",
+      "timestamp": "20241101140016",
+      "wayback": "https://web.archive.org/web/20241101140016/https://www.standwithbarry.com/issues/2020-barry-loudermilk-7-768x512-1/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241101140016id_/https://www.standwithbarry.com/issues/2020-barry-loudermilk-7-768x512-1/embed/",
+      "file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-7-768x512-1-embed.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-2020-barry-loudermilk-7-768x512-1-embed.txt",
+      "bytes": 20913,
+      "sha256_html": "2622451ccbc0ababed3fe62e8438873414d8935f2c07b574f0f1b8c4b10738e8",
+      "sha256_text": "f702ec1e93923b7a301ca43e22ca8f261391b7ff6070545ec6957af54a1f9d79"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/airforcevet/embed/",
+      "timestamp": "20241101140034",
+      "wayback": "https://web.archive.org/web/20241101140034/https://www.standwithbarry.com/issues/airforcevet/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241101140034id_/https://www.standwithbarry.com/issues/airforcevet/embed/",
+      "file": "archive/2024/loudermilk-ga/issues-airforcevet-embed.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-airforcevet-embed.txt",
+      "bytes": 20554,
+      "sha256_html": "d500f2035ef97627ba70b76456b419dee874ba58c6de58b314953991b8fa6e0a",
+      "sha256_text": "058f20782603dded69346ebddc6e1c47c02f58a7d37d5d1aca7fed06c196815b"
+    },
+    {
+      "original": "https://www.standwithbarry.com/issues/homeland-security/embed/",
+      "timestamp": "20241101140023",
+      "wayback": "https://web.archive.org/web/20241101140023/https://www.standwithbarry.com/issues/homeland-security/embed/",
+      "wayback_raw": "https://web.archive.org/web/20241101140023id_/https://www.standwithbarry.com/issues/homeland-security/embed/",
+      "file": "archive/2024/loudermilk-ga/issues-homeland-security-embed.html",
+      "text_file": "archive/2024/loudermilk-ga/issues-homeland-security-embed.txt",
+      "bytes": 20645,
+      "sha256_html": "980641115a92acb7cf66e6aaeacbd2e18d3f0de7684f4d2bf321b59e4df8f882",
+      "sha256_text": "ae896bb1497a20f702e308146e394a1ea52ef1f5e83b16a23e7ae1d4ae66f7e9"
+    }
+  ],
   "snapshots_found": {
-    "barryloudermilk.com": 0
+    "standwithbarry.com": 108
   },
-  "generated_utc": "2026-12-02T06:12:24Z",
+  "generated_utc": "2026-12-02T07:42:20Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
