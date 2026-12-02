@@ -1,15 +1,27 @@
 {
   "name": "Nydia M. Vel\u00e1zquez",
   "domains_tried": [
-    "nydiavelazquez.com"
+    "reelectnydiavelazquez.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.reelectnydiavelazquez.com/",
+      "timestamp": "20241105190727",
+      "wayback": "https://web.archive.org/web/20241105190727/https://www.reelectnydiavelazquez.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105190727id_/https://www.reelectnydiavelazquez.com/",
+      "file": "archive/2024/velazquez-ny/home.html",
+      "text_file": "archive/2024/velazquez-ny/home.txt",
+      "bytes": 77465,
+      "sha256_html": "2a82cb228b41db1d30458e5403bcd5f543212fed3f9e2a32ba9378223d1f7e98",
+      "sha256_text": "5bd88b665a120438d99f81b2919237352fc97ee7c7dfe0e4607a8775d2e83cd9"
+    }
+  ],
   "snapshots_found": {
-    "nydiavelazquez.com": 0
+    "reelectnydiavelazquez.com": 1
   },
-  "generated_utc": "2026-12-02T06:07:56Z",
+  "generated_utc": "2026-12-02T07:44:17Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
