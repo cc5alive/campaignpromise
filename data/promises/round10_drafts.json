@@ -1,0 +1,639 @@
+{
+ "round": "round10",
+ "promises": [
+  {
+   "id": "ROUND10-001",
+   "member": "carter-tx",
+   "name": "John R. Carter",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "quote": "While the Supreme Court has given this issue to the states to address, I will always support pro-life federal policies.",
+   "kind": "Pledge",
+   "issue": "Abortion",
+   "source": {
+    "original": "https://www.johncarterforcongress.com/issues/",
+    "snapshot": "20241105100011",
+    "wayback": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "file": "archive/2024/carter-tx/issues.html",
+    "sha256_html": "495e00535223b0aad98786af1547285a89a21d3dd387f4a82ffcf9af51b86c9f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-027",
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "question": "final passage",
+     "date": "2025-01-23",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll027.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-002",
+   "member": "carter-tx",
+   "name": "John R. Carter",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "quote": "As a chairman on the House Appropriations Committee, I’m proud to be in a position to cut wasteful spending and be a responsible voice for Americans’ pocketbooks.",
+   "kind": "Stated position",
+   "issue": "Federal spending",
+   "source": {
+    "original": "https://www.johncarterforcongress.com/issues/",
+    "snapshot": "20241105100011",
+    "wayback": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "file": "archive/2024/carter-tx/issues.html",
+    "sha256_html": "495e00535223b0aad98786af1547285a89a21d3dd387f4a82ffcf9af51b86c9f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-168",
+     "bill": "Rescissions Act of 2025",
+     "question": "final passage",
+     "date": "2025-06-12",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll168.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-003",
+   "member": "carter-tx",
+   "name": "John R. Carter",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "quote": "The Second Amendment is an intrinsic part of our freedom, ensures our ability to protect that freedom, and means we have the ability to protect our families and our property.",
+   "kind": "Stated position",
+   "issue": "Guns",
+   "source": {
+    "original": "https://www.johncarterforcongress.com/issues/",
+    "snapshot": "20241105100011",
+    "wayback": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "file": "archive/2024/carter-tx/issues.html",
+    "sha256_html": "495e00535223b0aad98786af1547285a89a21d3dd387f4a82ffcf9af51b86c9f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-190",
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "question": "final passage",
+     "date": "2026-05-21",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2026/roll190.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-004",
+   "member": "carter-tx",
+   "name": "John R. Carter",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "quote": "I support repealing Obamacare and replacing it with a free-market health care system where competition drives down costs and increases options.",
+   "kind": "Stated position",
+   "issue": "Health care",
+   "source": {
+    "original": "https://www.johncarterforcongress.com/issues/",
+    "snapshot": "20241105100011",
+    "wayback": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "file": "archive/2024/carter-tx/issues.html",
+    "sha256_html": "495e00535223b0aad98786af1547285a89a21d3dd387f4a82ffcf9af51b86c9f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-005",
+   "member": "loudermilk-ga",
+   "name": "Barry Loudermilk",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "quote": "However, to effectively control illegal immigration, we must also end counterproductive policies such as catch and release which impairs our law enforcement from effectively stopping and deporting those who enter our nation illegally.",
+   "kind": "Stated position",
+   "issue": "Immigration",
+   "source": {
+    "original": "https://www.standwithbarry.com/issues/",
+    "snapshot": "20241103133616",
+    "wayback": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "file": "archive/2024/loudermilk-ga/issues.html",
+    "sha256_html": "e67c2ee306e1517faa5e364d8dc4b2fc630dfd0c3098d533a01809d8c8eeb80f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-006",
+     "bill": "Laken Riley Act (House version)",
+     "question": "final passage",
+     "date": "2025-01-07",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll006.xml"
+    },
+    {
+     "id": "house-2025-023",
+     "bill": "Laken Riley Act",
+     "question": "final passage",
+     "date": "2025-01-22",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll023.xml"
+    },
+    {
+     "id": "house-2025-145",
+     "bill": "2025 reconciliation bill",
+     "question": "final passage",
+     "date": "2025-05-22",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll145.xml"
+    },
+    {
+     "id": "house-2025-190",
+     "bill": "2025 reconciliation bill",
+     "question": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "vote": "Aye",
+     "source": "https://clerk.house.gov/evs/2025/roll190.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-006",
+   "member": "loudermilk-ga",
+   "name": "Barry Loudermilk",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "quote": "Barry believes, and science has proven, that life begins in the mother’s womb and it is our responsibility to protect the life of our most vulnerable, our unborn children.",
+   "kind": "Stated position",
+   "issue": "Abortion",
+   "source": {
+    "original": "https://www.standwithbarry.com/issues/",
+    "snapshot": "20241103133616",
+    "wayback": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "file": "archive/2024/loudermilk-ga/issues.html",
+    "sha256_html": "e67c2ee306e1517faa5e364d8dc4b2fc630dfd0c3098d533a01809d8c8eeb80f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-027",
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "question": "final passage",
+     "date": "2025-01-23",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll027.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-007",
+   "member": "loudermilk-ga",
+   "name": "Barry Loudermilk",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "quote": "The majority of Americans agree, that reducing our deficit spending and reigning in our national debt must be a priority of Congress and the President.",
+   "kind": "Stated position",
+   "issue": "Federal spending",
+   "source": {
+    "original": "https://www.standwithbarry.com/issues/",
+    "snapshot": "20241103133616",
+    "wayback": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "file": "archive/2024/loudermilk-ga/issues.html",
+    "sha256_html": "e67c2ee306e1517faa5e364d8dc4b2fc630dfd0c3098d533a01809d8c8eeb80f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-168",
+     "bill": "Rescissions Act of 2025",
+     "question": "final passage",
+     "date": "2025-06-12",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll168.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-008",
+   "member": "loudermilk-ga",
+   "name": "Barry Loudermilk",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "quote": "Barry remains a strong supporter of the Second Amendment, and opposes measures to restrict the rights of law abiding citizens to purchase and carry firearms.",
+   "kind": "Stated position",
+   "issue": "Guns",
+   "source": {
+    "original": "https://www.standwithbarry.com/issues/",
+    "snapshot": "20241103133616",
+    "wayback": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "file": "archive/2024/loudermilk-ga/issues.html",
+    "sha256_html": "e67c2ee306e1517faa5e364d8dc4b2fc630dfd0c3098d533a01809d8c8eeb80f"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-190",
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "question": "final passage",
+     "date": "2026-05-21",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2026/roll190.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-009",
+   "member": "cisneros-ca",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "quote": "When he returns to Washington, Gil will champion efforts to strengthen the ACA, and to create a public option that gives people the option to buy into Medicare.",
+   "kind": "Pledge",
+   "issue": "Health care",
+   "source": {
+    "original": "https://www.gilonthehill.com/on-the-issues/",
+    "snapshot": "20241031050945",
+    "wayback": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+    "file": "archive/2024/cisneros-ca/on-the-issues.html",
+    "sha256_html": "b2d62ca2d430bcdcfc8aabd5bed79c30abde53160dc675f3ec3ce038618fde3c"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-011",
+     "bill": "3-year ACA premium tax credit extension",
+     "question": "final passage",
+     "date": "2026-01-08",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2026/roll011.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-010",
+   "member": "cisneros-ca",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "quote": "When he returns to Washington, Gil will fight for comprehensive gun safety measures that protect our communities and prevent gun violence.",
+   "kind": "Pledge",
+   "issue": "Guns",
+   "source": {
+    "original": "https://www.gilonthehill.com/on-the-issues/",
+    "snapshot": "20241031050945",
+    "wayback": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+    "file": "archive/2024/cisneros-ca/on-the-issues.html",
+    "sha256_html": "b2d62ca2d430bcdcfc8aabd5bed79c30abde53160dc675f3ec3ce038618fde3c"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-190",
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "question": "final passage",
+     "date": "2026-05-21",
+     "vote": "Nay",
+     "source": "https://clerk.house.gov/evs/2026/roll190.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-011",
+   "member": "cisneros-ca",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "quote": "To support Ukrainian democracy and prevent Russia’s expansion by force, Gil believes that we must continue to strengthen our international coalition and reaffirm our commitment to NATO, improve intelligence sharing with our allies, and strangle terrorist financial networks.",
+   "kind": "Stated position",
+   "issue": "Ukraine",
+   "source": {
+    "original": "https://www.gilonthehill.com/on-the-issues/",
+    "snapshot": "20241031050945",
+    "wayback": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+    "file": "archive/2024/cisneros-ca/on-the-issues.html",
+    "sha256_html": "b2d62ca2d430bcdcfc8aabd5bed79c30abde53160dc675f3ec3ce038618fde3c"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-207",
+     "bill": "Ukraine Support Act",
+     "question": "final passage",
+     "date": "2026-06-04",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2026/roll207.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-012",
+   "member": "wied-wi",
+   "name": "Tony Wied",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "quote": "I will prioritize cutting spending in government as your Congressman.",
+   "kind": "Pledge",
+   "issue": "Federal spending",
+   "source": {
+    "original": "https://tonywiedforcongress.com/",
+    "snapshot": "20241105212726",
+    "wayback": "https://web.archive.org/web/20241105212726/https://tonywiedforcongress.com/",
+    "file": "archive/2024/wied-wi/home.html",
+    "sha256_html": "5e69db880d6b35903ff282c12655a3a2fafcf57bcbaa1aa948b105708d600271"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-168",
+     "bill": "Rescissions Act of 2025",
+     "question": "final passage",
+     "date": "2025-06-12",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll168.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-013",
+   "member": "wied-wi",
+   "name": "Tony Wied",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "quote": "In Congress, Tony will prioritize finishing President Trump’s border wall, reinstituting President Trump’s Remain in Mexico Policy, and ensuring our border agents have the funding they need to do their jobs.",
+   "kind": "Pledge",
+   "issue": "Immigration",
+   "source": {
+    "original": "https://tonywiedforcongress.com/issues/",
+    "snapshot": "20241105212718",
+    "wayback": "https://web.archive.org/web/20241105212718/https://tonywiedforcongress.com/issues/",
+    "file": "archive/2024/wied-wi/issues.html",
+    "sha256_html": "b0ff2f50ce15fedc379351276073a01ed4fc71ff7e6e0eac5ecd152faefe1705"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-145",
+     "bill": "2025 reconciliation bill",
+     "question": "final passage",
+     "date": "2025-05-22",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll145.xml"
+    },
+    {
+     "id": "house-2025-190",
+     "bill": "2025 reconciliation bill",
+     "question": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "vote": "Aye",
+     "source": "https://clerk.house.gov/evs/2025/roll190.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-014",
+   "member": "wied-wi",
+   "name": "Tony Wied",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "quote": "He believes the United States should lead the world in the development of crypto and blockchain technology in the 21st century, rather than adversarial countries like Russia and China.",
+   "kind": "Stated position",
+   "issue": "Crypto",
+   "source": {
+    "original": "https://tonywiedforcongress.com/issues/",
+    "snapshot": "20241105212718",
+    "wayback": "https://web.archive.org/web/20241105212718/https://tonywiedforcongress.com/issues/",
+    "file": "archive/2024/wied-wi/issues.html",
+    "sha256_html": "b0ff2f50ce15fedc379351276073a01ed4fc71ff7e6e0eac5ecd152faefe1705"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-199",
+     "bill": "CLARITY Act",
+     "question": "final passage",
+     "date": "2025-07-17",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll199.xml"
+    },
+    {
+     "id": "house-2025-200",
+     "bill": "GENIUS Act",
+     "question": "final passage",
+     "date": "2025-07-17",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll200.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-015",
+   "member": "wied-wi",
+   "name": "Tony Wied",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "quote": "“As your next Congressman, Tony will work hard to Unleash American Energy, Stop Inflation, Secure our Border, Support our Military / Vets, and Protect our always under siege Second Amendment.",
+   "kind": "Pledge",
+   "issue": "Guns",
+   "source": {
+    "original": "https://tonywiedforcongress.com/",
+    "snapshot": "20241105212726",
+    "wayback": "https://web.archive.org/web/20241105212726/https://tonywiedforcongress.com/",
+    "file": "archive/2024/wied-wi/home.html",
+    "sha256_html": "5e69db880d6b35903ff282c12655a3a2fafcf57bcbaa1aa948b105708d600271"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-190",
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "question": "final passage",
+     "date": "2026-05-21",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2026/roll190.xml"
+    }
+   ],
+   "note": "",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-016",
+   "member": "stutzman-in",
+   "name": "Marlin A. Stutzman",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "quote": "Marlin authored multiple pro-life laws and will continue to protect the unborn and their mothers from the trauma of abortion at every level of government.",
+   "kind": "Pledge",
+   "issue": "Abortion",
+   "source": {
+    "original": "https://marlinstutzman.org/where-i-stand",
+    "snapshot": "20230927052016",
+    "wayback": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+    "file": "archive/2024/stutzman-in/where-i-stand.html",
+    "sha256_html": "30b3c6843c20da38bc1d0237001071894aed4009e6b9d3a15a612e0612a91193"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-027",
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "question": "final passage",
+     "date": "2025-01-23",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll027.xml"
+    }
+   ],
+   "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024.",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-017",
+   "member": "stutzman-in",
+   "name": "Marlin A. Stutzman",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "quote": "Marlin will stand up to Communist China, support our military, fund our southern border, and finish the wall once and for all!",
+   "kind": "Pledge",
+   "issue": "Immigration",
+   "source": {
+    "original": "https://marlinstutzman.org/where-i-stand",
+    "snapshot": "20230927052016",
+    "wayback": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+    "file": "archive/2024/stutzman-in/where-i-stand.html",
+    "sha256_html": "30b3c6843c20da38bc1d0237001071894aed4009e6b9d3a15a612e0612a91193"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2025-145",
+     "bill": "2025 reconciliation bill",
+     "question": "final passage",
+     "date": "2025-05-22",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2025/roll145.xml"
+    },
+    {
+     "id": "house-2025-190",
+     "bill": "2025 reconciliation bill",
+     "question": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "vote": "Aye",
+     "source": "https://clerk.house.gov/evs/2025/roll190.xml"
+    }
+   ],
+   "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024.",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  },
+  {
+   "id": "ROUND10-018",
+   "member": "stutzman-in",
+   "name": "Marlin A. Stutzman",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "quote": "Having served as Chairman of the 2nd Amendment Task Force, Marlin’s commitment to aggressively fighting for our 2nd Amendment rights is unwavering.",
+   "kind": "Stated position",
+   "issue": "Guns",
+   "source": {
+    "original": "https://marlinstutzman.org/where-i-stand",
+    "snapshot": "20230927052016",
+    "wayback": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+    "file": "archive/2024/stutzman-in/where-i-stand.html",
+    "sha256_html": "30b3c6843c20da38bc1d0237001071894aed4009e6b9d3a15a612e0612a91193"
+   },
+   "quote_verified_in_source": true,
+   "votes": [
+    {
+     "id": "house-2026-190",
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "question": "final passage",
+     "date": "2026-05-21",
+     "vote": "Yea",
+     "source": "https://clerk.house.gov/evs/2026/roll190.xml"
+    }
+   ],
+   "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024.",
+   "status": "draft",
+   "drafted_by": "Claude (AI)",
+   "reviewed_by": null
+  }
+ ],
+ "rejected": []
+}

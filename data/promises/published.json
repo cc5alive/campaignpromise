@@ -3,16 +3,16 @@
  "summary": {
   "reviewer": "Claude Opus 5.5",
   "reviewer_full": "Claude Opus 5.5 (claude-opus-5-5), an AI model made by Anthropic",
-  "total": 530,
-  "approved": 417,
+  "total": 548,
+  "approved": 435,
   "shown_not_scored": 96,
   "rejected": 17,
-  "tested": 399,
-  "aligned": 391,
+  "tested": 416,
+  "aligned": 408,
   "not_aligned": 7,
   "mixed": 1,
-  "untested": 18,
-  "members_reviewed": 242
+  "untested": 19,
+  "members_reviewed": 247
  },
  "rules": [
   "Approve when the vote directly tests the specific commitment.",
@@ -19771,6 +19771,649 @@
     "orig": "https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
     "wb": "https://web.archive.org/web/20241105095048/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
     "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "John R. Carter",
+   "bioguide": "C001051",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R10-001",
+   "issue": "Abortion",
+   "kind": "Pledge",
+   "quote": "While the Supreme Court has given this issue to the states to address, I will always support pro-life federal policies.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://www.johncarterforcongress.com/issues/",
+    "wb": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "q": "final passage",
+     "date": "2025-01-23",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll027.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "John R. Carter",
+   "bioguide": "C001051",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R10-002",
+   "issue": "Federal spending",
+   "kind": "Stated position",
+   "quote": "As a chairman on the House Appropriations Committee, I’m proud to be in a position to cut wasteful spending and be a responsible voice for Americans’ pocketbooks.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://www.johncarterforcongress.com/issues/",
+    "wb": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Rescissions Act of 2025",
+     "q": "final passage",
+     "date": "2025-06-12",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll168.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "John R. Carter",
+   "bioguide": "C001051",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R10-003",
+   "issue": "Guns",
+   "kind": "Stated position",
+   "quote": "The Second Amendment is an intrinsic part of our freedom, ensures our ability to protect that freedom, and means we have the ability to protect our families and our property.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://www.johncarterforcongress.com/issues/",
+    "wb": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "John R. Carter",
+   "bioguide": "C001051",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R10-004",
+   "issue": "Health care",
+   "kind": "Stated position",
+   "quote": "I support repealing Obamacare and replacing it with a free-market health care system where competition drives down costs and increases options.",
+   "status": "not yet tested",
+   "decision": "Approve",
+   "reason": "Approved as an untested promise: the ACA tax credit extension vote does not test a promise to repeal and replace the ACA, and no repeal vote has been held.",
+   "note": "",
+   "src": {
+    "orig": "https://www.johncarterforcongress.com/issues/",
+    "wb": "https://web.archive.org/web/20241105100011/https://www.johncarterforcongress.com/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": []
+  },
+  {
+   "member": "Barry Loudermilk",
+   "bioguide": "L000583",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "id": "R10-005",
+   "issue": "Immigration",
+   "kind": "Stated position",
+   "quote": "However, to effectively control illegal immigration, we must also end counterproductive policies such as catch and release which impairs our law enforcement from effectively stopping and deporting those who enter our nation illegally.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://www.standwithbarry.com/issues/",
+    "wb": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "date": "Nov 3, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Laken Riley Act (House version)",
+     "q": "final passage",
+     "date": "2025-01-07",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll006.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "Laken Riley Act",
+     "q": "final passage",
+     "date": "2025-01-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll023.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Barry Loudermilk",
+   "bioguide": "L000583",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "id": "R10-006",
+   "issue": "Abortion",
+   "kind": "Stated position",
+   "quote": "Barry believes, and science has proven, that life begins in the mother’s womb and it is our responsibility to protect the life of our most vulnerable, our unborn children.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://www.standwithbarry.com/issues/",
+    "wb": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "date": "Nov 3, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "q": "final passage",
+     "date": "2025-01-23",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll027.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Barry Loudermilk",
+   "bioguide": "L000583",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "id": "R10-007",
+   "issue": "Federal spending",
+   "kind": "Stated position",
+   "quote": "The majority of Americans agree, that reducing our deficit spending and reigning in our national debt must be a priority of Congress and the President.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://www.standwithbarry.com/issues/",
+    "wb": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "date": "Nov 3, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Rescissions Act of 2025",
+     "q": "final passage",
+     "date": "2025-06-12",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll168.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Barry Loudermilk",
+   "bioguide": "L000583",
+   "party": "R",
+   "chamber": "House",
+   "state": "GA",
+   "id": "R10-008",
+   "issue": "Guns",
+   "kind": "Stated position",
+   "quote": "Barry remains a strong supporter of the Second Amendment, and opposes measures to restrict the rights of law abiding citizens to purchase and carry firearms.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://www.standwithbarry.com/issues/",
+    "wb": "https://web.archive.org/web/20241103133616/https://www.standwithbarry.com/issues/",
+    "date": "Nov 3, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "bioguide": "C001123",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "id": "R10-009",
+   "issue": "Health care",
+   "kind": "Pledge",
+   "quote": "When he returns to Washington, Gil will champion efforts to strengthen the ACA, and to create a public option that gives people the option to buy into Medicare.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://www.gilonthehill.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+    "date": "Oct 31, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "3-year ACA premium tax credit extension",
+     "q": "final passage",
+     "date": "2026-01-08",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll011.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "bioguide": "C001123",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "id": "R10-010",
+   "issue": "Guns",
+   "kind": "Pledge",
+   "quote": "When he returns to Washington, Gil will fight for comprehensive gun safety measures that protect our communities and prevent gun violence.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://www.gilonthehill.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+    "date": "Oct 31, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Nay",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Nay"
+    }
+   ]
+  },
+  {
+   "member": "Gilbert Ray Cisneros, Jr.",
+   "bioguide": "C001123",
+   "party": "D",
+   "chamber": "House",
+   "state": "CA",
+   "id": "R10-011",
+   "issue": "Ukraine",
+   "kind": "Stated position",
+   "quote": "To support Ukrainian democracy and prevent Russia’s expansion by force, Gil believes that we must continue to strengthen our international coalition and reaffirm our commitment to NATO, improve intelligence sharing with our allies, and strangle terrorist financial networks.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Ukraine Support Act authorizes more than $1 billion in aid to Ukraine, up to $8 billion in military financing loans, and new sanctions on Russia.",
+   "src": {
+    "orig": "https://www.gilonthehill.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+    "date": "Oct 31, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Ukraine Support Act",
+     "q": "final passage",
+     "date": "2026-06-04",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll207.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Tony Wied",
+   "bioguide": "W000829",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "id": "R10-012",
+   "issue": "Federal spending",
+   "kind": "Pledge",
+   "quote": "I will prioritize cutting spending in government as your Congressman.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://tonywiedforcongress.com/",
+    "wb": "https://web.archive.org/web/20241105212726/https://tonywiedforcongress.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Rescissions Act of 2025",
+     "q": "final passage",
+     "date": "2025-06-12",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll168.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Tony Wied",
+   "bioguide": "W000829",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "id": "R10-013",
+   "issue": "Immigration",
+   "kind": "Pledge",
+   "quote": "In Congress, Tony will prioritize finishing President Trump’s border wall, reinstituting President Trump’s Remain in Mexico Policy, and ensuring our border agents have the funding they need to do their jobs.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://tonywiedforcongress.com/issues/",
+    "wb": "https://web.archive.org/web/20241105212718/https://tonywiedforcongress.com/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Tony Wied",
+   "bioguide": "W000829",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "id": "R10-014",
+   "issue": "Crypto",
+   "kind": "Stated position",
+   "quote": "He believes the United States should lead the world in the development of crypto and blockchain technology in the 21st century, rather than adversarial countries like Russia and China.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://tonywiedforcongress.com/issues/",
+    "wb": "https://web.archive.org/web/20241105212718/https://tonywiedforcongress.com/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "CLARITY Act",
+     "q": "final passage",
+     "date": "2025-07-17",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll199.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "GENIUS Act",
+     "q": "final passage",
+     "date": "2025-07-17",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll200.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Tony Wied",
+   "bioguide": "W000829",
+   "party": "R",
+   "chamber": "House",
+   "state": "WI",
+   "id": "R10-015",
+   "issue": "Guns",
+   "kind": "Pledge",
+   "quote": "“As your next Congressman, Tony will work hard to Unleash American Energy, Stop Inflation, Secure our Border, Support our Military / Vets, and Protect our always under siege Second Amendment.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://tonywiedforcongress.com/",
+    "wb": "https://web.archive.org/web/20241105212726/https://tonywiedforcongress.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Marlin A. Stutzman",
+   "bioguide": "S001188",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "id": "R10-016",
+   "issue": "Abortion",
+   "kind": "Pledge",
+   "quote": "Marlin authored multiple pro-life laws and will continue to protect the unborn and their mothers from the trauma of abortion at every level of government.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024.",
+   "src": {
+    "orig": "https://marlinstutzman.org/where-i-stand",
+    "wb": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+    "date": "Sep 27, 2023",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "q": "final passage",
+     "date": "2025-01-23",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll027.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Marlin A. Stutzman",
+   "bioguide": "S001188",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "id": "R10-017",
+   "issue": "Immigration",
+   "kind": "Pledge",
+   "quote": "Marlin will stand up to Communist China, support our military, fund our southern border, and finish the wall once and for all!",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024.",
+   "src": {
+    "orig": "https://marlinstutzman.org/where-i-stand",
+    "wb": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+    "date": "Sep 27, 2023",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Marlin A. Stutzman",
+   "bioguide": "S001188",
+   "party": "R",
+   "chamber": "House",
+   "state": "IN",
+   "id": "R10-018",
+   "issue": "Guns",
+   "kind": "Stated position",
+   "quote": "Having served as Chairman of the 2nd Amendment Task Force, Marlin’s commitment to aggressively fighting for our 2nd Amendment rights is unwavering.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024. The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://marlinstutzman.org/where-i-stand",
+    "wb": "https://web.archive.org/web/20230927052016/https://marlinstutzman.org/where-i-stand",
+    "date": "Sep 27, 2023",
     "via": null
    },
    "votes": [

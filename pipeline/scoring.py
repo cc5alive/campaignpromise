@@ -29,12 +29,16 @@ AGAINST = {
     "R7-010", "R7-011", "R7-031", "R7-032", "R7-033", "R7-034", "R7-035", "R7-036", "R7-037", "R7-038",
     "R7-039", "R7-040", "R7-041", "R7-042", "R7-043", "R7-044",
     "R9-003", "R9-004",
+    # Round 10: gun safety measures (Cisneros).
+    "R10-010",
     # Round 8: oppose the PP defunding, background checks, protect Medicaid, repeal tax cuts for the wealthy, oppose the wall
     "R8-030", "R8-033", "R8-041", "R8-043", "R8-056", "R8-061", "R8-066", "R8-087", "R8-101", "R8-109", "R8-111", "R8-112", "R8-134", "R8-154", "R8-163", "R8-170", "R8-178", "R8-194",
 }
 
 # Plain-language note shown with any promise scored by these votes.
 VOTE_NOTES = {
+    "R10-014": "The GENIUS Act and CLARITY Act set the first federal rules for stablecoins and digital assets, which supporters say keeps that industry in the U.S. A yes vote matches this statement of support for U.S. leadership in crypto.",
+    "R10-010": "Opponents of the Veterans 2nd Amendment Protection Act say it weakens gun background checks, so a no vote keeps this promise of gun safety measures.",
     "house-2025-102": "The SAVE Act requires documentary proof of U.S. citizenship to register to vote in federal elections.",
     "house-2026-207": "The Ukraine Support Act authorizes more than $1 billion in aid to Ukraine, up to $8 billion in military financing loans, and new sanctions on Russia.",
     "house-2026-190": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",

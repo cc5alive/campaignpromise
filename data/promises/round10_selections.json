@@ -166,5 +166,39 @@
    "house-2026-190"
   ],
   "note": ""
+ },
+ {
+  "member": "stutzman-in",
+  "cand": 0,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Abortion",
+  "votes": [
+   "house-2025-027"
+  ],
+  "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024."
+ },
+ {
+  "member": "stutzman-in",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Immigration",
+  "votes": [
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024."
+ },
+ {
+  "member": "stutzman-in",
+  "cand": 2,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": "Quoted from marlinstutzman.org as captured on Sep 27, 2023, the latest capture of his 2024 campaign site; stutzmanforcongress.com redirected there in 2024."
  }
 ]

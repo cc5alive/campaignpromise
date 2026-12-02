@@ -2129,6 +2129,78 @@
   "R9-018": {
    "decision": "Approve",
    "reason": "Vote directly tests the commitment."
+  },
+  "R10-001": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-002": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-003": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-004": {
+   "decision": "Approve",
+   "reason": "Approved as an untested promise: the ACA tax credit extension vote does not test a promise to repeal and replace the ACA, and no repeal vote has been held."
+  },
+  "R10-005": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-006": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-007": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-008": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-009": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-010": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-011": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-012": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-013": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-014": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-015": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-016": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-017": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
+  },
+  "R10-018": {
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment."
   }
  }
 }
