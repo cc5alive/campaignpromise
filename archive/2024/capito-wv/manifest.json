@@ -1,13 +1,17 @@
 {
   "name": "Shelley Moore Capito",
   "domains_tried": [
-    "capitolforsenate.com"
+    "shelleymoorecapito.com",
+    "capitoforwv.com",
+    "capitoforsenate.com"
   ],
   "pages": [],
   "snapshots_found": {
-    "capitolforsenate.com": 0
+    "shelleymoorecapito.com": 0,
+    "capitoforwv.com": 0,
+    "capitoforsenate.com": 0
   },
-  "generated_utc": "2026-11-26T07:26:58Z",
+  "generated_utc": "2026-12-02T06:03:33Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
