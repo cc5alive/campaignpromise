@@ -1,13 +1,49 @@
 {
   "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
   "domains_tried": [
-    "jesuschuygarcia.com"
+    "chuygarcia.com",
+    "chuyforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://chuyforcongress.com/",
+      "timestamp": "20241105052441",
+      "wayback": "https://web.archive.org/web/20241105052441/https://chuyforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105052441id_/https://chuyforcongress.com/",
+      "file": "archive/2024/garcia-il/home.html",
+      "text_file": "archive/2024/garcia-il/home.txt",
+      "bytes": 228859,
+      "sha256_html": "00a2238821f9125c62ff4d738a1d0c63481bd48b55e6bc967a10822cd4d1f5cb",
+      "sha256_text": "d938341b161c52d204bcc5cc6c6edf75bbc4c744d4f83be386b18e86d0000a06"
+    },
+    {
+      "original": "https://chuyforcongress.com/priorities",
+      "timestamp": "20241105052449",
+      "wayback": "https://web.archive.org/web/20241105052449/https://chuyforcongress.com/priorities",
+      "wayback_raw": "https://web.archive.org/web/20241105052449id_/https://chuyforcongress.com/priorities",
+      "file": "archive/2024/garcia-il/priorities.html",
+      "text_file": "archive/2024/garcia-il/priorities.txt",
+      "bytes": 154952,
+      "sha256_html": "59141dd7a7dfaecde4eaefbf4ce12af293abd2fdf8c91f12962c9466b800e01e",
+      "sha256_text": "3d6e5bb07bd257495d9906643da439ba5d508f655ad21c175d06ebda0983905c"
+    },
+    {
+      "original": "https://chuyforcongress.com/about",
+      "timestamp": "20241105052509",
+      "wayback": "https://web.archive.org/web/20241105052509/https://chuyforcongress.com/about",
+      "wayback_raw": "https://web.archive.org/web/20241105052509id_/https://chuyforcongress.com/about",
+      "file": "archive/2024/garcia-il/about.html",
+      "text_file": "archive/2024/garcia-il/about.txt",
+      "bytes": 107441,
+      "sha256_html": "bff5bf4e07abcb938dd68026b26b2afef278ed52dfabde6b324e6e90bd7e132c",
+      "sha256_text": "f66fdca6df87f438e88903857ac82a331ecbddf8de9f25b919b0e8f1c2ca9aea"
+    }
+  ],
   "snapshots_found": {
-    "jesuschuygarcia.com": 0
+    "chuygarcia.com": 0,
+    "chuyforcongress.com": 10
   },
-  "generated_utc": "2026-11-26T08:04:44Z",
+  "generated_utc": "2026-12-02T06:21:29Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
