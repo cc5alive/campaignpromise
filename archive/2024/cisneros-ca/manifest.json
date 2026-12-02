@@ -1,17 +1,72 @@
 {
   "name": "Gilbert Ray Cisneros, Jr.",
   "domains_tried": [
-    "gilcisneros.com",
-    "gilcisnerosforcongress.com"
+    "gilonthehill.com",
+    "gilcisneros.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://www.gilonthehill.com/",
+      "timestamp": "20241105213748",
+      "wayback": "https://web.archive.org/web/20241105213748/https://www.gilonthehill.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105213748id_/https://www.gilonthehill.com/",
+      "file": "archive/2024/cisneros-ca/home.html",
+      "text_file": "archive/2024/cisneros-ca/home.txt",
+      "bytes": 54131,
+      "sha256_html": "4c9a65d342e9701f91dcd55341266dad0bc71da93174b1e6c45727fe5baa4d54",
+      "sha256_text": "a31080814b4d766f9b902189e7aa91b1daef089323acb004d428858007f196b0"
+    },
+    {
+      "original": "https://www.gilonthehill.com/on-the-issues/",
+      "timestamp": "20241031050945",
+      "wayback": "https://web.archive.org/web/20241031050945/https://www.gilonthehill.com/on-the-issues/",
+      "wayback_raw": "https://web.archive.org/web/20241031050945id_/https://www.gilonthehill.com/on-the-issues/",
+      "file": "archive/2024/cisneros-ca/on-the-issues.html",
+      "text_file": "archive/2024/cisneros-ca/on-the-issues.txt",
+      "bytes": 86260,
+      "sha256_html": "b2d62ca2d430bcdcfc8aabd5bed79c30abde53160dc675f3ec3ce038618fde3c",
+      "sha256_text": "8f606f4904cbbb1d00dca483d163c2af7c48ba98ca29bd41bbfc32f94cf2e0e6"
+    },
+    {
+      "original": "https://www.gilonthehill.com/2023/11/22/video-gil-cisneros-releases-television-ad-ticket/",
+      "timestamp": "20241031163331",
+      "wayback": "https://web.archive.org/web/20241031163331/https://www.gilonthehill.com/2023/11/22/video-gil-cisneros-releases-television-ad-ticket/",
+      "wayback_raw": "https://web.archive.org/web/20241031163331id_/https://www.gilonthehill.com/2023/11/22/video-gil-cisneros-releases-television-ad-ticket/",
+      "file": "archive/2024/cisneros-ca/2023-11-22-video-gil-cisneros-releases-television-ad-ticket.html",
+      "text_file": "archive/2024/cisneros-ca/2023-11-22-video-gil-cisneros-releases-television-ad-ticket.txt",
+      "bytes": 53754,
+      "sha256_html": "5fd8349b9c4c5627e087b733d42fac654cd4eaa3b1b3dc4b66681e27d4eb1f54",
+      "sha256_text": "dfba4f1fd5d6f8e5f62965261c2e83cacf6c01891356dcd0ea4e0ab191fc7a10"
+    },
+    {
+      "original": "https://www.gilonthehill.com/2024/04/05/planned-parenthood-action-fund-endorses-gil-cisneros-in-ca-31/",
+      "timestamp": "20241031121748",
+      "wayback": "https://web.archive.org/web/20241031121748/https://www.gilonthehill.com/2024/04/05/planned-parenthood-action-fund-endorses-gil-cisneros-in-ca-31/",
+      "wayback_raw": "https://web.archive.org/web/20241031121748id_/https://www.gilonthehill.com/2024/04/05/planned-parenthood-action-fund-endorses-gil-cisneros-in-ca-31/",
+      "file": "archive/2024/cisneros-ca/2024-04-05-planned-parenthood-action-fund-endorses-gil-cisneros-in-ca-31.html",
+      "text_file": "archive/2024/cisneros-ca/2024-04-05-planned-parenthood-action-fund-endorses-gil-cisneros-in-ca-31.txt",
+      "bytes": 53048,
+      "sha256_html": "e4cd0009e64d53b38bda4b544c388631395ed1fc66c1f632ca57856c240c2ebf",
+      "sha256_text": "7235d130fca2937c448a2884e74e94f9f3da6dd8f0a1f61a93d1e586bcfba98c"
+    },
+    {
+      "original": "https://www.gilonthehill.com/2024/07/30/gil-cisneros-endorsed-by-the-international-association-of-fire-fighters/",
+      "timestamp": "20241105220729",
+      "wayback": "https://web.archive.org/web/20241105220729/https://www.gilonthehill.com/2024/07/30/gil-cisneros-endorsed-by-the-international-association-of-fire-fighters/",
+      "wayback_raw": "https://web.archive.org/web/20241105220729id_/https://www.gilonthehill.com/2024/07/30/gil-cisneros-endorsed-by-the-international-association-of-fire-fighters/",
+      "file": "archive/2024/cisneros-ca/2024-07-30-gil-cisneros-endorsed-by-the-international-association-of-fire-fighters.html",
+      "text_file": "archive/2024/cisneros-ca/2024-07-30-gil-cisneros-endorsed-by-the-international-association-of-fire-fighters.txt",
+      "bytes": 53061,
+      "sha256_html": "947ffe4dac864c285a2a61c36988522f180adb34a7cc63426cc6453c675dbaa7",
+      "sha256_text": "7259574401b777c9729ff18a8c588a88f230b744ae4dd554eb06f16658f3eaab"
+    }
+  ],
   "snapshots_found": {
-    "gilcisneros.com": 0,
-    "gilcisnerosforcongress.com": 0
+    "gilonthehill.com": 43
   },
-  "generated_utc": "2026-12-02T06:33:42Z",
+  "generated_utc": "2026-12-02T07:47:00Z",
   "window": {
-    "from": "20240801",
+    "from": "20240101",
     "to": "20241105"
   }
 }
