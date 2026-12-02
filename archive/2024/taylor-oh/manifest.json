@@ -1,13 +1,80 @@
 {
   "name": "David J. Taylor",
   "domains_tried": [
-    "davetaylorforcongrss.com"
+    "davetaylorforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://davetaylorforcongress.com/",
+      "timestamp": "20241105094900",
+      "wayback": "https://web.archive.org/web/20241105094900/https://davetaylorforcongress.com/",
+      "wayback_raw": "https://web.archive.org/web/20241105094900id_/https://davetaylorforcongress.com/",
+      "file": "archive/2024/taylor-oh/home.html",
+      "text_file": "archive/2024/taylor-oh/home.txt",
+      "bytes": 90056,
+      "sha256_html": "703de80bd9aea7c98a768060dbb9004d15986f7eec2d73b0aee14acb4a3f9ae4",
+      "sha256_text": "2a382d081bb8837cbbaeaf22c0ebecb9cbbd874f48ec4d15c14ccd3985ecea17"
+    },
+    {
+      "original": "https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
+      "timestamp": "20241105095048",
+      "wayback": "https://web.archive.org/web/20241105095048/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
+      "wayback_raw": "https://web.archive.org/web/20241105095048id_/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
+      "file": "archive/2024/taylor-oh/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television.html",
+      "text_file": "archive/2024/taylor-oh/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television.txt",
+      "bytes": 39560,
+      "sha256_html": "c7c084367b92b9989d9403cabba8d63b72fca1a2579f616aa53f6d223774f71b",
+      "sha256_text": "afdd31b9862c7f18087c32d1f54f2985ea506955d507429f7587beb92a94fdf1"
+    },
+    {
+      "original": "https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-new-television-advertisement/",
+      "timestamp": "20241105095047",
+      "wayback": "https://web.archive.org/web/20241105095047/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-new-television-advertisement/",
+      "wayback_raw": "https://web.archive.org/web/20241105095047id_/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-new-television-advertisement/",
+      "file": "archive/2024/taylor-oh/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-new-television-advertisement.html",
+      "text_file": "archive/2024/taylor-oh/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-new-television-advertisement.txt",
+      "bytes": 39436,
+      "sha256_html": "de9dc342ee1363a9df080437d75b1dec96c276ff35cddb9b6f6e41c8f4e7b259",
+      "sha256_text": "28eddee9024ac106f635867c04fb44f95e3ce79393d401ce505f95e2c69e0db8"
+    },
+    {
+      "original": "https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-third-television-ad/",
+      "timestamp": "20241105095052",
+      "wayback": "https://web.archive.org/web/20241105095052/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-third-television-ad/",
+      "wayback_raw": "https://web.archive.org/web/20241105095052id_/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-third-television-ad/",
+      "file": "archive/2024/taylor-oh/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-third-television-ad.html",
+      "text_file": "archive/2024/taylor-oh/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-third-television-ad.txt",
+      "bytes": 39344,
+      "sha256_html": "d44f212d70c6d02adc2d7849242b78d7d877a0926f78d36f3187df857ff61b1f",
+      "sha256_text": "0a550918af299eda5c5fb89491844d76a2ef06807156e27fc5715b1ad238ff4f"
+    },
+    {
+      "original": "https://davetaylorforcongress.com/clermont-county-law-enforcement-stands-firm-with-david-j-taylor/",
+      "timestamp": "20241105095101",
+      "wayback": "https://web.archive.org/web/20241105095101/https://davetaylorforcongress.com/clermont-county-law-enforcement-stands-firm-with-david-j-taylor/",
+      "wayback_raw": "https://web.archive.org/web/20241105095101id_/https://davetaylorforcongress.com/clermont-county-law-enforcement-stands-firm-with-david-j-taylor/",
+      "file": "archive/2024/taylor-oh/clermont-county-law-enforcement-stands-firm-with-david-j-taylor.html",
+      "text_file": "archive/2024/taylor-oh/clermont-county-law-enforcement-stands-firm-with-david-j-taylor.txt",
+      "bytes": 45707,
+      "sha256_html": "67382a9352558ab1ffeb3f8eebb60e4a10d84de75257bcfd3d8c4fc753910242",
+      "sha256_text": "538773c55e8a60940d1daeec7ec0b26e7eb35e2859aedf21935ea80f15b93a08"
+    },
+    {
+      "original": "https://davetaylorforcongress.com/on-the-issues/",
+      "timestamp": "20241105094953",
+      "wayback": "https://web.archive.org/web/20241105094953/https://davetaylorforcongress.com/on-the-issues/",
+      "wayback_raw": "https://web.archive.org/web/20241105094953id_/https://davetaylorforcongress.com/on-the-issues/",
+      "file": "archive/2024/taylor-oh/on-the-issues.html",
+      "text_file": "archive/2024/taylor-oh/on-the-issues.txt",
+      "bytes": 84850,
+      "sha256_html": "a6e9cf06cce0ac10628ec956409996f62bc995362822c33a36ae72962b2f46cb",
+      "sha256_text": "bb920330f5a85f7eb30f0359a6dd11ec6ac2afe662e23520a8cb6522a514c50b"
+    }
+  ],
   "snapshots_found": {
-    "davetaylorforcongrss.com": 0
+    "davetaylorforcongress.com": 33
   },
-  "generated_utc": "2026-11-26T09:18:20Z",
+  "generated_utc": "2026-12-02T06:31:17Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
