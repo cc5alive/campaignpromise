@@ -1,13 +1,26 @@
 {
   "name": "Bennie G. Thompson",
   "domains_tried": [
-    "benniegthompson.com"
+    "benniethompson.com",
+    "benniethompsonforcongress.com"
   ],
-  "pages": [],
+  "pages": [
+    {
+      "original": "https://benniethompson.com/",
+      "timestamp": "20241031003229",
+      "wayback": "https://web.archive.org/web/20241031003229/https://benniethompson.com/",
+      "wayback_raw": "https://web.archive.org/web/20241031003229id_/https://benniethompson.com/",
+      "file": "archive/2024/thompson-ms/home.html",
+      "text_file": "archive/2024/thompson-ms/home.txt",
+      "bytes": 99337,
+      "sha256_html": "3bca737f8518b2ac39427ab8e524559b7d7252db97748999d6f16311ebe38f65",
+      "sha256_text": "039dd5186f2f311a2b1f325b477bbb15741c5ead86a9c4431626c9c04243cac9"
+    }
+  ],
   "snapshots_found": {
-    "benniegthompson.com": 0
+    "benniethompson.com": 1
   },
-  "generated_utc": "2026-11-26T08:24:17Z",
+  "generated_utc": "2026-12-02T06:15:51Z",
   "window": {
     "from": "20240801",
     "to": "20241105"
