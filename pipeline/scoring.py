@@ -28,6 +28,7 @@ AGAINST = {
     # Round 7: oppose voter ID / proof-of-citizenship laws; expand background checks; protect gender-affirming care.
     "R7-010", "R7-011", "R7-031", "R7-032", "R7-033", "R7-034", "R7-035", "R7-036", "R7-037", "R7-038",
     "R7-039", "R7-040", "R7-041", "R7-042", "R7-043", "R7-044",
+    "R9-003", "R9-004",
     # Round 8: oppose the PP defunding, background checks, protect Medicaid, repeal tax cuts for the wealthy, oppose the wall
     "R8-030", "R8-033", "R8-041", "R8-043", "R8-056", "R8-061", "R8-066", "R8-087", "R8-101", "R8-109", "R8-111", "R8-112", "R8-134", "R8-154", "R8-163", "R8-170", "R8-178", "R8-194",
 }

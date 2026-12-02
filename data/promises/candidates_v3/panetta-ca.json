@@ -1,0 +1,37 @@
+{
+ "member": "panetta-ca",
+ "pages": 2,
+ "candidates": [
+  {
+   "score": 7,
+   "topics": [
+    "Social Security & Medicare",
+    "Abortion"
+   ],
+   "sentence": "As a member of the Ways and Means Committee, he worked on legislation to expand Medicare and lower prescription drug prices for seniors, and continues to fight to protect a woman’s right to choose her own reproductive healthcare.",
+   "page": "https://www.jimmypanetta.com/issues",
+   "file": "archive/2024/panetta-ca/issues.html",
+   "snapshot": "20241105181849"
+  },
+  {
+   "score": 5,
+   "topics": [
+    "Taxes"
+   ],
+   "sentence": "I’m fighting to protect our environment, shrink our carbon output, help people get housed, and make housing more affordable with grants and tax credits.",
+   "page": "https://www.jimmypanetta.com/",
+   "file": "archive/2024/panetta-ca/home.html",
+   "snapshot": "20241105181835"
+  },
+  {
+   "score": 5,
+   "topics": [
+    "Taxes"
+   ],
+   "sentence": "As a member of the Ways and Means Committee, Jimmy authored and supported legislation expanding federal tax credits to build more low-income and middle-income housing, support first-time homebuyers and renters, and help to put more homes on the market.",
+   "page": "https://www.jimmypanetta.com/issues",
+   "file": "archive/2024/panetta-ca/issues.html",
+   "snapshot": "20241105181849"
+  }
+ ]
+}

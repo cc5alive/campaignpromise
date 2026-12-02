@@ -1,0 +1,205 @@
+[
+ {
+  "member": "lujan-nm",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Health care",
+  "votes": [
+   "senate-1-00644"
+  ],
+  "note": ""
+ },
+ {
+  "member": "lujan-nm",
+  "cand": 19,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Medicaid",
+  "votes": [
+   "senate-1-00361"
+  ],
+  "note": ""
+ },
+ {
+  "member": "lujan-nm",
+  "cand": 4,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Taxes",
+  "votes": [
+   "senate-1-00372"
+  ],
+  "note": ""
+ },
+ {
+  "member": "smith-mn",
+  "cand": 4,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Taxes",
+  "votes": [
+   "senate-1-00372"
+  ],
+  "note": ""
+ },
+ {
+  "member": "hudson-nc",
+  "cand": 7,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Abortion",
+  "votes": [
+   "house-2025-027"
+  ],
+  "note": ""
+ },
+ {
+  "member": "hudson-nc",
+  "cand": 10,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Federal spending",
+  "votes": [
+   "house-2025-168"
+  ],
+  "note": ""
+ },
+ {
+  "member": "hudson-nc",
+  "cand": 13,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "hudson-nc",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Immigration",
+  "votes": [
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "moore-al",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Taxes",
+  "votes": [
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "moore-al",
+  "cand": 3,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "self-tx",
+  "cand": 2,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Abortion funding",
+  "votes": [
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "self-tx",
+  "cand": 1,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Federal spending",
+  "votes": [
+   "house-2025-168"
+  ],
+  "note": ""
+ },
+ {
+  "member": "self-tx",
+  "cand": 4,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "taylor-oh",
+  "cand": 10,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Immigration",
+  "votes": [
+   "house-2025-145",
+   "house-2025-190"
+  ],
+  "note": ""
+ },
+ {
+  "member": "taylor-oh",
+  "cand": 9,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Abortion",
+  "votes": [
+   "house-2025-027"
+  ],
+  "note": ""
+ },
+ {
+  "member": "taylor-oh",
+  "cand": 7,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Crypto",
+  "votes": [
+   "house-2025-199",
+   "house-2025-200"
+  ],
+  "note": ""
+ },
+ {
+  "member": "taylor-oh",
+  "cand": 6,
+  "cand_dir": "candidates_v3",
+  "kind": "Stated position",
+  "issue": "Federal spending",
+  "votes": [
+   "house-2025-168"
+  ],
+  "note": ""
+ },
+ {
+  "member": "taylor-oh",
+  "cand": 2,
+  "cand_dir": "candidates_v3",
+  "kind": "Pledge",
+  "issue": "Guns",
+  "votes": [
+   "house-2026-190"
+  ],
+  "note": ""
+ }
+]

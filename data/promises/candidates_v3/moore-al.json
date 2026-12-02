@@ -1,0 +1,56 @@
+{
+ "member": "moore-al",
+ "pages": 12,
+ "candidates": [
+  {
+   "score": 7,
+   "topics": [
+    "Taxes"
+   ],
+   "sentence": "Barry has signed the Term Limits Pledge and the Fair Tax Pledge.",
+   "page": "https://barrymooreforcongress.com/",
+   "file": "archive/2024/moore-al/home.html",
+   "snapshot": "20241105045306"
+  },
+  {
+   "score": 5,
+   "topics": [
+    "Taxes"
+   ],
+   "sentence": "As a former business owner, Barry has made it a priority to fight for lower taxes and less government regulation.",
+   "page": "https://barrymooreforcongress.com/",
+   "file": "archive/2024/moore-al/home.html",
+   "snapshot": "20241105045306"
+  },
+  {
+   "score": 5,
+   "topics": [
+    "Taxes"
+   ],
+   "sentence": "Reduce Government & Cut Taxes",
+   "page": "https://barrymooreforcongress.com/",
+   "file": "archive/2024/moore-al/home.html",
+   "snapshot": "20241105045306"
+  },
+  {
+   "score": 5,
+   "topics": [
+    "Guns"
+   ],
+   "sentence": "Barry believes the Second Amendment should remain unchanged and uninhibited.",
+   "page": "https://barrymooreforcongress.com/",
+   "file": "archive/2024/moore-al/home.html",
+   "snapshot": "20241105045306"
+  },
+  {
+   "score": 5,
+   "topics": [
+    "Guns"
+   ],
+   "sentence": "The Second Amendment gives the power to the people to protect against tyranny.",
+   "page": "https://barrymooreforcongress.com/",
+   "file": "archive/2024/moore-al/home.html",
+   "snapshot": "20241105045306"
+  }
+ ]
+}

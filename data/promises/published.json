@@ -3,16 +3,16 @@
  "summary": {
   "reviewer": "Claude Opus 5.5",
   "reviewer_full": "Claude Opus 5.5 (claude-opus-5-5), an AI model made by Anthropic",
-  "total": 512,
-  "approved": 399,
+  "total": 530,
+  "approved": 417,
   "shown_not_scored": 96,
   "rejected": 17,
-  "tested": 381,
-  "aligned": 373,
+  "tested": 399,
+  "aligned": 391,
   "not_aligned": 7,
   "mixed": 1,
   "untested": 18,
-  "members_reviewed": 236
+  "members_reviewed": 242
  },
  "rules": [
   "Approve when the vote directly tests the specific commitment.",
@@ -19126,6 +19126,650 @@
    "src": {
     "orig": "https://www.mikeezell.ms/issues/defend-american-values",
     "wb": "https://web.archive.org/web/20241105132357/https://www.mikeezell.ms/issues/defend-american-values",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Ben Ray Luján",
+   "bioguide": "L000570",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "NM",
+   "id": "R9-001",
+   "issue": "Health care",
+   "kind": "Pledge",
+   "quote": "I will continue to fight to improve the ACA, to lower the cost of prescription drugs, and to increase access to high-quality care.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://benraylujan.com/priorities/",
+    "wb": "https://web.archive.org/web/20241004015558/https://benraylujan.com/priorities/",
+    "date": "Oct 4, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "3-year ACA premium tax credit extension",
+     "q": "vote to start debate (needed 60)",
+     "date": "2025-12-11",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00644.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Ben Ray Luján",
+   "bioguide": "L000570",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "NM",
+   "id": "R9-002",
+   "issue": "Medicaid",
+   "kind": "Pledge",
+   "quote": "I believe a strong Medicaid program is not simply a safety net for the poor, it’s a ladder to the middle class, and I’ll continue to be its champion in the U.S.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://benraylujan.com/priorities/",
+    "wb": "https://web.archive.org/web/20241004015558/https://benraylujan.com/priorities/",
+    "date": "Oct 4, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "Kim amendment to strike the limits on Medicaid provider payments",
+     "date": "2025-07-01",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00361.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Ben Ray Luján",
+   "bioguide": "L000570",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "NM",
+   "id": "R9-003",
+   "issue": "Taxes",
+   "kind": "Stated position",
+   "quote": "I strongly oppose any attempts to privatize Medicare or pass tax cuts for the wealthy that endanger the future of Social Security.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://benraylujan.com/priorities/",
+    "wb": "https://web.archive.org/web/20241004015558/https://benraylujan.com/priorities/",
+    "date": "Oct 4, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-07-01",
+     "pos": "Nay",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+     "keep": "Nay"
+    }
+   ]
+  },
+  {
+   "member": "Tina Smith",
+   "bioguide": "S001203",
+   "party": "D",
+   "chamber": "Senate",
+   "state": "MN",
+   "id": "R9-004",
+   "issue": "Taxes",
+   "kind": "Stated position",
+   "quote": "She also opposes the Republican tax law, passed at the end of 2017, that adds $1.5 trillion to our national debt, largely benefits the wealthy, and risks major cuts to Social Security and Medicare.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://tinaforminnesota.com/vision/protecting-and-preserving-social-security/",
+    "wb": "https://web.archive.org/web/20241004174441/https://tinaforminnesota.com/vision/protecting-and-preserving-social-security/",
+    "date": "Oct 4, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-07-01",
+     "pos": "Nay",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+     "keep": "Nay"
+    }
+   ]
+  },
+  {
+   "member": "Richard Hudson",
+   "bioguide": "H001067",
+   "party": "R",
+   "chamber": "House",
+   "state": "NC",
+   "id": "R9-005",
+   "issue": "Abortion",
+   "kind": "Stated position",
+   "quote": "As a dad, Richard is 100% Pro-Life and fights for legislation which protects life from conception until natural death.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://richardhudson.org/issues/issues/",
+    "wb": "https://web.archive.org/web/20241105093432/https://richardhudson.org/issues/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "q": "final passage",
+     "date": "2025-01-23",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll027.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Richard Hudson",
+   "bioguide": "H001067",
+   "party": "R",
+   "chamber": "House",
+   "state": "NC",
+   "id": "R9-006",
+   "issue": "Federal spending",
+   "kind": "Pledge",
+   "quote": "“You can also count on me to stand up to out-of-control spending and the failed policies of President Biden that have made us less safe, less prosperous and less free.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://richardhudson.org/issues/news/",
+    "wb": "https://web.archive.org/web/20241105093325/https://richardhudson.org/issues/news/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Rescissions Act of 2025",
+     "q": "final passage",
+     "date": "2025-06-12",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll168.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Richard Hudson",
+   "bioguide": "H001067",
+   "party": "R",
+   "chamber": "House",
+   "state": "NC",
+   "id": "R9-007",
+   "issue": "Guns",
+   "kind": "Pledge",
+   "quote": "“You can count on me to stand up to the mandates, threats to our Second Amendment, and big government socialist policies hurting our economy and your family.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://richardhudson.org/issues/press/",
+    "wb": "https://web.archive.org/web/20241105093616/https://richardhudson.org/issues/press/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Richard Hudson",
+   "bioguide": "H001067",
+   "party": "R",
+   "chamber": "House",
+   "state": "NC",
+   "id": "R9-008",
+   "issue": "Immigration",
+   "kind": "Stated position",
+   "quote": "To achieve this goal, Richard believes we must support good police officers and law enforcement who serve our communities, finish securing our border with wall and technology, reinstate border policies that have worked like ‘Remain in Mexico,’ and build on our efforts to end the opioid epidemic.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://richardhudson.org/issues/",
+    "wb": "https://web.archive.org/web/20241105093331/https://richardhudson.org/issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Barry Moore",
+   "bioguide": "M001212",
+   "party": "R",
+   "chamber": "House",
+   "state": "AL",
+   "id": "R9-009",
+   "issue": "Taxes",
+   "kind": "Stated position",
+   "quote": "As a former business owner, Barry has made it a priority to fight for lower taxes and less government regulation.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://barrymooreforcongress.com/",
+    "wb": "https://web.archive.org/web/20241105045306/https://barrymooreforcongress.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Barry Moore",
+   "bioguide": "M001212",
+   "party": "R",
+   "chamber": "House",
+   "state": "AL",
+   "id": "R9-010",
+   "issue": "Guns",
+   "kind": "Stated position",
+   "quote": "Barry believes the Second Amendment should remain unchanged and uninhibited.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://barrymooreforcongress.com/",
+    "wb": "https://web.archive.org/web/20241105045306/https://barrymooreforcongress.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Keith Self",
+   "bioguide": "S001224",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R9-011",
+   "issue": "Abortion funding",
+   "kind": "Pledge",
+   "quote": "In Congress, Keith will fight to protect the Hyde Amendment and finally defund Planned Parenthood.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://keithself.com/",
+    "wb": "https://web.archive.org/web/20241105110552/https://keithself.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Keith Self",
+   "bioguide": "S001224",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R9-012",
+   "issue": "Federal spending",
+   "kind": "Stated position",
+   "quote": "Instead, Congressman Self has been working to lower taxes, cut wasteful spending, and reduce the size of government in order to grow our economy and stifle inflation.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://keithself.com/",
+    "wb": "https://web.archive.org/web/20241105110552/https://keithself.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Rescissions Act of 2025",
+     "q": "final passage",
+     "date": "2025-06-12",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll168.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "Keith Self",
+   "bioguide": "S001224",
+   "party": "R",
+   "chamber": "House",
+   "state": "TX",
+   "id": "R9-013",
+   "issue": "Guns",
+   "kind": "Pledge",
+   "quote": "Protect our Second Amendment, which is under siege by the Radical Left.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://keithself.com/",
+    "wb": "https://web.archive.org/web/20241105110552/https://keithself.com/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Veterans 2nd Amendment Protection Act",
+     "q": "final passage",
+     "date": "2026-05-21",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2026/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "David J. Taylor",
+   "bioguide": "T000490",
+   "party": "R",
+   "chamber": "House",
+   "state": "OH",
+   "id": "R9-014",
+   "issue": "Immigration",
+   "kind": "Pledge",
+   "quote": "In Washington, I’ll fight to secure the border by finishing President Trump’s wall, increasing funding and resources for Border Patrol officers, and deploying military personnel when necessary.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://davetaylorforcongress.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241105094953/https://davetaylorforcongress.com/on-the-issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage",
+     "date": "2025-05-22",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll145.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "2025 reconciliation bill (H.R. 1)",
+     "q": "final passage (Senate version)",
+     "date": "2025-07-03",
+     "pos": "Aye",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll190.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "David J. Taylor",
+   "bioguide": "T000490",
+   "party": "R",
+   "chamber": "House",
+   "state": "OH",
+   "id": "R9-015",
+   "issue": "Abortion",
+   "kind": "Stated position",
+   "quote": "I believe the unborn deserve to be protected by the law.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://davetaylorforcongress.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241105094953/https://davetaylorforcongress.com/on-the-issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Born-Alive Abortion Survivors Protection Act",
+     "q": "final passage",
+     "date": "2025-01-23",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll027.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "David J. Taylor",
+   "bioguide": "T000490",
+   "party": "R",
+   "chamber": "House",
+   "state": "OH",
+   "id": "R9-016",
+   "issue": "Crypto",
+   "kind": "Pledge",
+   "quote": "In Congress, I will oppose unnecessary regulations on cryptocurrency and support a clear regulatory framework for the industry that gets government out of the way, maximizes freedom and promotes innovation.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://davetaylorforcongress.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241105094953/https://davetaylorforcongress.com/on-the-issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "CLARITY Act",
+     "q": "final passage",
+     "date": "2025-07-17",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll199.xml",
+     "keep": "Yea"
+    },
+    {
+     "bill": "GENIUS Act",
+     "q": "final passage",
+     "date": "2025-07-17",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll200.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "David J. Taylor",
+   "bioguide": "T000490",
+   "party": "R",
+   "chamber": "House",
+   "state": "OH",
+   "id": "R9-017",
+   "issue": "Federal spending",
+   "kind": "Stated position",
+   "quote": "If we don’t rein in spending fast, soon our country will be owned and operated by China, which seems to be fine with the Left.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "",
+   "src": {
+    "orig": "https://davetaylorforcongress.com/on-the-issues/",
+    "wb": "https://web.archive.org/web/20241105094953/https://davetaylorforcongress.com/on-the-issues/",
+    "date": "Nov 5, 2024",
+    "via": null
+   },
+   "votes": [
+    {
+     "bill": "Rescissions Act of 2025",
+     "q": "final passage",
+     "date": "2025-06-12",
+     "pos": "Yea",
+     "role": "scored",
+     "out": "aligned",
+     "src": "https://clerk.house.gov/evs/2025/roll168.xml",
+     "keep": "Yea"
+    }
+   ]
+  },
+  {
+   "member": "David J. Taylor",
+   "bioguide": "T000490",
+   "party": "R",
+   "chamber": "House",
+   "state": "OH",
+   "id": "R9-018",
+   "issue": "Guns",
+   "kind": "Pledge",
+   "quote": "“I am running for Congress to put America First, close the border, stop inflation, defend our Second Amendment, and protect girls’ sports.",
+   "status": "aligned",
+   "decision": "Approve",
+   "reason": "Vote directly tests the commitment.",
+   "note": "The Veterans 2nd Amendment Protection Act stops the VA from reporting veterans who have a financial fiduciary to the gun background check system (NICS) unless a judge finds them dangerous. Supporters call it due process for veterans; opponents say it weakens background checks.",
+   "src": {
+    "orig": "https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
+    "wb": "https://web.archive.org/web/20241105095048/https://davetaylorforcongress.com/america-first-conservative-and-outsider-businessman-david-j-taylor-releases-first-ad-on-broadcast-television/",
     "date": "Nov 5, 2024",
     "via": null
    },
